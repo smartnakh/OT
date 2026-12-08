@@ -1,0 +1,45 @@
+Episode 2 of 4 · Extend Core SDP
+Install ready-made extensions for OpenText Core Software Delivery Platform (Core SDP) with the Extensibility Hub, then install, turn on and manage every extension from one screen. You don't need episode 1.
+
+WHAT YOU NEED
+- Core SDP 26.1 or later
+- A space administrator account (only space administrators can upload extensions)
+- A sandbox workspace for your first tests
+
+STEP BY STEP
+1. Get the Hub: download the Extensibility Hub ZIP from the examples repository (link below). Keep it zipped.
+2. Install it once: Settings → Management → External action editor → Download Actions (backup) → Upload Bundle → Accept the privacy notice if shown → Upload Purpose: Upload New Action (never keep Common) → choose the Hub ZIP → OK → reload the browser.
+3. Open it: Settings → Spaces → select your space → API Access tab → Extensibility Hub (toolbar).
+4. Install an example: Public tab → details (i) on the example (here: Work Items) → Install → choose the workspaces (all, or selected ones) → Install → Accept the terms of use → reload the browser.
+5. Turn it on: sidebar: Backlog → Features → select a feature → Manage sidebar tabs (top right) → switch it on → Apply. Widget: dashboard → Add widget → My Organization. Button: the toolbar of the views in its manifest.
+6. Manage: Actions Manager tab → Edit, Download (backup or change), Replace (a new bundle, no duplicate), Delete. Workspace scope: Edit → Workspaces (include) and Exclude workspaces; leave both empty for all workspaces.
+Tips: nothing changed? Reload. Sidebar missing? Manage sidebar tabs. Another extension broke after a manual upload? It targeted Common: restore your backup. Keep an owner per extension and clean up quarterly (up to 60 actions per shared space).
+
+CHAPTERS
+0:00 Welcome
+0:38 The examples repository
+1:26 Get the Extensibility Hub
+1:52 Install the Hub, once
+2:42 Open the Hub
+3:03 Install an extension
+4:07 Manage your extensions
+4:54 Tips and troubleshooting
+5:26 Next episode
+
+THE SERIES: EXTEND CORE SDP (four episodes, each one stands on its own)
+1. What are Core SDP extensions?
+2. Install extensions with the Extensibility Hub  (this video)
+3. SDP Plugin Generator: get started
+4. Build and improve extensions with Claude
+
+LINKS
+- Examples and Extensibility Hub (GitHub): https://github.com/MicroFocus/octane-external-actions-examples
+- Core SDP help, External actions: https://admhelp.microfocus.com/valueedge/en/latest/Online/Content/AdminGuide/custom-buttons.htm
+- Sidebar plugins: https://admhelp.microfocus.com/octane/en/26.3/Online/Content/AdminGuide/external-actions-sidebars.htm
+- Scripted widgets: https://admhelp.microfocus.com/octane/en/26.3/Online/Content/AdminGuide/external-actions-widgets.htm
+
+IMPORTANT
+NOTICE: 1) By downloading this content you agree to Marketplace Terms of Service and to Opentext EULA and/or Cloud General Terms and Conditions, as applicable. (https://www.opentext.com/agreements) 2) This plugin is provided solely as a pre-release software.
+The examples and the Extensibility Hub are pre-release and not officially supported. Screens rebuilt from Core SDP 26.4 for illustration. Sample data; synthetic voice-over.
+
+#CoreSDP #OpenText #Extensibility #DevOps

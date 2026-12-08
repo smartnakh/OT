@@ -1,0 +1,33 @@
+Episode 1 of 4 · Extend Core SDP
+What are Core SDP extensions? See how External Actions let you add your own features to OpenText Core Software Delivery Platform (Core SDP), without changing the product and without waiting for a release, and meet the four types you can build: sidebar plugins, External Action buttons, dashboard widgets and new-tab tools.
+
+IN THIS EPISODE
+- Why extend Core SDP: your process, your features, within your security model (never more rights than the user, so every extension gets a review)
+- How extensions work: context in the page address, the REST API with the user's own session, the manifest, the ZIP bundle hosted by Core SDP
+- Who installs them: only a space administrator; each extension is imported once at the shared space level, then activated for all workspaces or selected ones
+- The four types, with real examples from the public examples repository
+- Where to start: a read-only sidebar
+
+CHAPTERS
+0:00 Welcome
+0:37 Why extend Core SDP
+1:33 How extensions work
+3:17 The four extension types
+5:10 Recap and next episode
+
+THE SERIES: EXTEND CORE SDP (four episodes, each one stands on its own)
+1. What are Core SDP extensions?  (this video)
+2. Install extensions with the Extensibility Hub
+3. SDP Plugin Generator: get started
+4. Build and improve extensions with Claude
+
+LINKS
+- External Actions examples (GitHub): https://github.com/MicroFocus/octane-external-actions-examples
+- Core SDP help, External actions: https://admhelp.microfocus.com/valueedge/en/latest/Online/Content/AdminGuide/custom-buttons.htm
+- Sidebar plugins: https://admhelp.microfocus.com/octane/en/26.3/Online/Content/AdminGuide/external-actions-sidebars.htm
+- Scripted widgets: https://admhelp.microfocus.com/octane/en/26.3/Online/Content/AdminGuide/external-actions-widgets.htm
+
+IMPORTANT
+The examples are pre-release and not officially supported. Sample data; synthetic voice-over.
+
+#CoreSDP #OpenText #Extensibility #DevOps

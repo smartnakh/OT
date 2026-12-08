@@ -1,0 +1,42 @@
+Episode 4 of 4 · Extend Core SDP
+Build your own Core SDP extension with Claude and the SDP Plugin Generator, step by step, then change or fix extensions that already exist: from the examples repository, or built with the generator. Haven't set up the skill yet? Episode 3 shows how in about five minutes.
+
+WHAT YOU NEED
+- The SDP Plugin Generator skill in Claude, your workspace schema file, a sandbox workspace
+- A space administrator to upload
+
+STEP BY STEP
+1. Ask: start a new Claude conversation and type /core-sdp-plugin, then pick the skill in the list (do this in every new conversation). Attach your schema. Say who it's for and where it appears (item type, list or details), what it shows or does, read-only or write, and for a button the dialog size. Example: "For our product owners: a sidebar on features that lists their child stories, with their phase and story points. Read only."
+2. Review the plan of record: schema used, manifest preview, every REST call and field read or written, risks. Change anything, then say "go".
+3. Build: Claude writes the code and runs the builder (errors and warnings report) and gives you a ZIP.
+4. Upload: Settings → Management → External action editor → Upload Bundle → Upload New Action → choose the ZIP → OK → reload. Turn it on (sidebar: Manage sidebar tabs → on → Apply) and test: empty item, switching items, numbers vs the same query.
+5. Improve any extension: ask for a change like you'd ask a colleague; the build number goes up. For one you didn't build (examples repository, or a colleague's): Hub → Actions Manager → Download its ZIP → new Claude conversation → type /core-sdp-plugin → attach the ZIP and your schema → describe the change or the bug → review the plan → go. Ship any new version: Hub → Actions Manager → Replace → the new ZIP → reload, test again.
+6. Troubleshoot and ship: send Claude a screenshot or the error message; a schema gap is the most common cause (capture it again). Then a code and security review, an owner, a note for users, and upload to your teams' space.
+
+CHAPTERS
+0:00 Welcome
+0:39 Step 1: Ask
+1:29 Step 2: Review the plan, say go
+2:05 Step 3: Build
+2:25 Step 4: Upload and test
+3:12 Step 5: Improve any extension
+4:16 Troubleshoot and ship
+4:45 Series wrap-up
+
+THE SERIES: EXTEND CORE SDP (four episodes, each one stands on its own)
+1. What are Core SDP extensions?
+2. Install extensions with the Extensibility Hub
+3. SDP Plugin Generator: get started
+4. Build and improve extensions with Claude  (this video)
+
+LINKS
+- SDP Plugin Generator (OpenText AppDelivery Marketplace): https://marketplace.opentext.com/appdelivery/content/sdp-plugin-generator-claude-skill
+- Examples and Extensibility Hub (GitHub): https://github.com/MicroFocus/octane-external-actions-examples
+- Use skills in Claude (Claude Help Center): https://support.claude.com/en/articles/12512180-use-skills-in-claude
+- Core SDP help, External actions: https://admhelp.microfocus.com/valueedge/en/latest/Online/Content/AdminGuide/custom-buttons.htm
+
+IMPORTANT
+NOTICE: 1) By downloading this content you agree to Marketplace Terms of Service and to Opentext EULA and/or Cloud General Terms and Conditions, as applicable. (https://www.opentext.com/agreements) 2) This plugin is provided solely as a pre-release software.
+The SDP Plugin Generator is free and pre-release, provided as-is with community support only, not covered by OpenText support agreements; Claude access is not included. Generated code is a starting point: review, test and security-validate it before production. The plan and build shown were generated in demo mode, with the kit's sample schema. Some screens recreated for illustration; sample data; synthetic voice-over.
+
+#CoreSDP #OpenText #Extensibility #ClaudeSkills
