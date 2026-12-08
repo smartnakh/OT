@@ -111,35 +111,35 @@ In the Public tab, you see every example from the repository, with its type and 
 00:05:11.025 --> 00:05:16.075
 Chapter six. The next step: create your own External Actions, with the Claude Skill.
 
-00:05:17.225 --> 00:05:29.571
-The SDP Plugin Generator is a free Claude Skill, on the OpenText Marketplace. Describe the extension in plain English. Claude shows you a plan, waits for your go, and builds the ZIP.
+00:05:17.225 --> 00:05:33.475
+The SDP Plugin Generator is a free Claude Skill, on the OpenText Marketplace. In a new conversation, type /core-sdp-plugin, then describe the extension in plain English. Claude shows you a plan, waits for your go, and builds the ZIP.
 
-00:05:29.771 --> 00:05:37.189
+00:05:33.675 --> 00:05:41.093
 The Child Stories sidebar and the defects widget in this lesson were generated this way, and are shown here with sample data.
 
-00:05:37.389 --> 00:05:43.548
+00:05:41.293 --> 00:05:47.452
 For a step-by-step demo, watch our companion video, and the SDP Academy video on YouTube.
 
-00:05:45.298 --> 00:05:50.007
+00:05:49.202 --> 00:05:53.911
 Let's check what you've learned. Your testers want related defects next to each story.
 
-00:05:51.157 --> 00:05:52.602
+00:05:55.061 --> 00:05:56.506
 A sidebar plugin.
 
-00:05:53.051 --> 00:05:57.098
+00:05:56.955 --> 00:06:01.002
 Your PMO wants to export the selected features to a spreadsheet.
 
-00:05:58.249 --> 00:06:00.014
+00:06:02.153 --> 00:06:03.918
 An External Action button.
 
-00:06:00.463 --> 00:06:04.062
+00:06:04.367 --> 00:06:07.966
 Your team wants a live count of open defects on its dashboard.
 
-00:06:05.213 --> 00:06:06.658
+00:06:09.117 --> 00:06:10.562
 A dashboard widget.
 
-00:06:08.407 --> 00:06:22.524
+00:06:12.311 --> 00:06:26.428
 To sum up: one framework, four places to extend. Extensions run with each user's permissions, install as a ZIP, and can be generated just by asking. Always review them, and test them in a sandbox first.
 
-00:06:24.474 --> 00:06:31.593
+00:06:28.378 --> 00:06:35.497
 Your process. Your features. Find the SDP Plugin Generator on the OpenText AppDelivery Marketplace.

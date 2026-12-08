@@ -10,9 +10,9 @@ your own with the SDP Plugin Generator, a Claude Skill (`/core-sdp-plugin`).
 |--------|------|--------|---------|-------------|
 | [`1-series/`](1-series/) | **Extend Core SDP**, a series of four short episodes | 23 min in all | 1080p | Yes |
 | [`2-tutorial/`](2-tutorial/) | **Full tutorial**: install the examples, then build your own plugin with Claude | 34:53 | 720p | Yes |
-| [`3-webinar/`](3-webinar/) | **Webinar**, with a host and a specialist | 32:31 | 720p | No |
-| [`4-learning-film/`](4-learning-film/) | **Learning film**: a short overview of Core SDP extensibility | 6:36 | 1080p | No |
-| [`5-skill-film/`](5-skill-film/) | **Skill film**: the SDP Plugin Generator in under four minutes | 3:41 | 1080p | No |
+| [`3-webinar/`](3-webinar/) | **Webinar**, with a host and a specialist | 32:50 | 720p | No |
+| [`4-learning-film/`](4-learning-film/) | **Learning film**: a short overview of Core SDP extensibility | 6:40 | 1080p | No |
+| [`5-skill-film/`](5-skill-film/) | **Skill film**: the SDP Plugin Generator in under four minutes | 3:55 | 1080p | No |
 
 ### The series episodes
 

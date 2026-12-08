@@ -777,545 +777,554 @@ WEBVTT
 00:19:11.501 --> 00:19:12.805
 <v Host>fields and phases.
 
-00:19:13.055 --> 00:19:14.529
-<v Host>Now ask for what you need.
+00:19:13.055 --> 00:19:18.300
+<v Host>Now, in a new conversation, type /core-sdp-plugin, and ask for what you need.
 
-00:19:14.569 --> 00:19:19.079
+00:19:18.340 --> 00:19:23.196
 <v Host>Claude answers with a Plan of Record, and builds nothing until you say go.
 
-00:19:19.329 --> 00:19:20.265
+00:19:23.446 --> 00:19:24.382
 <v Host>You get a ZIP.
 
-00:19:20.305 --> 00:19:23.710
+00:19:24.422 --> 00:19:27.827
 <v Host>Test it, review it, and upload it to Core SDP.
 
-00:19:25.510 --> 00:19:27.420
+00:19:29.627 --> 00:19:31.537
 <v Host>You mentioned a schema step earlier.
 
-00:19:27.460 --> 00:19:29.230
+00:19:31.577 --> 00:19:33.347
 <v Host>What exactly does it capture?
 
-00:19:29.930 --> 00:19:32.359
+00:19:34.047 --> 00:19:36.476
 <v Product specialist>It's what makes the results trustworthy.
 
-00:19:32.399 --> 00:19:38.279
+00:19:36.516 --> 00:19:42.396
 <v Product specialist>The kit includes a script that you run once, in your browser console, on your own workspace.
 
-00:19:38.779 --> 00:19:41.221
+00:19:42.897 --> 00:19:45.339
 <v Product specialist>It's plain, readable JavaScript.
 
-00:19:41.261 --> 00:19:46.107
+00:19:45.379 --> 00:19:50.225
 <v Product specialist>It only reads, and it only talks to your own Core SDP instance.
 
-00:19:46.147 --> 00:19:54.723
+00:19:50.265 --> 00:19:58.841
 <v Product specialist>It saves a file that describes your real entities, fields, phases and modules, including your custom fields.
 
-00:19:55.223 --> 00:20:01.489
+00:19:59.341 --> 00:20:05.607
 <v Product specialist>You attach that file to the conversation, and from then on, every plan is checked against it.
 
-00:20:01.529 --> 00:20:06.981
+00:20:05.647 --> 00:20:11.099
 <v Product specialist>Before you share it with anyone else, a sanitize script can remove the host name,
 
-00:20:07.021 --> 00:20:09.422
+00:20:11.139 --> 00:20:13.540
 <v Product specialist>user details and custom field names.
 
-00:20:09.462 --> 00:20:14.815
+00:20:13.580 --> 00:20:18.933
 <v Product specialist>And without a schema, the skill still works, in a clearly labeled demo mode.
 
-00:20:17.015 --> 00:20:17.743
+00:20:21.133 --> 00:20:21.916
 <v Host>Let's try it.
 
-00:20:17.783 --> 00:20:24.127
-<v Host>We ask for a sidebar on features that lists the child stories, with phase badges and a progress summary.
+00:20:21.956 --> 00:20:27.420
+<v Host>In a new conversation, we type /core-sdp-plugin, and pick the skill in the list.
 
-00:20:25.527 --> 00:20:31.345
+00:20:27.460 --> 00:20:30.634
+<v Host>Do this at the start of every new conversation.
+
+00:20:32.234 --> 00:20:38.557
+<v Host>Then we ask for a sidebar on features that lists the child stories, with phase badges and a progress summary.
+
+00:20:39.957 --> 00:20:45.775
 <v Host>Claude replies with a Plan of Record: the plugin type, the manifest, the exact REST calls, the fields,
 
-00:20:31.385 --> 00:20:32.447
+00:20:45.815 --> 00:20:46.877
 <v Host>and the phases.
 
-00:20:32.697 --> 00:20:36.604
+00:20:47.127 --> 00:20:51.034
 <v Host>Every line is checked against the schema. This plugin is read-only.
 
-00:20:36.644 --> 00:20:40.556
+00:20:51.074 --> 00:20:54.986
 <v Host>And it's in demo mode, because we used the kit's sample schema.
 
-00:20:42.156 --> 00:20:45.897
+00:20:56.585 --> 00:21:00.326
 <v Product specialist>Take a moment on the plan, because it's your control point.
 
-00:20:45.937 --> 00:20:50.319
+00:21:00.366 --> 00:21:04.748
 <v Product specialist>It names the schema it was checked against. It previews the manifest.
 
-00:20:50.359 --> 00:20:54.420
+00:21:04.788 --> 00:21:08.849
 <v Product specialist>It lists every REST call, and every field it will read or write.
 
-00:20:54.460 --> 00:20:58.313
+00:21:08.889 --> 00:21:12.742
 <v Product specialist>And it flags risks, like a permission the user will need.
 
-00:20:58.813 --> 00:21:04.218
+00:21:13.243 --> 00:21:18.648
 <v Product specialist>If anything is missing from your schema, the plan says so, generation is refused,
 
-00:21:04.258 --> 00:21:06.437
+00:21:18.688 --> 00:21:20.867
 <v Product specialist>and you get a suggestion instead.
 
-00:21:06.477 --> 00:21:10.576
+00:21:20.907 --> 00:21:25.006
 <v Product specialist>And you can change anything in the plan before you say go.
 
-00:21:11.276 --> 00:21:12.585
+00:21:25.705 --> 00:21:27.014
 <v Host>Let's see it build.
 
-00:21:14.385 --> 00:21:14.907
+00:21:28.815 --> 00:21:29.337
 <v Host>We say go.
 
-00:21:14.947 --> 00:21:20.708
+00:21:29.377 --> 00:21:35.138
 <v Host>Claude writes the code, and runs the kit's builder, which checks the package before anything ships.
 
-00:21:20.958 --> 00:21:26.030
+00:21:35.387 --> 00:21:40.459
 <v Host>On the first build, it caught an unknown icon name, and a missing refresh handler.
 
-00:21:26.070 --> 00:21:29.947
+00:21:40.499 --> 00:21:44.376
 <v Host>Claude fixed them, and rebuilt: zero errors, zero warnings.
 
-00:21:31.947 --> 00:21:37.875
+00:21:46.377 --> 00:21:52.305
 <v Host>And here's the result: the feature's child stories, with phase badges, a progress bar and filters,
 
-00:21:37.915 --> 00:21:42.622
+00:21:52.345 --> 00:21:57.052
 <v Host>plus the version and new-tab buttons that every generated plugin includes.
 
-00:21:44.422 --> 00:21:46.488
+00:21:58.851 --> 00:22:00.917
 <v Product specialist>Let's look closer at the result.
 
-00:21:46.528 --> 00:21:52.610
+00:22:00.957 --> 00:22:07.039
 <v Product specialist>At the top, the feature, and a summary: how many stories are done, and how many story points.
 
-00:21:52.650 --> 00:21:54.519
+00:22:07.079 --> 00:22:08.948
 <v Product specialist>Below, filter chips by phase.
 
-00:21:54.559 --> 00:21:57.942
+00:22:08.988 --> 00:22:12.371
 <v Product specialist>Then the list itself, where each id opens the story.
 
-00:21:57.982 --> 00:22:03.843
+00:22:12.411 --> 00:22:18.272
 <v Product specialist>And in the title bar, the version button tells you exactly which build you're running.
 
-00:22:06.043 --> 00:22:09.277
+00:22:20.473 --> 00:22:23.707
 <v Product specialist>What you see in that result isn't an accident.
 
-00:22:09.317 --> 00:22:15.824
+00:22:23.747 --> 00:22:30.254
 <v Product specialist>Every generated plugin comes with the same baseline: a title bar with its name, its version,
 
-00:22:15.864 --> 00:22:18.457
+00:22:30.294 --> 00:22:32.887
 <v Product specialist>and a button to open it in a new tab.
 
-00:22:18.497 --> 00:22:21.802
+00:22:32.927 --> 00:22:36.232
 <v Product specialist>A build number that increases with every build.
 
-00:22:21.842 --> 00:22:24.888
+00:22:36.272 --> 00:22:39.318
 <v Product specialist>And a light theme that matches Core SDP.
 
-00:22:25.389 --> 00:22:31.572
+00:22:39.818 --> 00:22:46.001
 <v Product specialist>On the security side, the builder blocks risky patterns, like inline event handlers,
 
-00:22:31.612 --> 00:22:35.425
+00:22:46.041 --> 00:22:49.854
 <v Product specialist>unsafe messages between windows, and unescaped HTML.
 
-00:22:35.465 --> 00:22:40.092
+00:22:49.894 --> 00:22:54.521
 <v Product specialist>The plugin checks that it's talking to its own Core SDP origin.
 
-00:22:40.132 --> 00:22:45.962
+00:22:54.561 --> 00:23:00.391
 <v Product specialist>And every control has an accessible name, with a keyboard focus you can see.
 
-00:22:48.162 --> 00:22:51.485
+00:23:02.591 --> 00:23:05.914
 <v Product specialist>And you don't have to get it perfect the first time.
 
-00:22:51.525 --> 00:22:54.590
+00:23:05.954 --> 00:23:09.019
 <v Product specialist>Ask for a change, the way you'd ask a colleague.
 
-00:22:54.630 --> 00:22:56.401
+00:23:09.059 --> 00:23:10.830
 <v Product specialist>Add the owner of each story.
 
-00:22:56.441 --> 00:22:58.212
+00:23:10.870 --> 00:23:12.641
 <v Product specialist>Highlight the blocked items.
 
-00:22:58.252 --> 00:23:00.281
+00:23:12.681 --> 00:23:14.710
 <v Product specialist>Add a button to export the list.
 
-00:23:00.321 --> 00:23:04.661
+00:23:14.750 --> 00:23:19.090
 <v Product specialist>Claude updates the plan, rebuilds, and the build number goes up.
 
-00:23:07.061 --> 00:23:09.865
+00:23:21.490 --> 00:23:24.294
 <v Host>Need a dashboard view instead? Same approach.
 
-00:23:09.905 --> 00:23:14.479
+00:23:24.334 --> 00:23:28.908
 <v Host>Ask for a widget with open defects by severity, configurable by priority,
 
-00:23:14.519 --> 00:23:17.437
+00:23:28.948 --> 00:23:31.866
 <v Host>and you get a widget with its own Data tab.
 
-00:23:19.237 --> 00:23:21.592
+00:23:33.666 --> 00:23:36.021
 <v Product specialist>The widget follows the same idea.
 
-00:23:21.632 --> 00:23:27.107
+00:23:36.061 --> 00:23:41.536
 <v Product specialist>Its Data tab has two settings: group the defects by severity or by priority,
 
-00:23:27.147 --> 00:23:30.010
+00:23:41.576 --> 00:23:44.439
 <v Product specialist>and whether to include deferred defects.
 
-00:23:30.050 --> 00:23:36.056
+00:23:44.479 --> 00:23:50.485
 <v Product specialist>The settings are saved with each dashboard, so every team can tune its own copy.
 
-00:23:37.855 --> 00:23:39.230
+00:23:52.285 --> 00:23:53.660
 <v Host>Guardrails are built in.
 
-00:23:39.270 --> 00:23:44.479
+00:23:53.700 --> 00:23:58.909
 <v Host>Ask for something your schema doesn't have, like a user story entity, and Claude refuses,
 
-00:23:44.519 --> 00:23:46.311
+00:23:58.949 --> 00:24:00.741
 <v Host>and suggests the right one.
 
-00:23:46.561 --> 00:23:52.105
+00:24:00.991 --> 00:24:06.535
 <v Host>Generated code follows more than a hundred proven patterns, and a shared design system,
 
-00:23:52.145 --> 00:23:54.078
+00:24:06.575 --> 00:24:08.508
 <v Host>so it blends into Core SDP.
 
-00:23:55.679 --> 00:23:57.595
+00:24:10.108 --> 00:24:12.024
 <v Product specialist>So, what makes a good request?
 
-00:23:57.635 --> 00:24:03.856
+00:24:12.064 --> 00:24:18.285
 <v Product specialist>Say who it's for, and where it should appear: which item type, and the list or the details view.
 
-00:24:03.896 --> 00:24:05.878
+00:24:18.325 --> 00:24:20.307
 <v Product specialist>Say what it should show, or do.
 
-00:24:05.918 --> 00:24:08.617
+00:24:20.347 --> 00:24:23.046
 <v Product specialist>Say whether it only reads, or also writes.
 
-00:24:08.657 --> 00:24:11.922
+00:24:23.086 --> 00:24:26.351
 <v Product specialist>And for a button, how big the dialog should be.
 
-00:24:12.621 --> 00:24:19.470
+00:24:27.051 --> 00:24:33.900
 <v Product specialist>For example: for our QA leads, a button on the defects list that exports the selected defects,
 
-00:24:19.510 --> 00:24:23.281
+00:24:33.940 --> 00:24:37.711
 <v Product specialist>with their severity, owner and phase, to a CSV file.
 
-00:24:23.321 --> 00:24:25.480
+00:24:37.751 --> 00:24:39.910
 <v Product specialist>Read only, in a medium dialog.
 
-00:24:25.520 --> 00:24:28.138
+00:24:39.950 --> 00:24:42.568
 <v Product specialist>That's enough for a precise plan.
 
-00:24:30.539 --> 00:24:32.509
+00:24:44.968 --> 00:24:46.938
 <v Host>This is what extensibility means.
 
-00:24:32.549 --> 00:24:36.648
+00:24:46.978 --> 00:24:51.077
 <v Host>Every customer can define the features it needs, just by asking.
 
-00:24:36.898 --> 00:24:42.509
+00:24:51.327 --> 00:24:56.938
 <v Host>A QA lead, a PMO, a release manager, an administrator: each one can describe a feature,
 
-00:24:42.549 --> 00:24:45.802
+00:24:56.978 --> 00:25:00.231
 <v Host>and get a plugin built for their own workspace.
 
-00:24:48.002 --> 00:24:51.240
+00:25:02.431 --> 00:25:05.669
 <v Product specialist>Here's what that looks like across a company.
 
-00:24:51.280 --> 00:24:55.100
+00:25:05.709 --> 00:25:09.529
 <v Product specialist>A QA lead asks for related defects beside each story.
 
-00:24:55.140 --> 00:24:57.576
+00:25:09.569 --> 00:25:12.005
 <v Product specialist>A PMO asks for a portfolio export.
 
-00:24:57.616 --> 00:25:00.781
+00:25:12.045 --> 00:25:15.210
 <v Product specialist>A release manager asks for a readiness gate.
 
-00:25:00.821 --> 00:25:05.370
+00:25:15.250 --> 00:25:19.799
 <v Product specialist>And an administrator asks for a tool to review API access keys.
 
-00:25:05.410 --> 00:25:10.709
+00:25:19.839 --> 00:25:25.138
 <v Product specialist>Same skill, four different features, each built for its own workspace.
 
-00:25:12.909 --> 00:25:13.924
+00:25:27.338 --> 00:25:28.353
 <v Host>What do you need?
 
-00:25:13.964 --> 00:25:17.150
+00:25:28.393 --> 00:25:31.579
 <v Host>Claude with Skills, permission to upload extensions,
 
-00:25:17.190 --> 00:25:21.989
+00:25:31.619 --> 00:25:36.418
 <v Host>and one person to run the schema step and do a final code and security review.
 
-00:25:22.029 --> 00:25:25.029
+00:25:36.458 --> 00:25:39.458
 <v Host>No programming is needed to ask for an extension.
 
-00:25:25.069 --> 00:25:29.301
+00:25:39.498 --> 00:25:43.730
 <v Host>The skill is pre-release, provided as-is, with community support.
 
-00:25:31.101 --> 00:25:32.580
+00:25:45.530 --> 00:25:46.981
 <v Product specialist>Where do you run it?
 
-00:25:32.620 --> 00:25:40.325
+00:25:47.021 --> 00:25:54.586
 <v Product specialist>In Claude dot AI, on a Team or Enterprise plan with Skills, in Claude Code, or through the Claude API.
 
-00:25:40.365 --> 00:25:47.322
+00:25:54.626 --> 00:26:01.221
 <v Product specialist>You download the kit from the Marketplace as a ZIP file, and add it to Claude as a skill.
 
-00:25:49.722 --> 00:25:51.107
+00:26:01.261 --> 00:26:07.127
+<v Product specialist>Then, in each new conversation, type /core-sdp-plugin before you ask.
+
+00:26:09.527 --> 00:26:10.912
 <v Host>Part ten: your questions.
 
-00:25:51.147 --> 00:25:53.911
+00:26:10.952 --> 00:26:13.716
 <v Host>Let's go through the ones we hear most often.
 
-00:25:55.911 --> 00:25:56.831
+00:26:15.717 --> 00:26:16.637
 <v Host>First question.
 
-00:25:56.871 --> 00:26:00.911
+00:26:16.677 --> 00:26:20.717
 <v Host>Do I need to be a developer to use the SDP Plugin Generator?
 
-00:26:01.511 --> 00:26:03.351
+00:26:21.317 --> 00:26:23.157
 <v Product specialist>To ask for an extension, no.
 
-00:26:03.391 --> 00:26:06.238
+00:26:23.197 --> 00:26:26.044
 <v Product specialist>Anyone who can describe the need can do it.
 
-00:26:06.278 --> 00:26:11.675
+00:26:26.084 --> 00:26:31.481
 <v Product specialist>But you do need one technical person for two tasks: running the schema step once,
 
-00:26:11.715 --> 00:26:18.159
+00:26:31.521 --> 00:26:37.965
 <v Product specialist>and doing a final review of the code, including security, before anything goes to production.
 
-00:26:19.959 --> 00:26:23.146
+00:26:39.765 --> 00:26:42.952
 <v Host>Are the examples on GitHub supported by OpenText?
 
-00:26:23.746 --> 00:26:23.908
+00:26:43.551 --> 00:26:43.713
 <v Product specialist>No.
 
-00:26:23.948 --> 00:26:27.411
+00:26:43.753 --> 00:26:47.216
 <v Product specialist>They're examples, not officially supported products.
 
-00:26:27.451 --> 00:26:32.732
+00:26:47.256 --> 00:26:52.537
 <v Product specialist>They come with OpenText's notice, and they're provided as pre-release software.
 
-00:26:32.772 --> 00:26:37.215
+00:26:52.577 --> 00:26:57.020
 <v Product specialist>Use them to learn, as templates, and to see how far you can go.
 
-00:26:39.015 --> 00:26:41.604
+00:26:58.821 --> 00:27:01.410
 <v Host>And the Claude Skill itself: is it supported?
 
-00:26:42.205 --> 00:26:44.642
+00:27:02.010 --> 00:27:04.447
 <v Product specialist>The skill is free, and pre-release.
 
-00:26:44.682 --> 00:26:49.950
+00:27:04.487 --> 00:27:09.755
 <v Product specialist>It's provided as-is, with community support through the OpenText Community,
 
-00:26:49.990 --> 00:26:53.347
+00:27:09.795 --> 00:27:13.152
 <v Product specialist>and it isn't covered by an OpenText support SLA.
 
-00:26:53.387 --> 00:26:57.125
+00:27:13.192 --> 00:27:16.930
 <v Product specialist>Claude licenses are separate, and aren't included.
 
-00:26:58.925 --> 00:27:03.797
+00:27:18.730 --> 00:27:23.602
 <v Host>Does any of my data leave my Core SDP instance when I run the schema script?
 
-00:27:04.397 --> 00:27:08.738
+00:27:24.202 --> 00:27:28.543
 <v Product specialist>The script runs in your browser, and only calls your own instance.
 
-00:27:08.778 --> 00:27:11.327
+00:27:28.583 --> 00:27:31.132
 <v Product specialist>It doesn't send anything anywhere else.
 
-00:27:11.367 --> 00:27:17.633
+00:27:31.172 --> 00:27:37.438
 <v Product specialist>The schema file it produces is something you choose to share with Claude, in your conversation.
 
-00:27:17.673 --> 00:27:20.064
+00:27:37.478 --> 00:27:39.869
 <v Product specialist>If you prefer, sanitize it first.
 
-00:27:21.863 --> 00:27:24.751
+00:27:41.669 --> 00:27:44.557
 <v Host>Can an extension change data, or only read it?
 
-00:27:25.351 --> 00:27:26.594
+00:27:45.157 --> 00:27:46.400
 <v Product specialist>Both are possible.
 
-00:27:26.634 --> 00:27:33.652
+00:27:46.440 --> 00:27:53.458
 <v Product specialist>Sidebars and buttons can update items through the REST API, always with the user's own permissions.
 
-00:27:33.692 --> 00:27:36.076
+00:27:53.498 --> 00:27:55.882
 <v Product specialist>Widgets only read data by default.
 
-00:27:36.116 --> 00:27:42.660
+00:27:55.922 --> 00:28:02.466
 <v Product specialist>And the plan always tells you, line by line, what will be read, and what will be written.
 
-00:27:44.461 --> 00:27:47.221
+00:28:04.266 --> 00:28:07.026
 <v Host>What happens when Core SDP is upgraded?
 
-00:27:47.821 --> 00:27:52.300
+00:28:07.626 --> 00:28:12.105
 <v Product specialist>Extensions use the External Actions framework and the REST API.
 
-00:27:52.340 --> 00:27:56.102
+00:28:12.145 --> 00:28:15.907
 <v Product specialist>Still, after an upgrade, retest them in your sandbox.
 
-00:27:56.142 --> 00:28:03.347
+00:28:15.947 --> 00:28:23.152
 <v Product specialist>Some rules can differ between server versions, so re-run the schema step to keep your plans accurate.
 
-00:28:03.387 --> 00:28:08.608
+00:28:23.192 --> 00:28:28.413
 <v Product specialist>The skill even warns you when your schema is more than sixty days old.
 
-00:28:10.407 --> 00:28:13.487
+00:28:30.213 --> 00:28:33.293
 <v Host>Which versions of Core SDP does the kit support?
 
-00:28:14.087 --> 00:28:18.283
+00:28:33.893 --> 00:28:38.089
 <v Product specialist>The current kit targets Core SDP 26.1 and later.
 
-00:28:18.323 --> 00:28:25.935
+00:28:38.129 --> 00:28:45.741
 <v Product specialist>It was verified live on version 26.4, where plugins were built, uploaded and tested.
 
-00:28:27.735 --> 00:28:29.514
+00:28:47.541 --> 00:28:49.320
 <v Host>Who can install extensions?
 
-00:28:30.114 --> 00:28:37.148
+00:28:49.919 --> 00:28:56.953
 <v Product specialist>Someone with permission to upload extensions, using the External Actions editor, or the Extensibility Hub.
 
-00:28:37.188 --> 00:28:41.420
+00:28:56.993 --> 00:29:01.225
 <v Product specialist>And because an extension is available to the whole shared space,
 
-00:28:41.460 --> 00:28:44.863
+00:29:01.265 --> 00:29:04.668
 <v Product specialist>keep that permission to a small group of people.
 
-00:28:46.663 --> 00:28:49.722
+00:29:06.469 --> 00:29:09.528
 <v Host>Will users see a new extension right after the upload?
 
-00:28:50.322 --> 00:28:51.943
+00:29:10.127 --> 00:29:11.748
 <v Product specialist>After a browser refresh.
 
-00:28:51.983 --> 00:28:57.549
+00:29:11.788 --> 00:29:17.354
 <v Product specialist>Buttons then appear where their manifest says, and widgets in the widget gallery.
 
-00:28:57.589 --> 00:29:02.703
+00:29:17.394 --> 00:29:22.508
 <v Product specialist>Sidebars appear once each user turns them on, in the panel preferences.
 
-00:29:04.503 --> 00:29:07.690
+00:29:24.309 --> 00:29:27.496
 <v Host>And how do we remove an extension we no longer need?
 
-00:29:08.290 --> 00:29:12.483
+00:29:28.095 --> 00:29:32.288
 <v Product specialist>In the Extensibility Hub, open Actions Manager, and delete it.
 
-00:29:12.523 --> 00:29:17.329
+00:29:32.328 --> 00:29:37.134
 <v Product specialist>In the External Actions editor, you can also remove its entry and save.
 
-00:29:17.369 --> 00:29:23.850
+00:29:37.174 --> 00:29:43.655
 <v Product specialist>The editor lists the bundles it will delete, so check that they're only the ones you expect.
 
-00:29:25.650 --> 00:29:28.367
+00:29:45.455 --> 00:29:48.172
 <v Host>Can we modify the generated code ourselves?
 
-00:29:28.967 --> 00:29:29.812
+00:29:48.773 --> 00:29:49.618
 <v Product specialist>Absolutely.
 
-00:29:29.852 --> 00:29:35.445
+00:29:49.658 --> 00:29:55.251
 <v Product specialist>It's your code: plain HTML, JavaScript and CSS, in a ZIP you can open.
 
-00:29:35.485 --> 00:29:40.596
+00:29:55.291 --> 00:30:00.402
 <v Product specialist>Generated code is a starting point, not a certified deliverable.
 
-00:29:40.636 --> 00:29:43.652
+00:30:00.442 --> 00:30:03.458
 <v Product specialist>So review it, adapt it, and own it.
 
-00:29:45.453 --> 00:29:46.848
+00:30:05.258 --> 00:30:06.653
 <v Host>Where do I get the skill?
 
-00:29:47.447 --> 00:29:50.419
+00:30:07.253 --> 00:30:10.225
 <v Product specialist>On the OpenText AppDelivery Marketplace.
 
-00:29:50.459 --> 00:29:52.828
+00:30:10.265 --> 00:30:12.634
 <v Product specialist>Search for SDP Plugin Generator.
 
-00:29:52.868 --> 00:29:57.797
+00:30:12.674 --> 00:30:17.603
 <v Product specialist>You'll find the download, the requirements, and the release notes.
 
-00:29:57.837 --> 00:30:03.156
+00:30:17.643 --> 00:30:22.962
 <v Product specialist>And for a step-by-step demo, watch the SDP Academy video on YouTube.
 
-00:30:04.957 --> 00:30:07.226
+00:30:24.762 --> 00:30:27.031
 <v Host>Can the skill build dashboard widgets too?
 
-00:30:07.826 --> 00:30:08.069
+00:30:27.631 --> 00:30:27.874
 <v Product specialist>Yes.
 
-00:30:08.109 --> 00:30:13.516
+00:30:27.914 --> 00:30:33.321
 <v Product specialist>The Marketplace page describes sidebars, toolbar buttons and full-page tools,
 
-00:30:13.556 --> 00:30:20.335
+00:30:33.361 --> 00:30:40.140
 <v Product specialist>and the current kit adds scripted dashboard widgets, like the defects widget you saw earlier.
 
-00:30:22.135 --> 00:30:25.514
+00:30:41.941 --> 00:30:45.320
 <v Host>Can an extension call services outside Core SDP?
 
-00:30:26.114 --> 00:30:29.745
+00:30:45.919 --> 00:30:49.550
 <v Product specialist>It can, but that should be a deliberate, reviewed choice.
 
-00:30:29.785 --> 00:30:36.618
+00:30:49.590 --> 00:30:56.423
 <v Product specialist>The builder warns whenever a plugin calls an outside address, so your reviewer sees it, and can decide.
 
-00:30:38.418 --> 00:30:41.242
+00:30:58.223 --> 00:31:01.047
 <v Host>And what if a plugin shows an error after the upload?
 
-00:30:41.842 --> 00:30:47.315
+00:31:01.647 --> 00:31:07.120
 <v Product specialist>Open the browser console and the network tab, and share what you see with Claude.
 
-00:30:47.355 --> 00:30:52.216
+00:31:07.160 --> 00:31:12.021
 <v Product specialist>The most common cause is a gap in the schema, so re-run the schema step.
 
-00:30:52.256 --> 00:30:57.765
+00:31:12.061 --> 00:31:17.570
 <v Product specialist>Claude then fixes the specific part that failed, rebuilds, and you test again.
 
-00:30:59.765 --> 00:31:02.376
+00:31:19.570 --> 00:31:22.181
 <v Host>Before we close, let's recap the key points.
 
-00:31:03.775 --> 00:31:07.063
+00:31:23.581 --> 00:31:26.869
 <v Host>To sum up: one framework, four places to extend.
 
-00:31:07.103 --> 00:31:13.927
+00:31:26.909 --> 00:31:33.733
 <v Host>Extensions run with each user's permissions, install as a ZIP, and can be generated just by asking.
 
-00:31:13.967 --> 00:31:17.842
+00:31:33.773 --> 00:31:37.648
 <v Host>Always review them, and test them in a sandbox first.
 
-00:31:19.642 --> 00:31:20.764
+00:31:39.447 --> 00:31:40.569
 <v Host>New to extensions?
 
-00:31:20.804 --> 00:31:22.958
+00:31:40.609 --> 00:31:42.763
 <v Host>Start with the examples on GitHub.
 
-00:31:22.998 --> 00:31:30.231
+00:31:42.803 --> 00:31:50.036
 <v Host>Download the Extensibility Hub from the same repository, upload it as a new action, and refresh your browser.
 
-00:31:30.831 --> 00:31:37.669
+00:31:50.637 --> 00:31:57.475
 <v Host>In API Access, the Hub's Actions Manager lets you edit, replace, or delete every installed extension.
 
-00:31:37.709 --> 00:31:41.314
+00:31:57.515 --> 00:32:01.120
 <v Host>And its Public tab installs the examples directly.
 
-00:31:41.714 --> 00:31:45.242
+00:32:01.519 --> 00:32:05.047
 <v Host>Then, create your own, with the SDP Plugin Generator.
 
-00:31:47.242 --> 00:31:52.893
+00:32:07.047 --> 00:32:12.698
 <v Host>You'll find all the links on this recording's page: the examples repository on GitHub,
 
-00:31:52.933 --> 00:31:57.831
+00:32:12.738 --> 00:32:17.636
 <v Host>the SDP Plugin Generator on the Marketplace, and the SDP Academy video.
 
-00:31:58.531 --> 00:32:02.031
+00:32:18.337 --> 00:32:21.837
 <v Product specialist>Thank you all for your time. My advice: start small.
 
-00:32:02.071 --> 00:32:06.184
+00:32:21.877 --> 00:32:25.990
 <v Product specialist>Pick one feature your team has been asking for, and just ask.
 
-00:32:06.224 --> 00:32:09.760
+00:32:26.030 --> 00:32:29.566
 <v Product specialist>You'll be surprised how quickly it comes to life.
 
-00:32:10.461 --> 00:32:14.885
+00:32:30.266 --> 00:32:34.690
 <v Host>Thank you for joining us, and thank you to our product specialist. Happy building!
 
-00:32:17.085 --> 00:32:19.008
+00:32:36.890 --> 00:32:38.813
 <v Host>Your process. Your features.
 
-00:32:19.048 --> 00:32:24.154
+00:32:38.853 --> 00:32:43.959
 <v Host>Find the SDP Plugin Generator on the OpenText AppDelivery Marketplace.

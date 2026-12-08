@@ -1,4 +1,4 @@
-# Voice-over script: Extending Core SDP: External Actions, sidebar plugins and dashboard widgets (6:33)
+# Voice-over script: Extending Core SDP: External Actions, sidebar plugins and dashboard widgets (6:37)
 
 The text spoken in the film, with the time each line starts. The voice is synthetic (Kokoro, voice `af_heart`). To use a human narrator, record these lines at these times and replace the audio track; the captions file uses the same timings.
 
@@ -41,14 +41,14 @@ The text spoken in the film, with the time each line starts. The voice is synthe
 | 4:45 | Hub: Actions Manager | The Hub has two tabs. In Actions Manager, you manage every extension that is installed: External Actions, sidebar panels and widgets. Filter them, then edit, replace, or delete any of them. |
 | 4:59 | Hub: Public tab | In the Public tab, you see every example from the repository, with its type and status. Download any of them, or install it directly from the Hub. |
 | 5:11 | 6 · Create your own | Chapter six. The next step: create your own External Actions, with the Claude Skill. |
-| 5:17 | 6 · Create your own | The SDP Plugin Generator is a free Claude Skill, on the OpenText Marketplace. Describe the extension in plain English. Claude shows you a plan, waits for your go, and builds the ZIP. |
-| 5:29 | 6 · Create your own | The Child Stories sidebar and the defects widget in this lesson were generated this way, and are shown here with sample data. |
-| 5:37 | 6 · Create your own | For a step-by-step demo, watch our companion video, and the SDP Academy video on YouTube. |
-| 5:45 | Knowledge check | Let's check what you've learned. Your testers want related defects next to each story. |
-| 5:51 | Knowledge check | A sidebar plugin. |
-| 5:53 | Knowledge check | Your PMO wants to export the selected features to a spreadsheet. |
-| 5:58 | Knowledge check | An External Action button. |
-| 6:00 | Knowledge check | Your team wants a live count of open defects on its dashboard. |
-| 6:05 | Knowledge check | A dashboard widget. |
-| 6:08 | Key takeaways | To sum up: one framework, four places to extend. Extensions run with each user's permissions, install as a ZIP, and can be generated just by asking. Always review them, and test them in a sandbox first. |
-| 6:24 | Key takeaways | Your process. Your features. Find the SDP Plugin Generator on the OpenText AppDelivery Marketplace. |
+| 5:17 | 6 · Create your own | The SDP Plugin Generator is a free Claude Skill, on the OpenText Marketplace. In a new conversation, type /core-sdp-plugin, then describe the extension in plain English. Claude shows you a plan, waits for your go, and builds the ZIP. |
+| 5:33 | 6 · Create your own | The Child Stories sidebar and the defects widget in this lesson were generated this way, and are shown here with sample data. |
+| 5:41 | 6 · Create your own | For a step-by-step demo, watch our companion video, and the SDP Academy video on YouTube. |
+| 5:49 | Knowledge check | Let's check what you've learned. Your testers want related defects next to each story. |
+| 5:55 | Knowledge check | A sidebar plugin. |
+| 5:56 | Knowledge check | Your PMO wants to export the selected features to a spreadsheet. |
+| 6:02 | Knowledge check | An External Action button. |
+| 6:04 | Knowledge check | Your team wants a live count of open defects on its dashboard. |
+| 6:09 | Knowledge check | A dashboard widget. |
+| 6:12 | Key takeaways | To sum up: one framework, four places to extend. Extensions run with each user's permissions, install as a ZIP, and can be generated just by asking. Always review them, and test them in a sandbox first. |
+| 6:28 | Key takeaways | Your process. Your features. Find the SDP Plugin Generator on the OpenText AppDelivery Marketplace. |

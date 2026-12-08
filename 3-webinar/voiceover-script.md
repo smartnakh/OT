@@ -1,6 +1,6 @@
 # Extend Core SDP, just by asking — webinar voice-over script
 
-Recorded webinar, 32:27. Two synthetic voices: **Host** and **Product specialist**. Timestamps are from the start of the recording.
+Recorded webinar, 32:47. Two synthetic voices: **Host** and **Product specialist**. Timestamps are from the start of the recording.
 
 ## Welcome  `0:00`
 
@@ -234,146 +234,148 @@ Recorded webinar, 32:27. Two synthetic voices: **Host** and **Product specialist
 
 **Host** `19:02` — Here's how it works. Add the skill to Claude. Then, once, run a read-only script in your browser, to capture your workspace's schema: its real entities, fields and phases.
 
-**Host** `19:13` — Now ask for what you need. Claude answers with a Plan of Record, and builds nothing until you say go.
+**Host** `19:13` — Now, in a new conversation, type /core-sdp-plugin, and ask for what you need. Claude answers with a Plan of Record, and builds nothing until you say go.
 
-**Host** `19:19` — You get a ZIP. Test it, review it, and upload it to Core SDP.
+**Host** `19:23` — You get a ZIP. Test it, review it, and upload it to Core SDP.
 
-**Host** `19:25` — You mentioned a schema step earlier. What exactly does it capture?
+**Host** `19:29` — You mentioned a schema step earlier. What exactly does it capture?
 
-**Product specialist** `19:29` — It's what makes the results trustworthy. The kit includes a script that you run once, in your browser console, on your own workspace.
+**Product specialist** `19:34` — It's what makes the results trustworthy. The kit includes a script that you run once, in your browser console, on your own workspace.
 
-**Product specialist** `19:38` — It's plain, readable JavaScript. It only reads, and it only talks to your own Core SDP instance. It saves a file that describes your real entities, fields, phases and modules, including your custom fields.
+**Product specialist** `19:42` — It's plain, readable JavaScript. It only reads, and it only talks to your own Core SDP instance. It saves a file that describes your real entities, fields, phases and modules, including your custom fields.
 
-**Product specialist** `19:55` — You attach that file to the conversation, and from then on, every plan is checked against it. Before you share it with anyone else, a sanitize script can remove the host name, user details and custom field names. And without a schema, the skill still works, in a clearly labeled demo mode.
+**Product specialist** `19:59` — You attach that file to the conversation, and from then on, every plan is checked against it. Before you share it with anyone else, a sanitize script can remove the host name, user details and custom field names. And without a schema, the skill still works, in a clearly labeled demo mode.
 
-**Host** `20:17` — Let's try it. We ask for a sidebar on features that lists the child stories, with phase badges and a progress summary.
+**Host** `20:21` — Let's try it. In a new conversation, we type /core-sdp-plugin, and pick the skill in the list. Do this at the start of every new conversation.
 
-**Host** `20:25` — Claude replies with a Plan of Record: the plugin type, the manifest, the exact REST calls, the fields, and the phases.
+**Host** `20:32` — Then we ask for a sidebar on features that lists the child stories, with phase badges and a progress summary.
 
-**Host** `20:32` — Every line is checked against the schema. This plugin is read-only. And it's in demo mode, because we used the kit's sample schema.
+**Host** `20:39` — Claude replies with a Plan of Record: the plugin type, the manifest, the exact REST calls, the fields, and the phases.
 
-**Product specialist** `20:42` — Take a moment on the plan, because it's your control point. It names the schema it was checked against. It previews the manifest. It lists every REST call, and every field it will read or write. And it flags risks, like a permission the user will need.
+**Host** `20:47` — Every line is checked against the schema. This plugin is read-only. And it's in demo mode, because we used the kit's sample schema.
 
-**Product specialist** `20:58` — If anything is missing from your schema, the plan says so, generation is refused, and you get a suggestion instead. And you can change anything in the plan before you say go.
+**Product specialist** `20:56` — Take a moment on the plan, because it's your control point. It names the schema it was checked against. It previews the manifest. It lists every REST call, and every field it will read or write. And it flags risks, like a permission the user will need.
 
-**Host** `21:11` — Let's see it build.
+**Product specialist** `21:13` — If anything is missing from your schema, the plan says so, generation is refused, and you get a suggestion instead. And you can change anything in the plan before you say go.
 
-**Host** `21:14` — We say go. Claude writes the code, and runs the kit's builder, which checks the package before anything ships.
+**Host** `21:25` — Let's see it build.
 
-**Host** `21:20` — On the first build, it caught an unknown icon name, and a missing refresh handler. Claude fixed them, and rebuilt: zero errors, zero warnings.
+**Host** `21:28` — We say go. Claude writes the code, and runs the kit's builder, which checks the package before anything ships.
 
-**Host** `21:31` — And here's the result: the feature's child stories, with phase badges, a progress bar and filters, plus the version and new-tab buttons that every generated plugin includes.
+**Host** `21:35` — On the first build, it caught an unknown icon name, and a missing refresh handler. Claude fixed them, and rebuilt: zero errors, zero warnings.
 
-**Product specialist** `21:44` — Let's look closer at the result. At the top, the feature, and a summary: how many stories are done, and how many story points. Below, filter chips by phase. Then the list itself, where each id opens the story. And in the title bar, the version button tells you exactly which build you're running.
+**Host** `21:46` — And here's the result: the feature's child stories, with phase badges, a progress bar and filters, plus the version and new-tab buttons that every generated plugin includes.
 
-**Product specialist** `22:06` — What you see in that result isn't an accident. Every generated plugin comes with the same baseline: a title bar with its name, its version, and a button to open it in a new tab. A build number that increases with every build. And a light theme that matches Core SDP.
+**Product specialist** `21:58` — Let's look closer at the result. At the top, the feature, and a summary: how many stories are done, and how many story points. Below, filter chips by phase. Then the list itself, where each id opens the story. And in the title bar, the version button tells you exactly which build you're running.
 
-**Product specialist** `22:25` — On the security side, the builder blocks risky patterns, like inline event handlers, unsafe messages between windows, and unescaped HTML. The plugin checks that it's talking to its own Core SDP origin. And every control has an accessible name, with a keyboard focus you can see.
+**Product specialist** `22:20` — What you see in that result isn't an accident. Every generated plugin comes with the same baseline: a title bar with its name, its version, and a button to open it in a new tab. A build number that increases with every build. And a light theme that matches Core SDP.
 
-**Product specialist** `22:48` — And you don't have to get it perfect the first time. Ask for a change, the way you'd ask a colleague. Add the owner of each story. Highlight the blocked items. Add a button to export the list. Claude updates the plan, rebuilds, and the build number goes up.
+**Product specialist** `22:39` — On the security side, the builder blocks risky patterns, like inline event handlers, unsafe messages between windows, and unescaped HTML. The plugin checks that it's talking to its own Core SDP origin. And every control has an accessible name, with a keyboard focus you can see.
 
-**Host** `23:07` — Need a dashboard view instead? Same approach. Ask for a widget with open defects by severity, configurable by priority, and you get a widget with its own Data tab.
+**Product specialist** `23:02` — And you don't have to get it perfect the first time. Ask for a change, the way you'd ask a colleague. Add the owner of each story. Highlight the blocked items. Add a button to export the list. Claude updates the plan, rebuilds, and the build number goes up.
 
-**Product specialist** `23:19` — The widget follows the same idea. Its Data tab has two settings: group the defects by severity or by priority, and whether to include deferred defects. The settings are saved with each dashboard, so every team can tune its own copy.
+**Host** `23:21` — Need a dashboard view instead? Same approach. Ask for a widget with open defects by severity, configurable by priority, and you get a widget with its own Data tab.
 
-**Host** `23:37` — Guardrails are built in. Ask for something your schema doesn't have, like a user story entity, and Claude refuses, and suggests the right one.
+**Product specialist** `23:33` — The widget follows the same idea. Its Data tab has two settings: group the defects by severity or by priority, and whether to include deferred defects. The settings are saved with each dashboard, so every team can tune its own copy.
 
-**Host** `23:46` — Generated code follows more than a hundred proven patterns, and a shared design system, so it blends into Core SDP.
+**Host** `23:52` — Guardrails are built in. Ask for something your schema doesn't have, like a user story entity, and Claude refuses, and suggests the right one.
 
-**Product specialist** `23:55` — So, what makes a good request? Say who it's for, and where it should appear: which item type, and the list or the details view. Say what it should show, or do. Say whether it only reads, or also writes. And for a button, how big the dialog should be.
+**Host** `24:00` — Generated code follows more than a hundred proven patterns, and a shared design system, so it blends into Core SDP.
 
-**Product specialist** `24:12` — For example: for our QA leads, a button on the defects list that exports the selected defects, with their severity, owner and phase, to a CSV file. Read only, in a medium dialog. That's enough for a precise plan.
+**Product specialist** `24:10` — So, what makes a good request? Say who it's for, and where it should appear: which item type, and the list or the details view. Say what it should show, or do. Say whether it only reads, or also writes. And for a button, how big the dialog should be.
 
-**Host** `24:30` — This is what extensibility means. Every customer can define the features it needs, just by asking.
+**Product specialist** `24:27` — For example: for our QA leads, a button on the defects list that exports the selected defects, with their severity, owner and phase, to a CSV file. Read only, in a medium dialog. That's enough for a precise plan.
 
-**Host** `24:36` — A QA lead, a PMO, a release manager, an administrator: each one can describe a feature, and get a plugin built for their own workspace.
+**Host** `24:44` — This is what extensibility means. Every customer can define the features it needs, just by asking.
 
-**Product specialist** `24:48` — Here's what that looks like across a company. A QA lead asks for related defects beside each story. A PMO asks for a portfolio export. A release manager asks for a readiness gate. And an administrator asks for a tool to review API access keys. Same skill, four different features, each built for its own workspace.
+**Host** `24:51` — A QA lead, a PMO, a release manager, an administrator: each one can describe a feature, and get a plugin built for their own workspace.
 
-**Host** `25:12` — What do you need? Claude with Skills, permission to upload extensions, and one person to run the schema step and do a final code and security review. No programming is needed to ask for an extension. The skill is pre-release, provided as-is, with community support.
+**Product specialist** `25:02` — Here's what that looks like across a company. A QA lead asks for related defects beside each story. A PMO asks for a portfolio export. A release manager asks for a readiness gate. And an administrator asks for a tool to review API access keys. Same skill, four different features, each built for its own workspace.
 
-**Product specialist** `25:31` — Where do you run it? In Claude dot AI, on a Team or Enterprise plan with Skills, in Claude Code, or through the Claude API. You download the kit from the Marketplace as a ZIP file, and add it to Claude as a skill.
+**Host** `25:27` — What do you need? Claude with Skills, permission to upload extensions, and one person to run the schema step and do a final code and security review. No programming is needed to ask for an extension. The skill is pre-release, provided as-is, with community support.
 
-## Part 10 — Your questions  `25:48`
+**Product specialist** `25:45` — Where do you run it? In Claude dot AI, on a Team or Enterprise plan with Skills, in Claude Code, or through the Claude API. You download the kit from the Marketplace as a ZIP file, and add it to Claude as a skill. Then, in each new conversation, type /core-sdp-plugin before you ask.
 
-**Host** `25:49` — Part ten: your questions. Let's go through the ones we hear most often.
+## Part 10 — Your questions  `26:08`
 
-**Host** `25:55` — First question. Do I need to be a developer to use the SDP Plugin Generator?
+**Host** `26:09` — Part ten: your questions. Let's go through the ones we hear most often.
 
-**Product specialist** `26:01` — To ask for an extension, no. Anyone who can describe the need can do it. But you do need one technical person for two tasks: running the schema step once, and doing a final review of the code, including security, before anything goes to production.
+**Host** `26:15` — First question. Do I need to be a developer to use the SDP Plugin Generator?
 
-**Host** `26:19` — Are the examples on GitHub supported by OpenText?
+**Product specialist** `26:21` — To ask for an extension, no. Anyone who can describe the need can do it. But you do need one technical person for two tasks: running the schema step once, and doing a final review of the code, including security, before anything goes to production.
 
-**Product specialist** `26:23` — No. They're examples, not officially supported products. They come with OpenText's notice, and they're provided as pre-release software. Use them to learn, as templates, and to see how far you can go.
+**Host** `26:39` — Are the examples on GitHub supported by OpenText?
 
-**Host** `26:39` — And the Claude Skill itself: is it supported?
+**Product specialist** `26:43` — No. They're examples, not officially supported products. They come with OpenText's notice, and they're provided as pre-release software. Use them to learn, as templates, and to see how far you can go.
 
-**Product specialist** `26:42` — The skill is free, and pre-release. It's provided as-is, with community support through the OpenText Community, and it isn't covered by an OpenText support SLA. Claude licenses are separate, and aren't included.
+**Host** `26:58` — And the Claude Skill itself: is it supported?
 
-**Host** `26:58` — Does any of my data leave my Core SDP instance when I run the schema script?
+**Product specialist** `27:02` — The skill is free, and pre-release. It's provided as-is, with community support through the OpenText Community, and it isn't covered by an OpenText support SLA. Claude licenses are separate, and aren't included.
 
-**Product specialist** `27:04` — The script runs in your browser, and only calls your own instance. It doesn't send anything anywhere else. The schema file it produces is something you choose to share with Claude, in your conversation. If you prefer, sanitize it first.
+**Host** `27:18` — Does any of my data leave my Core SDP instance when I run the schema script?
 
-**Host** `27:21` — Can an extension change data, or only read it?
+**Product specialist** `27:24` — The script runs in your browser, and only calls your own instance. It doesn't send anything anywhere else. The schema file it produces is something you choose to share with Claude, in your conversation. If you prefer, sanitize it first.
 
-**Product specialist** `27:25` — Both are possible. Sidebars and buttons can update items through the REST API, always with the user's own permissions. Widgets only read data by default. And the plan always tells you, line by line, what will be read, and what will be written.
+**Host** `27:41` — Can an extension change data, or only read it?
 
-**Host** `27:44` — What happens when Core SDP is upgraded?
+**Product specialist** `27:45` — Both are possible. Sidebars and buttons can update items through the REST API, always with the user's own permissions. Widgets only read data by default. And the plan always tells you, line by line, what will be read, and what will be written.
 
-**Product specialist** `27:47` — Extensions use the External Actions framework and the REST API. Still, after an upgrade, retest them in your sandbox. Some rules can differ between server versions, so re-run the schema step to keep your plans accurate. The skill even warns you when your schema is more than sixty days old.
+**Host** `28:04` — What happens when Core SDP is upgraded?
 
-**Host** `28:10` — Which versions of Core SDP does the kit support?
+**Product specialist** `28:07` — Extensions use the External Actions framework and the REST API. Still, after an upgrade, retest them in your sandbox. Some rules can differ between server versions, so re-run the schema step to keep your plans accurate. The skill even warns you when your schema is more than sixty days old.
 
-**Product specialist** `28:14` — The current kit targets Core SDP 26.1 and later. It was verified live on version 26.4, where plugins were built, uploaded and tested.
+**Host** `28:30` — Which versions of Core SDP does the kit support?
 
-**Host** `28:27` — Who can install extensions?
+**Product specialist** `28:33` — The current kit targets Core SDP 26.1 and later. It was verified live on version 26.4, where plugins were built, uploaded and tested.
 
-**Product specialist** `28:30` — Someone with permission to upload extensions, using the External Actions editor, or the Extensibility Hub. And because an extension is available to the whole shared space, keep that permission to a small group of people.
+**Host** `28:47` — Who can install extensions?
 
-**Host** `28:46` — Will users see a new extension right after the upload?
+**Product specialist** `28:49` — Someone with permission to upload extensions, using the External Actions editor, or the Extensibility Hub. And because an extension is available to the whole shared space, keep that permission to a small group of people.
 
-**Product specialist** `28:50` — After a browser refresh. Buttons then appear where their manifest says, and widgets in the widget gallery. Sidebars appear once each user turns them on, in the panel preferences.
+**Host** `29:06` — Will users see a new extension right after the upload?
 
-**Host** `29:04` — And how do we remove an extension we no longer need?
+**Product specialist** `29:10` — After a browser refresh. Buttons then appear where their manifest says, and widgets in the widget gallery. Sidebars appear once each user turns them on, in the panel preferences.
 
-**Product specialist** `29:08` — In the Extensibility Hub, open Actions Manager, and delete it. In the External Actions editor, you can also remove its entry and save. The editor lists the bundles it will delete, so check that they're only the ones you expect.
+**Host** `29:24` — And how do we remove an extension we no longer need?
 
-**Host** `29:25` — Can we modify the generated code ourselves?
+**Product specialist** `29:28` — In the Extensibility Hub, open Actions Manager, and delete it. In the External Actions editor, you can also remove its entry and save. The editor lists the bundles it will delete, so check that they're only the ones you expect.
 
-**Product specialist** `29:28` — Absolutely. It's your code: plain HTML, JavaScript and CSS, in a ZIP you can open. Generated code is a starting point, not a certified deliverable. So review it, adapt it, and own it.
+**Host** `29:45` — Can we modify the generated code ourselves?
 
-**Host** `29:45` — Where do I get the skill?
+**Product specialist** `29:48` — Absolutely. It's your code: plain HTML, JavaScript and CSS, in a ZIP you can open. Generated code is a starting point, not a certified deliverable. So review it, adapt it, and own it.
 
-**Product specialist** `29:47` — On the OpenText AppDelivery Marketplace. Search for SDP Plugin Generator. You'll find the download, the requirements, and the release notes. And for a step-by-step demo, watch the SDP Academy video on YouTube.
+**Host** `30:05` — Where do I get the skill?
 
-**Host** `30:04` — Can the skill build dashboard widgets too?
+**Product specialist** `30:07` — On the OpenText AppDelivery Marketplace. Search for SDP Plugin Generator. You'll find the download, the requirements, and the release notes. And for a step-by-step demo, watch the SDP Academy video on YouTube.
 
-**Product specialist** `30:07` — Yes. The Marketplace page describes sidebars, toolbar buttons and full-page tools, and the current kit adds scripted dashboard widgets, like the defects widget you saw earlier.
+**Host** `30:24` — Can the skill build dashboard widgets too?
 
-**Host** `30:22` — Can an extension call services outside Core SDP?
+**Product specialist** `30:27` — Yes. The Marketplace page describes sidebars, toolbar buttons and full-page tools, and the current kit adds scripted dashboard widgets, like the defects widget you saw earlier.
 
-**Product specialist** `30:26` — It can, but that should be a deliberate, reviewed choice. The builder warns whenever a plugin calls an outside address, so your reviewer sees it, and can decide.
+**Host** `30:41` — Can an extension call services outside Core SDP?
 
-**Host** `30:38` — And what if a plugin shows an error after the upload?
+**Product specialist** `30:45` — It can, but that should be a deliberate, reviewed choice. The builder warns whenever a plugin calls an outside address, so your reviewer sees it, and can decide.
 
-**Product specialist** `30:41` — Open the browser console and the network tab, and share what you see with Claude. The most common cause is a gap in the schema, so re-run the schema step. Claude then fixes the specific part that failed, rebuilds, and you test again.
+**Host** `30:58` — And what if a plugin shows an error after the upload?
 
-## Wrap-up  `30:58`
+**Product specialist** `31:01` — Open the browser console and the network tab, and share what you see with Claude. The most common cause is a gap in the schema, so re-run the schema step. Claude then fixes the specific part that failed, rebuilds, and you test again.
 
-**Host** `30:59` — Before we close, let's recap the key points.
+## Wrap-up  `31:18`
 
-**Host** `31:03` — To sum up: one framework, four places to extend. Extensions run with each user's permissions, install as a ZIP, and can be generated just by asking. Always review them, and test them in a sandbox first.
+**Host** `31:19` — Before we close, let's recap the key points.
 
-**Host** `31:19` — New to extensions? Start with the examples on GitHub. Download the Extensibility Hub from the same repository, upload it as a new action, and refresh your browser.
+**Host** `31:23` — To sum up: one framework, four places to extend. Extensions run with each user's permissions, install as a ZIP, and can be generated just by asking. Always review them, and test them in a sandbox first.
 
-**Host** `31:30` — In API Access, the Hub's Actions Manager lets you edit, replace, or delete every installed extension. And its Public tab installs the examples directly.
+**Host** `31:39` — New to extensions? Start with the examples on GitHub. Download the Extensibility Hub from the same repository, upload it as a new action, and refresh your browser.
 
-**Host** `31:41` — Then, create your own, with the SDP Plugin Generator.
+**Host** `31:50` — In API Access, the Hub's Actions Manager lets you edit, replace, or delete every installed extension. And its Public tab installs the examples directly.
 
-**Host** `31:47` — You'll find all the links on this recording's page: the examples repository on GitHub, the SDP Plugin Generator on the Marketplace, and the SDP Academy video.
+**Host** `32:01` — Then, create your own, with the SDP Plugin Generator.
 
-**Product specialist** `31:58` — Thank you all for your time. My advice: start small. Pick one feature your team has been asking for, and just ask. You'll be surprised how quickly it comes to life.
+**Host** `32:07` — You'll find all the links on this recording's page: the examples repository on GitHub, the SDP Plugin Generator on the Marketplace, and the SDP Academy video.
 
-**Host** `32:10` — Thank you for joining us, and thank you to our product specialist. Happy building!
+**Product specialist** `32:18` — Thank you all for your time. My advice: start small. Pick one feature your team has been asking for, and just ask. You'll be surprised how quickly it comes to life.
 
-**Host** `32:17` — Your process. Your features. Find the SDP Plugin Generator on the OpenText AppDelivery Marketplace.
+**Host** `32:30` — Thank you for joining us, and thank you to our product specialist. Happy building!
+
+**Host** `32:36` — Your process. Your features. Find the SDP Plugin Generator on the OpenText AppDelivery Marketplace.
