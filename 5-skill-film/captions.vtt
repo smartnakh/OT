@@ -57,17 +57,17 @@ This is what extensibility means. Every customer can define the features it need
 00:02:45.352 --> 00:02:54.306
 A QA lead, a PMO, a release manager, an administrator: each one can describe a feature, and get a plugin built for their own workspace.
 
-00:02:56.456 --> 00:03:12.898
-What do you need? Claude with Skills, permission to upload extensions, and one person to run the schema step and do a final code and security review. No programming is needed to ask for an extension. The skill is pre-release, provided as-is, with community support.
+00:02:56.456 --> 00:03:13.175
+What do you need? Claude with Skills, a space admin to upload extensions, and one person to run the schema step and do a final code and security review. No programming is needed to ask for an extension. The skill is pre-release, provided as-is, with community support.
 
-00:03:14.648 --> 00:03:25.287
+00:03:14.925 --> 00:03:25.564
 New to extensions? Start with the examples on GitHub. Download the Extensibility Hub from the same repository, upload it as a new action, and refresh your browser.
 
-00:03:25.837 --> 00:03:36.370
+00:03:26.115 --> 00:03:36.648
 In API Access, the Hub's Actions Manager lets you edit, replace, or delete every installed extension. And its Public tab installs the examples directly.
 
-00:03:36.720 --> 00:03:40.298
+00:03:36.997 --> 00:03:40.575
 Then, create your own, with the SDP Plugin Generator.
 
-00:03:42.448 --> 00:03:50.421
+00:03:42.725 --> 00:03:50.698
 Your process. Your features. Just ask. Get the SDP Plugin Generator on the OpenText AppDelivery Marketplace.

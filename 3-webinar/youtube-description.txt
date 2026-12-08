@@ -1,0 +1,42 @@
+Recorded webinar with a host and a product specialist: why extensibility matters, the External Actions framework, sidebar plugins, buttons, widgets and new-tab tools, packaging and governance, the examples and the Extensibility Hub, and how to build your own with the SDP Plugin Generator Claude Skill (type /core-sdp-plugin in a new conversation). Ends with the questions we hear most often.
+
+CHAPTERS
+0:00 Welcome
+1:51 Part 1: Why extensibility
+3:38 Part 2: The External Actions framework
+7:00 Part 3: Sidebar plugins
+8:44 Part 4: External Action buttons
+10:27 Part 5: Dashboard widgets
+12:06 Part 6: Full-page tools, and how to choose
+13:48 Part 7: Package, install and govern
+15:58 Part 8: Get started: examples and the Hub
+17:59 Part 9: Build your own: SDP Plugin Generator
+26:12 Part 10: Your questions
+31:26 Wrap-up
+26:18 FAQ: Do I need to be a developer?
+26:42 FAQ: Are the GitHub examples supported by OpenText?
+27:01 FAQ: Is the Claude Skill supported?
+27:21 FAQ: Does my data leave Core SDP with the schema script?
+27:44 FAQ: Can an extension change data?
+28:06 FAQ: What happens when Core SDP is upgraded?
+28:32 FAQ: Which Core SDP versions are supported?
+28:50 FAQ: Who can install extensions?
+29:13 FAQ: Will users see a new extension right after upload?
+29:31 FAQ: How do we remove an extension?
+29:52 FAQ: Can we modify the generated code?
+30:12 FAQ: Where do I get the skill?
+30:31 FAQ: Can the skill build dashboard widgets?
+30:49 FAQ: Can an extension call outside services?
+31:05 FAQ: What if a plugin shows an error after upload?
+
+LINKS
+- SDP Plugin Generator (OpenText AppDelivery Marketplace): https://marketplace.opentext.com/appdelivery/content/sdp-plugin-generator-claude-skill
+- Examples and Extensibility Hub (GitHub): https://github.com/MicroFocus/octane-external-actions-examples
+- Use skills in Claude (Claude Help Center): https://support.claude.com/en/articles/12512180-use-skills-in-claude
+- Core SDP help, External actions: https://admhelp.microfocus.com/valueedge/en/latest/Online/Content/AdminGuide/custom-buttons.htm
+
+IMPORTANT
+NOTICE: 1) By downloading this content you agree to Marketplace Terms of Service and to Opentext EULA and/or Cloud General Terms and Conditions, as applicable. (https://www.opentext.com/agreements) 2) This plugin is provided solely as a pre-release software.
+The SDP Plugin Generator is free and pre-release, provided as-is with community support only, not covered by OpenText support agreements; Claude access is not included. Generated code is a starting point: review, test and security-validate it before production. The plan and build shown were generated in demo mode, with the kit's sample schema. Some screens recreated for illustration; sample data; synthetic voice-over.
+
+#CoreSDP #OpenText #Extensibility #ClaudeSkills

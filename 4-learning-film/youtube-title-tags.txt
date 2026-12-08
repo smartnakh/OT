@@ -1,0 +1,8 @@
+TITLE (72 chars)
+Extend Core SDP: External Actions, sidebar plugins and dashboard widgets
+
+TAGS
+Core SDP, OpenText, OpenText Core Software Delivery Platform, Core SDP extensibility, External Actions, sidebar plugin, dashboard widget, Extensibility Hub, SDP Plugin Generator, Claude Skill, Claude Skills, Core SDP plugin
+
+SETTINGS
+Category: Science & Technology · Language: English · Captions: upload captions.vtt (English) · Thumbnail: thumbnail.jpg · Altered or synthetic content: yes (synthetic voice-over)

@@ -1,4 +1,4 @@
-# Voice-over script: Extending Core SDP: External Actions, sidebar plugins and dashboard widgets (6:37)
+# Voice-over script: Extending Core SDP: External Actions, sidebar plugins and dashboard widgets (6:41)
 
 The text spoken in the film, with the time each line starts. The voice is synthetic (Kokoro, voice `af_heart`). To use a human narrator, record these lines at these times and replace the audio track; the captions file uses the same timings.
 
@@ -30,25 +30,25 @@ The text spoken in the film, with the time each line starts. The voice is synthe
 | 2:49 | Which one should I use? | Context beside an item: a sidebar. An action on selected items: a button. A shared overview: a widget. A full-page tool: a new tab. |
 | 3:00 | 4 · Package and install | Chapter four: how an extension is packaged. |
 | 3:04 | 4 · Package and install | Every extension is a small ZIP file. The manifest says where it appears, and for which items. The HTML, JavaScript and style files are the page itself. And a version file records the build number. |
-| 3:19 | 4 · Package and install | To install it, someone with permission to upload extensions opens the External Actions editor, chooses Upload Bundle, and selects Upload New Action. Never pick Common: that would overwrite the shared bundle. |
-| 3:32 | 4 · Package and install | Reload Core SDP, open an item, and try it. Always test in a sandbox workspace first. Extensions are trusted code, shared by the whole space. |
-| 3:44 | 5 · How to get started | Chapter five: how to get started. |
-| 3:47 | 5 · How to get started | Start with the examples. The External Actions examples repository on GitHub contains sample sidebar plugins and a dashboard widget, with their source code and screenshots. They show how far you can enrich the solution. |
-| 4:01 | 5 · How to get started | These examples are not officially supported. They come with OpenText's official notice: by downloading them, you agree to the Marketplace Terms of Service and the OpenText license terms, and they are provided as pre-release software. |
-| 4:18 | Install the Extensibility Hub | From the same repository, download the Extensibility Hub. Then, in Core SDP, open the External Actions editor, click Upload Bundle, keep Upload New Action as the purpose, select the bundle, and click OK. |
-| 4:32 | Install the Extensibility Hub | Once it's uploaded, refresh your browser. |
-| 4:36 | Install the Extensibility Hub | Now open the API Access settings. A new Extensibility Hub button appears in the toolbar. |
-| 4:45 | Hub: Actions Manager | The Hub has two tabs. In Actions Manager, you manage every extension that is installed: External Actions, sidebar panels and widgets. Filter them, then edit, replace, or delete any of them. |
-| 4:59 | Hub: Public tab | In the Public tab, you see every example from the repository, with its type and status. Download any of them, or install it directly from the Hub. |
-| 5:11 | 6 · Create your own | Chapter six. The next step: create your own External Actions, with the Claude Skill. |
-| 5:17 | 6 · Create your own | The SDP Plugin Generator is a free Claude Skill, on the OpenText Marketplace. In a new conversation, type /core-sdp-plugin, then describe the extension in plain English. Claude shows you a plan, waits for your go, and builds the ZIP. |
-| 5:33 | 6 · Create your own | The Child Stories sidebar and the defects widget in this lesson were generated this way, and are shown here with sample data. |
-| 5:41 | 6 · Create your own | For a step-by-step demo, watch our companion video, and the SDP Academy video on YouTube. |
-| 5:49 | Knowledge check | Let's check what you've learned. Your testers want related defects next to each story. |
-| 5:55 | Knowledge check | A sidebar plugin. |
-| 5:56 | Knowledge check | Your PMO wants to export the selected features to a spreadsheet. |
-| 6:02 | Knowledge check | An External Action button. |
-| 6:04 | Knowledge check | Your team wants a live count of open defects on its dashboard. |
-| 6:09 | Knowledge check | A dashboard widget. |
-| 6:12 | Key takeaways | To sum up: one framework, four places to extend. Extensions run with each user's permissions, install as a ZIP, and can be generated just by asking. Always review them, and test them in a sandbox first. |
-| 6:28 | Key takeaways | Your process. Your features. Find the SDP Plugin Generator on the OpenText AppDelivery Marketplace. |
+| 3:19 | 4 · Package and install | To install it, a space admin opens the External Actions editor, chooses Upload Bundle, and selects Upload New Action. Only a space admin uploads extensions. The extension is imported at the shared-space level, then activated for each workspace. |
+| 3:35 | 4 · Package and install | Reload Core SDP, open an item, and try it. Always test in a sandbox workspace first. Extensions are trusted code, shared by the whole space. |
+| 3:47 | 5 · How to get started | Chapter five: how to get started. |
+| 3:50 | 5 · How to get started | Start with the examples. The External Actions examples repository on GitHub contains sample sidebar plugins and a dashboard widget, with their source code and screenshots. They show how far you can enrich the solution. |
+| 4:05 | 5 · How to get started | These examples are not officially supported. They come with OpenText's official notice: by downloading them, you agree to the Marketplace Terms of Service and the OpenText license terms, and they are provided as pre-release software. |
+| 4:21 | Install the Extensibility Hub | From the same repository, download the Extensibility Hub. Then, in Core SDP, open the External Actions editor, click Upload Bundle, keep Upload New Action as the purpose, select the bundle, and click OK. |
+| 4:35 | Install the Extensibility Hub | Once it's uploaded, refresh your browser. |
+| 4:40 | Install the Extensibility Hub | Now open the API Access settings. A new Extensibility Hub button appears in the toolbar. |
+| 4:48 | Hub: Actions Manager | The Hub has two tabs. In Actions Manager, you manage every extension that is installed: External Actions, sidebar panels and widgets. Filter them, then edit, replace, or delete any of them. |
+| 5:03 | Hub: Public tab | In the Public tab, you see every example from the repository, with its type and status. Download any of them, or install it directly from the Hub. |
+| 5:14 | 6 · Create your own | Chapter six. The next step: create your own External Actions, with the Claude Skill. |
+| 5:20 | 6 · Create your own | The SDP Plugin Generator is a free Claude Skill, on the OpenText Marketplace. In a new conversation, type /core-sdp-plugin, then describe the extension in plain English. Claude shows you a plan, waits for your go, and builds the ZIP. |
+| 5:37 | 6 · Create your own | The Child Stories sidebar and the defects widget in this lesson were generated this way, and are shown here with sample data. |
+| 5:44 | 6 · Create your own | For a step-by-step demo, watch our companion video, and the SDP Academy video on YouTube. |
+| 5:52 | Knowledge check | Let's check what you've learned. Your testers want related defects next to each story. |
+| 5:58 | Knowledge check | A sidebar plugin. |
+| 6:00 | Knowledge check | Your PMO wants to export the selected features to a spreadsheet. |
+| 6:05 | Knowledge check | An External Action button. |
+| 6:07 | Knowledge check | Your team wants a live count of open defects on its dashboard. |
+| 6:12 | Knowledge check | A dashboard widget. |
+| 6:15 | Key takeaways | To sum up: one framework, four places to extend. Extensions run with each user's permissions, install as a ZIP, and can be generated just by asking. Always review them, and test them in a sandbox first. |
+| 6:31 | Key takeaways | Your process. Your features. Find the SDP Plugin Generator on the OpenText AppDelivery Marketplace. |

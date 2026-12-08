@@ -10,9 +10,9 @@ your own with the SDP Plugin Generator, a Claude Skill (`/core-sdp-plugin`).
 |--------|------|--------|---------|-------------|
 | [`1-series/`](1-series/) | **Extend Core SDP**, a series of four short episodes | 23 min in all | 1080p | Yes |
 | [`2-tutorial/`](2-tutorial/) | **Full tutorial**: install the examples, then build your own plugin with Claude | 34:53 | 720p | Yes |
-| [`3-webinar/`](3-webinar/) | **Webinar**, with a host and a specialist | 32:50 | 720p | No |
-| [`4-learning-film/`](4-learning-film/) | **Learning film**: a short overview of Core SDP extensibility | 6:40 | 1080p | No |
-| [`5-skill-film/`](5-skill-film/) | **Skill film**: the SDP Plugin Generator in under four minutes | 3:55 | 1080p | No |
+| [`3-webinar/`](3-webinar/) | **Webinar**, with a host and a specialist | 32:58 | 720p | Yes |
+| [`4-learning-film/`](4-learning-film/) | **Learning film**: a short overview of Core SDP extensibility | 6:44 | 1080p | Yes |
+| [`5-skill-film/`](5-skill-film/) | **Skill film**: the SDP Plugin Generator in under four minutes | 3:56 | 1080p | Yes |
 
 ### The series episodes
 
@@ -36,9 +36,9 @@ Every film folder uses the same file names:
 | `<film name>.mp4` | The video |
 | `captions.vtt` | English captions |
 | `voiceover-script.md` | The narration, as spoken |
-| `thumbnail.jpg` | 1280×720 YouTube thumbnail (series and tutorial) |
-| `youtube-title-tags.txt` | Title, tags, playlist and upload settings (series and tutorial) |
-| `youtube-description.txt` | Description with chapters and links (series and tutorial) |
+| `thumbnail.jpg` | 1280×720 YouTube thumbnail |
+| `youtube-title-tags.txt` | Title, tags, playlist and upload settings |
+| `youtube-description.txt` | Description with chapters and links |
 
 Every film ends with the OpenText bumper.
 

@@ -1,0 +1,33 @@
+Describe a feature in plain English, check the plan, and get a ZIP ready to upload to Core SDP. A short look at the free SDP Plugin Generator Claude Skill: how it works, what it builds, and what you need.
+
+HOW IT WORKS
+1. Add the skill to Claude, and capture your workspace schema once (a read-only script in your own browser).
+2. In a new conversation, type /core-sdp-plugin, pick the skill in the list, and ask for what you need.
+3. Review the Plan of Record, then say go.
+4. Test the ZIP in a sandbox workspace, review it, and have a space administrator upload it.
+
+CHAPTERS
+0:00 The question
+0:24 What the skill is
+0:35 How it works
+1:02 1 · Ask
+1:21 2 · Approve the plan
+1:38 3 · Build and check
+1:55 The result
+2:08 A dashboard widget
+2:20 Guardrails
+2:38 Everyone can ask
+2:55 What you need
+3:14 How to start
+
+LINKS
+- SDP Plugin Generator (OpenText AppDelivery Marketplace): https://marketplace.opentext.com/appdelivery/content/sdp-plugin-generator-claude-skill
+- Examples and Extensibility Hub (GitHub): https://github.com/MicroFocus/octane-external-actions-examples
+- Use skills in Claude (Claude Help Center): https://support.claude.com/en/articles/12512180-use-skills-in-claude
+- Core SDP help, External actions: https://admhelp.microfocus.com/valueedge/en/latest/Online/Content/AdminGuide/custom-buttons.htm
+
+IMPORTANT
+NOTICE: 1) By downloading this content you agree to Marketplace Terms of Service and to Opentext EULA and/or Cloud General Terms and Conditions, as applicable. (https://www.opentext.com/agreements) 2) This plugin is provided solely as a pre-release software.
+The SDP Plugin Generator is free and pre-release, provided as-is with community support only, not covered by OpenText support agreements; Claude access is not included. Generated code is a starting point: review, test and security-validate it before production. The plan and build shown were generated in demo mode, with the kit's sample schema. Some screens recreated for illustration; sample data; synthetic voice-over.
+
+#CoreSDP #OpenText #Extensibility #ClaudeSkills

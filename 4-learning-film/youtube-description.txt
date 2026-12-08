@@ -1,0 +1,30 @@
+A short lesson on extending OpenText Core Software Delivery Platform with features of your own: the four places you can extend (sidebar plugins, External Action buttons, dashboard widgets, new-tab plugins), how an extension is packaged and installed by a space administrator, how to start with the examples and the Extensibility Hub, and how to build your own with the SDP Plugin Generator (type /core-sdp-plugin in a new Claude conversation).
+
+CHAPTERS
+0:00 Introduction
+0:42 One framework: External Actions
+1:08 1 · Sidebar plugins
+1:39 2 · External Action buttons
+2:13 3 · Dashboard widgets
+2:38 New-tab plugins
+2:46 Which one should I use?
+3:00 4 · Package and install
+3:47 5 · How to get started
+4:20 Install the Extensibility Hub
+4:48 Hub: Actions Manager
+5:02 Hub: Public tab
+5:14 6 · Create your own
+5:52 Knowledge check
+6:15 Key takeaways
+
+LINKS
+- SDP Plugin Generator (OpenText AppDelivery Marketplace): https://marketplace.opentext.com/appdelivery/content/sdp-plugin-generator-claude-skill
+- Examples and Extensibility Hub (GitHub): https://github.com/MicroFocus/octane-external-actions-examples
+- Use skills in Claude (Claude Help Center): https://support.claude.com/en/articles/12512180-use-skills-in-claude
+- Core SDP help, External actions: https://admhelp.microfocus.com/valueedge/en/latest/Online/Content/AdminGuide/custom-buttons.htm
+
+IMPORTANT
+NOTICE: 1) By downloading this content you agree to Marketplace Terms of Service and to Opentext EULA and/or Cloud General Terms and Conditions, as applicable. (https://www.opentext.com/agreements) 2) This plugin is provided solely as a pre-release software.
+The SDP Plugin Generator is free and pre-release, provided as-is with community support only, not covered by OpenText support agreements; Claude access is not included. Generated code is a starting point: review, test and security-validate it before production. The plan and build shown were generated in demo mode, with the kit's sample schema. Some screens recreated for illustration; sample data; synthetic voice-over.
+
+#CoreSDP #OpenText #Extensibility #ClaudeSkills

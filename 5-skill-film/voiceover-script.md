@@ -1,4 +1,4 @@
-# Voice-over script: SDP Plugin Generator: extend Core SDP just by asking (3:52)
+# Voice-over script: SDP Plugin Generator: extend Core SDP just by asking (3:53)
 
 The text spoken in the film, with the time each line starts. The voice is synthetic (Kokoro, voice `af_heart`). To use a human narrator, record these lines at these times and replace the audio track; the captions file uses the same timings.
 
@@ -23,8 +23,8 @@ The text spoken in the film, with the time each line starts. The voice is synthe
 | 2:29 | Guardrails | Generated code follows more than a hundred proven patterns, and a shared design system, so it blends into Core SDP. |
 | 2:38 | Everyone can ask | This is what extensibility means. Every customer can define the features it needs, just by asking. |
 | 2:45 | Everyone can ask | A QA lead, a PMO, a release manager, an administrator: each one can describe a feature, and get a plugin built for their own workspace. |
-| 2:56 | What you need | What do you need? Claude with Skills, permission to upload extensions, and one person to run the schema step and do a final code and security review. No programming is needed to ask for an extension. The skill is pre-release, provided as-is, with community support. |
+| 2:56 | What you need | What do you need? Claude with Skills, a space admin to upload extensions, and one person to run the schema step and do a final code and security review. No programming is needed to ask for an extension. The skill is pre-release, provided as-is, with community support. |
 | 3:14 | How to start | New to extensions? Start with the examples on GitHub. Download the Extensibility Hub from the same repository, upload it as a new action, and refresh your browser. |
-| 3:25 | How to start | In API Access, the Hub's Actions Manager lets you edit, replace, or delete every installed extension. And its Public tab installs the examples directly. |
+| 3:26 | How to start | In API Access, the Hub's Actions Manager lets you edit, replace, or delete every installed extension. And its Public tab installs the examples directly. |
 | 3:36 | How to start | Then, create your own, with the SDP Plugin Generator. |
 | 3:42 | How to start | Your process. Your features. Just ask. Get the SDP Plugin Generator on the OpenText AppDelivery Marketplace. |
