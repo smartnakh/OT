@@ -1,0 +1,14 @@
+TITLE (93 chars)
+Install Core SDP extensions with the Extensibility Hub, step by step | Extend Core SDP, Ep. 2
+
+TAGS
+Core SDP, OpenText, OpenText Core Software Delivery Platform, Extend Core SDP, External Actions, Extensibility Hub, Core SDP examples, External action editor, install Core SDP extension, Core SDP admin
+
+PLAYLIST
+Extend Core SDP (episode 2 of 4)
+
+SETTINGS
+Category: Science & Technology · Language: English · Captions: upload captions.vtt (English) · Thumbnail: thumbnail.jpg · Altered or synthetic content: yes (synthetic voice-over)
+
+END SCREEN
+From 5:46 to the end (end card 5:46–6:01, then the 2.5 s OpenText bumper). Place a video element over the left slot (episode 3) and the playlist over the right slot (the whole series).

@@ -1,0 +1,392 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:02.728
+This panel isn't built into Core SDP.
+
+2
+00:00:02.768 --> 00:00:07.400
+It's an extension: a feature
+added on top, without waiting for a release.
+
+3
+00:00:07.440 --> 00:00:10.954
+Here's how extensions work, and
+what you can build.
+
+4
+00:00:13.104 --> 00:00:18.037
+Welcome to this four-part series on extending
+OpenText Core Software Delivery
+
+5
+00:00:18.077 --> 00:00:18.618
+Platform.
+
+6
+00:00:18.658 --> 00:00:22.783
+Each episode stands on
+its own, and takes about six minutes.
+
+7
+00:00:24.333 --> 00:00:28.857
+This first one covers how extensions work,
+and the four types you can build.
+
+8
+00:00:28.897 --> 00:00:30.479
+Already familiar with them?
+
+9
+00:00:30.519 --> 00:00:35.634
+Jump to episode two, and install
+your first extension with the Extensibility Hub.
+
+10
+00:00:39.984 --> 00:00:43.324
+Every team has its own
+process, and its own wish list.
+
+11
+00:00:43.364 --> 00:00:46.767
+A readiness check that
+follows your definition of done.
+
+12
+00:00:46.807 --> 00:00:50.147
+A panel with exactly
+the fields your auditors look at.
+
+13
+00:00:50.187 --> 00:00:53.567
+An export in the format your
+finance team expects.
+
+14
+00:00:55.817 --> 00:01:00.937
+A roadmap that serves thousands of customers may
+never get to needs this specific.
+
+15
+00:01:00.977 --> 00:01:05.467
+Extensions close that gap: you add your own
+features on top of Core SDP,
+
+16
+00:01:05.507 --> 00:01:09.784
+without changing the product,
+and without waiting for a release.
+
+17
+00:01:12.035 --> 00:01:14.395
+And they work within your security model.
+
+18
+00:01:14.435 --> 00:01:16.737
+Extensions live right where people work,
+
+19
+00:01:16.777 --> 00:01:19.839
+and run with each user's own
+session and permissions:
+
+20
+00:01:19.879 --> 00:01:22.766
+never more rights
+than that user, but all of them.
+
+21
+00:01:22.806 --> 00:01:26.454
+That's why every extension
+gets a review before it's installed.
+
+22
+00:01:26.494 --> 00:01:30.025
+And they're yours: you
+decide what they do, who reviews them,
+
+23
+00:01:30.065 --> 00:01:31.954
+and where they're installed.
+
+24
+00:01:36.404 --> 00:01:40.194
+All extensions use one
+framework, called External Actions.
+
+25
+00:01:40.234 --> 00:01:45.146
+When a user opens a panel or clicks
+a button, Core SDP loads your web page,
+
+26
+00:01:45.186 --> 00:01:49.834
+and passes the context in its address: the
+shared space, the workspace,
+
+27
+00:01:49.874 --> 00:01:52.633
+the item type, and the selected items.
+
+28
+00:01:53.483 --> 00:01:58.766
+Your page then calls the Core SDP REST API,
+with the user's own session,
+
+29
+00:01:58.806 --> 00:02:00.466
+to read or update data.
+
+30
+00:02:00.506 --> 00:02:04.680
+And it can ask Core SDP to refresh
+the item, or the list,
+
+31
+00:02:04.720 --> 00:02:07.557
+so users see the change right away.
+
+32
+00:02:09.807 --> 00:02:14.506
+Where an extension appears is
+described in one small file, the manifest.
+
+33
+00:02:14.546 --> 00:02:15.690
+Here's a real one.
+
+34
+00:02:15.730 --> 00:02:17.862
+Name, title and icon identify it.
+
+35
+00:02:17.902 --> 00:02:22.338
+Entity type and views say which items it
+applies to: here, features,
+
+36
+00:02:22.378 --> 00:02:24.312
+in the list and details views.
+
+37
+00:02:24.352 --> 00:02:27.735
+The mode block makes
+it a side panel in the backlog.
+
+38
+00:02:27.775 --> 00:02:31.710
+And the URL says which
+page to open, with which context.
+
+39
+00:02:32.560 --> 00:02:35.576
+Change one setting, and you
+get another type.
+
+40
+00:02:35.616 --> 00:02:37.953
+Mode widget makes a dashboard tile.
+
+41
+00:02:37.993 --> 00:02:41.417
+No mode, and a dialog
+size, makes a toolbar button.
+
+42
+00:02:41.457 --> 00:02:44.287
+No mode and no dialog opens a new tab.
+
+43
+00:02:46.537 --> 00:02:51.514
+The page and its manifest travel together
+in a ZIP file, called a bundle.
+
+44
+00:02:51.554 --> 00:02:55.790
+Core SDP hosts it for
+you, so there's no server to deploy.
+
+45
+00:02:58.040 --> 00:03:02.160
+One more point. Only a space
+administrator can upload extensions.
+
+46
+00:03:02.200 --> 00:03:06.000
+Each one is imported once,
+at the level of the shared space,
+
+47
+00:03:06.040 --> 00:03:09.776
+and the administrator
+then activates it for all workspaces,
+
+48
+00:03:09.816 --> 00:03:11.888
+or only for the ones they choose.
+
+49
+00:03:11.928 --> 00:03:15.442
+That's why every first upload
+belongs in a sandbox.
+
+50
+00:03:19.892 --> 00:03:25.006
+Now, the four types, with real
+examples from the public examples repository.
+
+51
+00:03:27.256 --> 00:03:30.816
+Sidebar plugins add
+a panel beside the selected item.
+
+52
+00:03:30.856 --> 00:03:35.978
+The Work Items plugin lists the
+defects and stories of the selected feature.
+
+53
+00:03:36.018 --> 00:03:40.529
+The WSJF plugin shows a feature's
+weighted shortest job first data,
+
+54
+00:03:40.569 --> 00:03:44.487
+and lets you update
+its job size right from the panel.
+
+55
+00:03:45.337 --> 00:03:49.266
+And the Custom Preview example shows
+every value a plugin receives,
+
+56
+00:03:49.306 --> 00:03:53.822
+and every event it can send:
+the best reference when you start your own.
+
+57
+00:03:56.072 --> 00:04:00.635
+External Action buttons sit
+in the toolbar of a list or a details page,
+
+58
+00:04:00.675 --> 00:04:05.563
+and act on one item or on the whole
+selection: a readiness check, an export,
+
+59
+00:04:05.603 --> 00:04:06.471
+a bulk update.
+
+60
+00:04:06.511 --> 00:04:10.944
+When a button writes data,
+it shows a preview, asks for confirmation,
+
+61
+00:04:10.984 --> 00:04:12.855
+and reports what changed.
+
+62
+00:04:15.105 --> 00:04:18.163
+Dashboard widgets
+give the team a shared overview.
+
+63
+00:04:18.203 --> 00:04:20.766
+This one analyzes the backlog by priority,
+
+64
+00:04:20.806 --> 00:04:23.678
+and each row drills down to
+the matching items.
+
+65
+00:04:23.718 --> 00:04:27.686
+The dashboard owner picks the data in
+the widget's settings.
+
+66
+00:04:29.936 --> 00:04:34.402
+And new-tab plugins are complete web
+pages in their own browser tab:
+
+67
+00:04:34.442 --> 00:04:38.933
+ideal for boards, importers, or views
+across several workspaces.
+
+68
+00:04:41.183 --> 00:04:43.746
+Across a company, it looks like this.
+
+69
+00:04:43.786 --> 00:04:47.475
+A QA lead asks for
+related defects beside each story.
+
+70
+00:04:47.515 --> 00:04:49.866
+A PMO asks for a portfolio export.
+
+71
+00:04:49.906 --> 00:04:52.962
+A release manager asks for a
+readiness gate.
+
+72
+00:04:53.002 --> 00:04:56.558
+Different needs,
+each met by its own extension.
+
+73
+00:04:58.808 --> 00:05:01.369
+Where to start? With a read-only sidebar.
+
+74
+00:05:01.409 --> 00:05:06.253
+It's low risk, useful from day
+one, and it teaches your team the whole cycle:
+
+75
+00:05:06.293 --> 00:05:08.637
+request, review, upload and test.
+
+76
+00:05:10.887 --> 00:05:13.992
+Let's recap. One
+framework, External Actions.
+
+77
+00:05:14.032 --> 00:05:17.976
+Four types: sidebars,
+buttons, widgets and new-tab tools.
+
+78
+00:05:18.016 --> 00:05:23.788
+Each one is a web page and a manifest, in a
+bundle that Core SDP hosts for you.
+
+79
+00:05:26.337 --> 00:05:30.413
+In episode two, you'll install
+the Extensibility Hub, and from there,
+
+80
+00:05:30.453 --> 00:05:33.813
+install and manage ready-made
+extensions in a few clicks.
+
+81
+00:05:33.853 --> 00:05:37.869
+Then, in episodes three and
+four, you'll build your own with Claude,
+
+82
+00:05:37.909 --> 00:05:39.301
+just by describing them.
+
+83
+00:05:39.341 --> 00:05:41.798
+All the links are in the description.

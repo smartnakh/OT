@@ -1,0 +1,369 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:03.211
+One request in Claude. One plan to check.
+
+2
+00:00:03.251 --> 00:00:05.853
+And this sidebar, running in Core SDP.
+
+3
+00:00:05.893 --> 00:00:08.159
+Let's build it, step by step.
+
+4
+00:00:10.309 --> 00:00:14.867
+In this episode, you'll create
+your own Core SDP extension with Claude,
+
+5
+00:00:14.907 --> 00:00:15.709
+step by step.
+
+6
+00:00:15.749 --> 00:00:18.947
+Then you'll improve
+extensions that already exist,
+
+7
+00:00:18.987 --> 00:00:23.316
+whether they come from the
+examples repository, or from Claude.
+
+8
+00:00:24.867 --> 00:00:30.084
+Before you start, you need three things: the SDP
+Plugin Generator skill in Claude,
+
+9
+00:00:30.124 --> 00:00:33.418
+your workspace schema file, and a
+sandbox workspace.
+
+10
+00:00:33.458 --> 00:00:37.682
+Episode three shows how
+to set them up, in about five minutes.
+
+11
+00:00:42.232 --> 00:00:47.654
+Step one: ask. Start a new conversation in
+Claude, and type /core-sdp-plugin.
+
+12
+00:00:47.694 --> 00:00:51.060
+Pick the SDP Plugin Generator
+skill in the list.
+
+13
+00:00:51.100 --> 00:00:54.394
+Do this at the start of every
+new conversation:
+
+14
+00:00:54.434 --> 00:00:57.309
+it tells Claude to use the generator.
+
+15
+00:00:58.859 --> 00:01:02.505
+Then attach your schema file, and
+describe what you need.
+
+16
+00:01:02.545 --> 00:01:05.480
+A good request says
+five things. Who it's for.
+
+17
+00:01:05.520 --> 00:01:10.589
+Where it appears: which item type,
+list or details view. What it shows or does.
+
+18
+00:01:10.629 --> 00:01:13.046
+Whether it only reads, or also writes.
+
+19
+00:01:13.086 --> 00:01:15.600
+And, for a button, the dialog size.
+
+20
+00:01:16.349 --> 00:01:18.699
+Here's ours: for our product owners,
+
+21
+00:01:18.739 --> 00:01:22.218
+a sidebar on features that lists
+their child stories,
+
+22
+00:01:22.258 --> 00:01:25.206
+with their phase
+and story points. Read only.
+
+23
+00:01:25.246 --> 00:01:27.820
+And no dialog size: it's a sidebar.
+
+24
+00:01:32.571 --> 00:01:34.780
+Claude answers with a plan of record.
+
+25
+00:01:34.820 --> 00:01:36.239
+It's your control point.
+
+26
+00:01:36.279 --> 00:01:40.737
+It names the schema it was checked against:
+here, the kit's sample schema,
+
+27
+00:01:40.777 --> 00:01:43.169
+because this demo has no real workspace.
+
+28
+00:01:43.209 --> 00:01:48.214
+It previews the manifest, lists every REST call
+and every field it reads or writes,
+
+29
+00:01:48.254 --> 00:01:51.786
+and flags risks, like a permission
+the user will need.
+
+30
+00:01:54.036 --> 00:01:57.048
+If something isn't
+in your schema, the plan says so,
+
+31
+00:01:57.088 --> 00:02:00.101
+and suggests an alternative
+instead of inventing it.
+
+32
+00:02:00.141 --> 00:02:01.568
+Change anything you like.
+
+33
+00:02:01.608 --> 00:02:03.971
+When the plan is right, just say go.
+
+34
+00:02:08.421 --> 00:02:12.796
+Claude writes the code, and
+runs the builder, which checks the package.
+
+35
+00:02:12.836 --> 00:02:17.833
+You get a ZIP file, and a validation report:
+here, zero errors and zero warnings.
+
+36
+00:02:17.873 --> 00:02:21.938
+If the builder finds a problem, Claude
+fixes it, and builds again,
+
+37
+00:02:21.978 --> 00:02:24.031
+before you ever see the file.
+
+38
+00:02:28.681 --> 00:02:29.916
+Step four: upload.
+
+39
+00:02:29.956 --> 00:02:35.299
+As a space administrator, open
+Settings, Management, External action editor.
+
+40
+00:02:35.339 --> 00:02:40.541
+Click Upload Bundle, set the purpose to
+Upload New Action, choose the ZIP,
+
+41
+00:02:40.581 --> 00:02:41.462
+and click OK.
+
+42
+00:02:41.502 --> 00:02:43.523
+Then reload your browser.
+
+43
+00:02:45.473 --> 00:02:50.481
+Turn it on: open a feature, click
+Manage sidebar tabs, switch on Child Stories,
+
+44
+00:02:50.521 --> 00:02:51.504
+and click Apply.
+
+45
+00:02:51.544 --> 00:02:56.680
+Here's the result: the feature, how
+many stories are done, filter chips by phase,
+
+46
+00:02:56.720 --> 00:02:59.910
+and the stories, where each id
+opens the item.
+
+47
+00:03:02.160 --> 00:03:07.540
+Now test it like your users will:
+an item with no data, switching between items,
+
+48
+00:03:07.580 --> 00:03:11.285
+and the same numbers as the same
+query in Core SDP.
+
+49
+00:03:15.735 --> 00:03:19.499
+To improve it, ask for a
+change, the way you'd ask a colleague.
+
+50
+00:03:19.539 --> 00:03:21.189
+Add the owner of each story.
+
+51
+00:03:21.229 --> 00:03:22.880
+Highlight the blocked items.
+
+52
+00:03:22.920 --> 00:03:26.502
+Claude updates the plan,
+waits for your go, and rebuilds it,
+
+53
+00:03:26.542 --> 00:03:28.422
+with a higher build number.
+
+54
+00:03:30.672 --> 00:03:35.125
+The same works for any extension: one
+from the examples repository,
+
+55
+00:03:35.165 --> 00:03:36.801
+or one a colleague built.
+
+56
+00:03:36.841 --> 00:03:40.959
+In the Hub's Actions Manager, choose
+Download, to get its ZIP.
+
+57
+00:03:40.999 --> 00:03:44.580
+Start a new Claude conversation
+with /core-sdp-plugin,
+
+58
+00:03:44.620 --> 00:03:49.140
+attach the ZIP and your schema,
+and describe the change, or the bug.
+
+59
+00:03:49.180 --> 00:03:53.855
+For example: add the release
+of each item to the Work Items panel.
+
+60
+00:03:54.605 --> 00:03:58.916
+Claude reads the existing code,
+shows a plan of exactly what will change,
+
+61
+00:03:58.956 --> 00:04:00.227
+and waits for your go.
+
+62
+00:04:00.267 --> 00:04:02.364
+Then it builds the new version.
+
+63
+00:04:04.515 --> 00:04:08.106
+To ship any new version, open the
+Hub's Actions Manager,
+
+64
+00:04:08.146 --> 00:04:10.505
+and choose Replace on that extension.
+
+65
+00:04:10.545 --> 00:04:14.621
+Pick the new ZIP, then
+reload your browser, and test again.
+
+66
+00:04:18.971 --> 00:04:23.781
+If something fails, take a screenshot of what
+you see, or copy the error message,
+
+67
+00:04:23.821 --> 00:04:25.278
+and share it with Claude.
+
+68
+00:04:25.318 --> 00:04:29.050
+The most common cause is
+a gap in the schema: capture it again,
+
+69
+00:04:29.090 --> 00:04:31.616
+and Claude fixes the part that failed.
+
+70
+00:04:32.465 --> 00:04:36.403
+When you're happy with it
+in the sandbox, follow your usual review:
+
+71
+00:04:36.443 --> 00:04:40.560
+a code and security review,
+an owner, and a short note for your users.
+
+72
+00:04:40.600 --> 00:04:43.403
+Then upload it
+to the space your teams use.
+
+73
+00:04:45.753 --> 00:04:46.846
+That's the series.
+
+74
+00:04:46.886 --> 00:04:49.806
+Extensions add the
+features your teams ask for.
+
+75
+00:04:49.846 --> 00:04:52.829
+The Extensibility
+Hub installs and manages them.
+
+76
+00:04:52.869 --> 00:04:57.740
+And with the SDP Plugin Generator, you build
+them by describing what you need,
+
+77
+00:04:57.780 --> 00:05:00.360
+with a quick review before they ship.
+
+78
+00:05:02.511 --> 00:05:04.633
+All the links are in the description.
+
+79
+00:05:04.673 --> 00:05:08.198
+Pick one feature your team has been
+asking for, and just ask.
+
+80
+00:05:08.238 --> 00:05:10.825
+Thanks for watching, and happy building.

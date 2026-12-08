@@ -1,0 +1,15 @@
+TITLE (98 characters, limit 100)
+Core SDP Extensibility, step by step: install the examples, then build your own plugin with Claude
+
+ALTERNATIVE TITLE
+Extend OpenText Core SDP: sidebars, buttons, widgets and the SDP Plugin Generator (full tutorial)
+
+TAGS (comma-separated, paste into YouTube Studio > Details > Show more > Tags)
+Core SDP, OpenText Core Software Delivery Platform, Core SDP extensibility, Core SDP plugin, sidebar plugin, external action, external actions editor, dashboard widget, scripted widget, Extensibility Hub, SDP Plugin Generator, Claude Skills, Claude, AI plugin generator, DevOps, agile tools, tutorial, OpenText
+
+SETTINGS
+Category: Science & Technology
+Language and captions: English; upload the .vtt file under Subtitles
+Altered or synthetic content: the voice-over is synthetic. Answer per YouTube's current guidance (a synthetic narrator reading a script is usually not "realistic altered content", but check)
+Audience: not made for kids
+Chapters: automatic from the description (first timestamp 0:00)

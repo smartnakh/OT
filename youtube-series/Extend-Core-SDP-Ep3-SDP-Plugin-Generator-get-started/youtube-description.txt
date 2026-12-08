@@ -1,0 +1,40 @@
+Episode 3 of 4 · Extend Core SDP
+Set up the SDP Plugin Generator, a free, pre-release Claude Skill from OpenText, in three steps. No coding needed: describe the extension in plain English, review the plan, say "go", and Claude writes the code and packages a ZIP ready to upload to Core SDP.
+
+WHAT YOU NEED
+- Core SDP 26.1 or later, and a sandbox workspace
+- Claude with Skills: Claude.ai Team or Enterprise with Skills enabled, Claude Code, or the Claude API
+- A space administrator to upload the result (you, or a colleague)
+
+STEP BY STEP
+1. Download: OpenText AppDelivery Marketplace → SDP Plugin Generator → read the description, requirements and notice → Download. Keep the ZIP as it is.
+2. Add it to Claude: Settings → Capabilities → turn on "Code execution and file creation" → Customize → Skills → + → Create skill → Upload a skill → select the ZIP → make sure the toggle is on. Team/Enterprise: an owner may need to allow skills. Claude Code / API: add the skill folder to your environment.
+   Use it: in every new conversation, type /core-sdp-plugin first and pick the skill in the list.
+3. Capture your workspace schema (recommended): in the kit, open scripts/core-sdp-introspect.js.txt → select all, copy → sign in to your sandbox workspace in Chrome or Edge → F12 → Console (type "allow pasting" the first time) → paste → Enter → after 1-3 minutes a core-sdp-schema JSON file downloads. Read-only, same origin. Without it, the skill runs in a labeled demo mode.
+Before production, a technical colleague reviews and tests what Claude built, like any code you deploy.
+
+CHAPTERS
+0:00 Welcome
+0:37 How it works
+1:41 What you need
+2:03 Step 1: Download the skill
+2:43 Step 2: Add it to Claude
+3:40 Step 3: Capture your workspace schema
+4:40 Recap and next episode
+
+THE SERIES: EXTEND CORE SDP (four episodes, each one stands on its own)
+1. What are Core SDP extensions?
+2. Install extensions with the Extensibility Hub
+3. SDP Plugin Generator: get started  (this video)
+4. Build and improve extensions with Claude
+
+LINKS
+- SDP Plugin Generator (OpenText AppDelivery Marketplace): https://marketplace.opentext.com/appdelivery/content/sdp-plugin-generator-claude-skill
+- Use skills in Claude (Claude Help Center): https://support.claude.com/en/articles/12512180-use-skills-in-claude
+- Demo video: https://www.youtube.com/watch?v=Gzx0hQqxhJ8
+
+IMPORTANT
+NOTICE: 1) By downloading this content you agree to Marketplace Terms of Service and to Opentext EULA and/or Cloud General Terms and Conditions, as applicable. (https://www.opentext.com/agreements) 2) This plugin is provided solely as a pre-release software.
+The SDP Plugin Generator is free and pre-release, provided as-is with community support only, not covered by OpenText support agreements; Claude access is not included. Generated code is a starting point: review, test and security-validate it in a sandbox before production. Some screens recreated for illustration; synthetic voice-over.
+
+#CoreSDP #OpenText #Extensibility #ClaudeSkills

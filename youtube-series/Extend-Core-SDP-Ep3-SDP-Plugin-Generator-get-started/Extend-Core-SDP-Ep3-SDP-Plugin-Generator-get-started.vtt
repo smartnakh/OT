@@ -1,0 +1,333 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:03.555
+Describe a feature in Claude.
+Check the plan.
+
+2
+00:00:03.595 --> 00:00:06.679
+Get a ZIP file,
+ready to upload to Core SDP.
+
+3
+00:00:06.719 --> 00:00:09.738
+It all starts with a five-minute setup.
+
+4
+00:00:11.888 --> 00:00:16.844
+What if you could build your own
+Core SDP extension, just by describing it?
+
+5
+00:00:16.884 --> 00:00:20.574
+In this episode, you'll set up the
+SDP Plugin Generator,
+
+6
+00:00:20.614 --> 00:00:24.661
+a free Claude Skill from OpenText,
+in about five minutes.
+
+7
+00:00:26.211 --> 00:00:29.165
+And here's the good
+news: you don't need to write code.
+
+8
+00:00:29.205 --> 00:00:32.323
+If you can explain what
+your team needs, you can build it.
+
+9
+00:00:32.363 --> 00:00:36.424
+You describe the feature in
+plain English, and Claude writes the code.
+
+10
+00:00:40.773 --> 00:00:41.989
+Here's how it works.
+
+11
+00:00:42.029 --> 00:00:47.141
+You ask for a feature: a sidebar,
+a button, a dashboard widget, or a new-tab tool.
+
+12
+00:00:47.181 --> 00:00:52.103
+Claude answers with a plan, in plain language:
+where it appears, what it reads,
+
+13
+00:00:52.143 --> 00:00:53.360
+and what it changes.
+
+14
+00:00:53.400 --> 00:00:55.786
+Nothing is built until you say go.
+
+15
+00:00:58.036 --> 00:01:02.441
+Then Claude writes the code,
+and a builder checks and packages it.
+
+16
+00:01:02.481 --> 00:01:07.715
+You get a ZIP file, ready to upload to Core
+SDP, like any other extension.
+
+17
+00:01:09.965 --> 00:01:15.018
+Behind the scenes, the kit carries more than a
+hundred proven patterns from real
+
+18
+00:01:15.058 --> 00:01:20.111
+plugins, a design system, and the Core SDP icon
+set, so everything looks native.
+
+19
+00:01:20.151 --> 00:01:23.485
+And every plan is checked against
+your own workspace,
+
+20
+00:01:23.525 --> 00:01:26.386
+so the fields it uses really exist there.
+
+21
+00:01:28.636 --> 00:01:32.307
+One thing stays the same as with any
+code: before production,
+
+22
+00:01:32.347 --> 00:01:35.835
+a technical colleague
+reviews and tests what Claude built.
+
+23
+00:01:35.875 --> 00:01:39.531
+The plan, and the readable code,
+make that review quick.
+
+24
+00:01:44.081 --> 00:01:45.533
+Here's what you need.
+
+25
+00:01:45.573 --> 00:01:48.944
+Core SDP 26.1 or
+later, and a sandbox workspace.
+
+26
+00:01:48.984 --> 00:01:54.557
+A Claude plan with Skills: Team
+or Enterprise with Skills enabled, Claude Code,
+
+27
+00:01:54.597 --> 00:01:55.836
+or the Claude API.
+
+28
+00:01:55.876 --> 00:02:01.952
+And, to upload the result, a space
+administrator: that may be you, or a colleague.
+
+29
+00:02:06.703 --> 00:02:08.679
+Step one: download the skill.
+
+30
+00:02:08.719 --> 00:02:14.172
+Open the OpenText AppDelivery Marketplace, and
+search for SDP Plugin Generator.
+
+31
+00:02:14.212 --> 00:02:16.617
+The link is in the description.
+
+32
+00:02:17.567 --> 00:02:21.139
+Read the description
+and the notice, then click Download.
+
+33
+00:02:21.179 --> 00:02:24.153
+You get a small
+ZIP file. Keep it as it is.
+
+34
+00:02:26.103 --> 00:02:31.146
+The skill is free, pre-release software,
+provided as-is, with community support.
+
+35
+00:02:31.186 --> 00:02:35.276
+By downloading it, you agree
+to the Marketplace Terms of Service,
+
+36
+00:02:35.316 --> 00:02:39.851
+and to the OpenText EULA, and/or the Cloud
+General Terms and Conditions,
+
+37
+00:02:39.891 --> 00:02:41.030
+as applicable.
+
+38
+00:02:46.180 --> 00:02:47.901
+Step two: add it to Claude.
+
+39
+00:02:47.941 --> 00:02:50.770
+In Claude, open
+Settings, then Capabilities,
+
+40
+00:02:50.810 --> 00:02:54.515
+and make sure Code
+execution and file creation is on.
+
+41
+00:02:55.365 --> 00:02:57.574
+Then go to Customize, then Skills.
+
+42
+00:02:57.614 --> 00:03:01.674
+Click the plus button, then
+Create skill, then Upload a skill,
+
+43
+00:03:01.714 --> 00:03:03.551
+and select the ZIP file.
+
+44
+00:03:04.601 --> 00:03:06.463
+The skill appears in your list.
+
+45
+00:03:06.503 --> 00:03:08.119
+Make sure its toggle is on.
+
+46
+00:03:08.159 --> 00:03:12.107
+On a Team or Enterprise plan, if you
+don't see the upload option,
+
+47
+00:03:12.147 --> 00:03:15.219
+ask your Claude
+administrator to allow skills.
+
+48
+00:03:17.369 --> 00:03:19.954
+In Claude Code, or through the Claude API,
+
+49
+00:03:19.994 --> 00:03:23.870
+you add the same skill
+folder to your environment instead.
+
+50
+00:03:26.120 --> 00:03:30.724
+To use the skill, start a new
+conversation, and type /core-sdp-plugin.
+
+51
+00:03:30.764 --> 00:03:32.051
+Pick it in the list.
+
+52
+00:03:32.091 --> 00:03:35.169
+Do this at the start of every
+new conversation.
+
+53
+00:03:35.209 --> 00:03:39.639
+Claude's first answer then shows the
+disclaimer and the notice.
+
+54
+00:03:43.589 --> 00:03:46.941
+Step three, recommended: capture
+your workspace schema.
+
+55
+00:03:46.981 --> 00:03:49.407
+It's what makes the results trustworthy:
+
+56
+00:03:49.447 --> 00:03:53.601
+every plan is checked against your real
+entities, fields and phases,
+
+57
+00:03:53.641 --> 00:03:55.679
+including your custom fields.
+
+58
+00:03:58.129 --> 00:04:03.008
+In the kit, open the scripts folder, and open
+the introspect script, shown here,
+
+59
+00:04:03.048 --> 00:04:05.696
+in a text editor. Select all, and copy.
+
+60
+00:04:06.547 --> 00:04:10.212
+Sign in to your sandbox
+workspace, in Chrome or Edge.
+
+61
+00:04:10.252 --> 00:04:12.728
+Press F12, and open the Console tab.
+
+62
+00:04:12.768 --> 00:04:16.653
+The first time, type
+allow pasting, and press Enter.
+
+63
+00:04:17.703 --> 00:04:19.675
+Paste the script, and press Enter.
+
+64
+00:04:19.715 --> 00:04:22.752
+After one to three
+minutes, a schema file downloads.
+
+65
+00:04:22.792 --> 00:04:26.593
+Keep it: you'll attach
+it to your conversations with Claude.
+
+66
+00:04:28.743 --> 00:04:33.207
+The script only reads, and it
+only talks to your own Core SDP instance.
+
+67
+00:04:33.247 --> 00:04:38.636
+And if you skip this step, the skill
+still works, in a clearly labeled demo mode.
+
+68
+00:04:40.985 --> 00:04:45.500
+That's it. Three steps: download the skill from
+the Marketplace, add it to Claude,
+
+69
+00:04:45.540 --> 00:04:47.123
+and capture your schema.
+
+70
+00:04:49.473 --> 00:04:53.537
+In episode four, you'll put
+it to work: create your first extension,
+
+71
+00:04:53.577 --> 00:04:57.147
+and improve existing ones, step by
+step. See you there.

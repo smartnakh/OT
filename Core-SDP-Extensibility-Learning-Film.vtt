@@ -1,0 +1,145 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:08.311
+Welcome. In this lesson, you'll learn how to extend OpenText Core Software Delivery Platform with features of your own.
+
+00:00:09.661 --> 00:00:12.876
+Every team has its own process, and its own wish list.
+
+00:00:13.127 --> 00:00:20.502
+A panel that shows related defects. A button that pushes a story to your pipeline. A board that tracks sprint velocity.
+
+00:00:20.752 --> 00:00:26.165
+Core SDP lets you add exactly these features, without waiting for a product release.
+
+00:00:27.515 --> 00:00:41.461
+In the next few minutes, you'll learn the places where you can extend Core SDP, when to use each one, how an extension is packaged and installed, how to get started with ready-made examples, and how to build your own, just by asking.
+
+00:00:43.011 --> 00:00:47.186
+All of these extensions use one framework, called External Actions.
+
+00:00:47.386 --> 00:00:58.068
+An extension is a small web page. Core SDP hosts it, and shows it in the right place: beside an item, behind a toolbar button, on a dashboard, or in its own tab.
+
+00:00:58.268 --> 00:01:07.606
+It runs inside Core SDP, with the signed-in user's own session and permissions. So people only see and change what they are already allowed to.
+
+00:01:09.156 --> 00:01:11.390
+Chapter one: sidebar plugins.
+
+00:01:12.240 --> 00:01:20.959
+A sidebar plugin is a panel that opens beside the item you select. Here, the Entity Workflow plugin shows where a defect can go next.
+
+00:01:21.159 --> 00:01:24.673
+Select another item, and the panel follows your selection.
+
+00:01:26.023 --> 00:01:32.438
+Use a sidebar when people need context while they work: related items, progress, rules, or guidance.
+
+00:01:32.639 --> 00:01:38.969
+Sidebar panels are off by default. Each user turns them on, in the panel preferences of the page.
+
+00:01:40.319 --> 00:01:42.894
+Chapter two: External Action buttons.
+
+00:01:44.044 --> 00:01:54.939
+An External Action adds a button to the toolbar of a list, or of a details page. Click it, and your page opens in a dialog, small, medium or large, or in a new tab.
+
+00:01:55.139 --> 00:02:03.730
+It can act on one item, or on every item the user selected. Here, Aviator Studio checks whether the selected features are ready to build.
+
+00:02:05.281 --> 00:02:12.507
+Use a button when people want to do something: check, export, push to another tool, or update several items at once.
+
+00:02:14.057 --> 00:02:16.227
+Chapter three: dashboard widgets.
+
+00:02:17.377 --> 00:02:24.411
+A scripted widget is a tile on a Core SDP dashboard. You add it from the widget gallery, like any other widget.
+
+00:02:24.611 --> 00:02:31.944
+Its Data tab lets each dashboard owner configure it. Here, the same widget switches from severity to priority.
+
+00:02:32.143 --> 00:02:37.748
+Use a widget for an overview the whole team shares. By default, widgets only read data.
+
+00:02:39.298 --> 00:02:45.863
+And when you need the whole screen, a new-tab plugin opens a full page: a board, an importer, or an overview.
+
+00:02:47.413 --> 00:02:49.199
+So, which one should you use?
+
+00:02:49.399 --> 00:02:58.694
+Context beside an item: a sidebar. An action on selected items: a button. A shared overview: a widget. A full-page tool: a new tab.
+
+00:03:00.444 --> 00:03:03.190
+Chapter four: how an extension is packaged.
+
+00:03:04.340 --> 00:03:17.795
+Every extension is a small ZIP file. The manifest says where it appears, and for which items. The HTML, JavaScript and style files are the page itself. And a version file records the build number.
+
+00:03:19.545 --> 00:03:32.232
+To install it, someone with permission to upload extensions opens the External Actions editor, chooses Upload Bundle, and selects Upload New Action. Never pick Common: that would overwrite the shared bundle.
+
+00:03:32.433 --> 00:03:42.496
+Reload Core SDP, open an item, and try it. Always test in a sandbox workspace first. Extensions are trusted code, shared by the whole space.
+
+00:03:44.046 --> 00:03:46.237
+Chapter five: how to get started.
+
+00:03:47.387 --> 00:04:01.205
+Start with the examples. The External Actions examples repository on GitHub contains sample sidebar plugins and a dashboard widget, with their source code and screenshots. They show how far you can enrich the solution.
+
+00:04:01.855 --> 00:04:16.078
+These examples are not officially supported. They come with OpenText's official notice: by downloading them, you agree to the Marketplace Terms of Service and the OpenText license terms, and they are provided as pre-release software.
+
+00:04:18.029 --> 00:04:31.932
+From the same repository, download the Extensibility Hub. Then, in Core SDP, open the External Actions editor, click Upload Bundle, keep Upload New Action as the purpose, select the bundle, and click OK.
+
+00:04:32.182 --> 00:04:34.672
+Once it's uploaded, refresh your browser.
+
+00:04:36.622 --> 00:04:42.483
+Now open the API Access settings. A new Extensibility Hub button appears in the toolbar.
+
+00:04:45.433 --> 00:04:57.822
+The Hub has two tabs. In Actions Manager, you manage every extension that is installed: External Actions, sidebar panels and widgets. Filter them, then edit, replace, or delete any of them.
+
+00:04:59.971 --> 00:05:09.074
+In the Public tab, you see every example from the repository, with its type and status. Download any of them, or install it directly from the Hub.
+
+00:05:11.025 --> 00:05:16.075
+Chapter six. The next step: create your own External Actions, with the Claude Skill.
+
+00:05:17.225 --> 00:05:29.571
+The SDP Plugin Generator is a free Claude Skill, on the OpenText Marketplace. Describe the extension in plain English. Claude shows you a plan, waits for your go, and builds the ZIP.
+
+00:05:29.771 --> 00:05:37.189
+The Child Stories sidebar and the defects widget in this lesson were generated this way, and are shown here with sample data.
+
+00:05:37.389 --> 00:05:43.548
+For a step-by-step demo, watch our companion video, and the SDP Academy video on YouTube.
+
+00:05:45.298 --> 00:05:50.007
+Let's check what you've learned. Your testers want related defects next to each story.
+
+00:05:51.157 --> 00:05:52.602
+A sidebar plugin.
+
+00:05:53.051 --> 00:05:57.098
+Your PMO wants to export the selected features to a spreadsheet.
+
+00:05:58.249 --> 00:06:00.014
+An External Action button.
+
+00:06:00.463 --> 00:06:04.062
+Your team wants a live count of open defects on its dashboard.
+
+00:06:05.213 --> 00:06:06.658
+A dashboard widget.
+
+00:06:08.407 --> 00:06:22.524
+To sum up: one framework, four places to extend. Extensions run with each user's permissions, install as a ZIP, and can be generated just by asking. Always review them, and test them in a sandbox first.
+
+00:06:24.474 --> 00:06:31.593
+Your process. Your features. Find the SDP Plugin Generator on the OpenText AppDelivery Marketplace.
