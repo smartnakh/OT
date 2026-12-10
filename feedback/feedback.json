@@ -686,8 +686,8 @@
     "fix": "Show the text, or shorten the read.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
+    "status": "done",
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo. Dec 10 round 4: the notice text now shows on the card while the voice reads it (from 1:10)."
   },
   {
     "id": "FB-031",
@@ -709,8 +709,8 @@
     "fix": "“take effect”.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
+    "status": "done",
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo. Dec 10 round 4: toast now reads 'take effect' (Ep2 2:36 and tutorial 12:19)."
   },
   {
     "id": "FB-032",
@@ -962,8 +962,8 @@
     "fix": "Say: “Upload the ZIP as it is; unzip a copy to get the scripts.”",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
+    "status": "done",
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo. Dec 10 round 4: re-voiced: 'Upload it as it is; to get the scripts, unzip a copy.' Step 3 now says 'In your unzipped copy of the kit'."
   },
   {
     "id": "FB-043",
@@ -985,8 +985,8 @@
     "fix": "Name both layouts, as the tutorial does for the setting (20:49), or re-record with the new one.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
+    "status": "done",
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo. Dec 10 round 4: voice, cards and screens now show Create and edit files and Plugins > Add > Upload plugin (Gil's new E1/E2 screenshots). The upload dialog and skill list after it are still the old screens (need new captures)."
   },
   {
     "id": "FB-044",
@@ -1008,8 +1008,8 @@
     "fix": "Say “F12, or Option+Command+J on a Mac”, and move the callout.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
+    "status": "done",
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo. Dec 10 round 4: voice says 'F12, or Option Command J on a Mac' and the card reads 'Press F12 (Mac: Option+Command+J) > Console'."
   },
   {
     "id": "FB-045",
@@ -1031,8 +1031,8 @@
     "fix": "Show the text, or shorten the read.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
+    "status": "done",
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo. Dec 10 round 4: the notice card now appears as the voice starts reading it."
   },
   {
     "id": "FB-046",
@@ -1353,8 +1353,8 @@
     "fix": "Say both names once.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
+    "status": "done",
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo. Dec 10 round 4: re-voiced: 'That's the SDP Plugin Generator skill: pick it in the list.'"
   },
   {
     "id": "FB-060",
@@ -1422,8 +1422,8 @@
     "fix": "Show the key links on screen.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
+    "status": "done",
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo. Dec 10 round 4: the links slide is shown while the voice says the links are in the description."
   },
   {
     "id": "FB-063",
@@ -1790,8 +1790,8 @@
     "fix": "Name both upload paths, and add “or Option+Command+J on a Mac”.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
+    "status": "done",
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo. Dec 10 round 4: voice names both layouts (Create and edit files / Code execution...; Plugins > Add > Upload plugin / Customize > Skills); cards and screens updated; F12 card and voice add Option+Command+J on a Mac."
   },
   {
     "id": "FB-079",
@@ -1905,8 +1905,8 @@
     "fix": "Add one line.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
+    "status": "done",
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo. Dec 10 round 4: re-voiced: 'If you use Claude in Chrome, Claude's browser extension, ...'."
   },
   {
     "id": "FB-084",
@@ -2043,8 +2043,8 @@
     "fix": "Stress that customers can build things so specific to them that they would never be in an out-of-the-box product (as the previous slide says).",
     "raw_quote": "I basically agree with you. However, I wonder if there isn’t some way to make the message on this slide a bit more “neutral.” It’s easy to get the impression that “we” have an endless backlog, so the customer might as well just build everything themselves—then we (OpenText) wouldn’t need to develop anything further. Perhaps we should emphasize a bit more that the customer can create things on their own (as already mentioned in the previous slide) that are so unique that we wouldn’t include them in an out-of-the-box product.",
     "rating": "",
-    "status": "open",
-    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
+    "status": "done",
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo. Dec 10 round 4: re-voiced: 'Some needs are so specific to your team that they will never be part of an out-of-the-box product.'"
   },
   {
     "id": "FB-090",
@@ -2066,8 +2066,8 @@
     "fix": "Align the icons.",
     "raw_quote": "Not urgent but would be nicer to allign the icons on this slide",
     "rating": "",
-    "status": "open",
-    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
+    "status": "done",
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo. Dec 10 round 4: links slide icons redrawn and centered in their cards (Ep1 to Ep4)."
   },
   {
     "id": "FB-091",
@@ -2181,8 +2181,8 @@
     "fix": "Say enabled / available / added.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": ""
+    "status": "done",
+    "notes": "Dec 10 round 4: re-voiced: '...and where they're enabled.'"
   },
   {
     "id": "FB-096",
@@ -2204,8 +2204,8 @@
     "fix": "Teach the voice to say “zip” as a word.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": ""
+    "status": "done",
+    "notes": "Dec 10 round 4: every 'ZIP' line re-voiced as the word 'zip' in all films."
   },
   {
     "id": "FB-097",
@@ -2273,8 +2273,8 @@
     "fix": "Re-generate the line.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": ""
+    "status": "done",
+    "notes": "Dec 10 round 4: line re-generated: 'To recap: one framework, External Actions.'"
   },
   {
     "id": "FB-100",
@@ -2296,8 +2296,8 @@
     "fix": "",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
+    "status": "done",
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo. Dec 10 round 4: links slide icons redrawn and centered in their cards (Ep1 to Ep4)."
   },
   {
     "id": "FB-101",
@@ -2342,8 +2342,8 @@
     "fix": "E.g. “A safe space to explore and test”, “Your playground for first tests”, “To explore, experiment, and test”.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": ""
+    "status": "done",
+    "notes": "Dec 10 round 4: re-voiced: 'A safe space to explore and test.'"
   },
   {
     "id": "FB-103",
@@ -2365,8 +2365,8 @@
     "fix": "",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": ""
+    "status": "done",
+    "notes": "Dec 10 round 4: every 'ZIP' line re-voiced as the word 'zip'."
   },
   {
     "id": "FB-104",
@@ -2388,8 +2388,8 @@
     "fix": "",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": ""
+    "status": "done",
+    "notes": "Dec 10 round 4: re-voiced: 'Refresh your browser: new actions only appear after a refresh.'"
   },
   {
     "id": "FB-105",
@@ -2411,8 +2411,8 @@
     "fix": "Stress “once”.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
+    "status": "done",
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo. Dec 10 round 4: re-voiced: 'you import an extension only one time, for the whole shared space.'"
   },
   {
     "id": "FB-106",
@@ -2434,8 +2434,8 @@
     "fix": "Add a pause.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
+    "status": "done",
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo. Dec 10 round 4: re-voiced with a pause: '...decides where it's active. To do that, click Edit.'"
   },
   {
     "id": "FB-107",
@@ -2480,8 +2480,8 @@
     "fix": "",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
+    "status": "done",
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo. Dec 10 round 4: links slide icons redrawn and centered in their cards (Ep1 to Ep4)."
   },
   {
     "id": "FB-109",
@@ -2526,8 +2526,8 @@
     "fix": "",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": ""
+    "status": "done",
+    "notes": "Dec 10 round 4: every 'ZIP' line re-voiced as the word 'zip'."
   },
   {
     "id": "FB-111",
@@ -2595,8 +2595,8 @@
     "fix": "“based on”, “derived from” or “built from”.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": ""
+    "status": "done",
+    "notes": "Dec 10 round 4: re-voiced: 'carries over a hundred proven patterns from real plugins'."
   },
   {
     "id": "FB-114",
@@ -2641,8 +2641,8 @@
     "fix": "",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
+    "status": "done",
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo. Dec 10 round 4: links slide icons redrawn and centered in their cards (Ep1 to Ep4)."
   },
   {
     "id": "FB-116",
@@ -2687,8 +2687,8 @@
     "fix": "",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
+    "status": "done",
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo. Dec 10 round 4: re-voiced: 'here, the sample schema from the kit'."
   },
   {
     "id": "FB-118",
@@ -2756,8 +2756,8 @@
     "fix": "",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": ""
+    "status": "done",
+    "notes": "Dec 10 round 4: every 'ZIP' line re-voiced as the word 'zip'."
   },
   {
     "id": "FB-121",
@@ -2825,8 +2825,8 @@
     "fix": "“Now test it with a few user scenarios. For example, opening an item with no data, switching…”",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
+    "status": "done",
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo. Dec 10 round 4: re-voiced: 'Now test it with a few user scenarios: open an item with no data, switch between items, and compare the numbers with the same query in Core SDP.'"
   },
   {
     "id": "FB-124",
@@ -2894,8 +2894,8 @@
     "fix": "E.g. “Pick one feature your team has been asking for — and make it happen” (or “and make it yours”).",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
+    "status": "done",
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo. Dec 10 round 4: voice and screen now say 'Pick one feature your team has been asking for, and make it happen.'"
   },
   {
     "id": "FB-127",
@@ -2917,8 +2917,8 @@
     "fix": "",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": ""
+    "status": "done",
+    "notes": "Dec 10 round 4: icons aligned. The 'whole series' wording is left to Gil."
   },
   {
     "id": "FB-128",

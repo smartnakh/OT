@@ -52,9 +52,9 @@ Step one: ask. Start a new conversation in
 Claude, and type /core-sdp-plugin.
 
 12
-00:00:47.694 --> 00:00:51.060
-Pick the SDP Plugin Generator
-skill in the list.
+00:00:47.694 --> 00:00:51.081
+That's the SDP Plugin Generator
+skill: pick it in the list.
 
 13
 00:00:51.100 --> 00:00:54.394
@@ -115,9 +115,9 @@ Claude answers with a plan of record.
 It's your control point.
 
 26
-00:01:36.279 --> 00:01:40.737
+00:01:36.279 --> 00:01:40.763
 It names the schema it was checked against:
-here, the kit's sample schema,
+here, the sample schema from the kit,
 
 27
 00:01:40.777 --> 00:01:43.169
@@ -157,9 +157,9 @@ Claude writes the code, and
 runs the builder, which checks the package.
 
 35
-00:02:12.836 --> 00:02:17.833
-You get a ZIP file, and a validation report:
-here, zero errors and zero warnings.
+00:02:12.836 --> 00:02:17.820
+You get a zip file, and a validation
+report: here, zero errors and zero warnings.
 
 36
 00:02:17.873 --> 00:02:21.938
@@ -180,9 +180,9 @@ As a space administrator, open
 Settings, Management, External action editor.
 
 40
-00:02:35.339 --> 00:02:40.541
-Click Upload Bundle, set the purpose to
-Upload New Action, choose the ZIP,
+00:02:35.339 --> 00:02:39.333
+Click Upload Bundle, set the purpose
+to Upload New Action, choose the zip,
 
 41
 00:02:40.581 --> 00:02:41.462
@@ -212,14 +212,14 @@ and the stories, where each id
 opens the item.
 
 47
-00:03:02.160 --> 00:03:07.540
-Now test it like your users will:
-an item with no data, switching between items,
+00:03:02.160 --> 00:03:06.531
+Now test it with a few user
+scenarios: open an item with no data,
 
 48
-00:03:07.580 --> 00:03:11.285
-and the same numbers as the same
-query in Core SDP.
+00:03:06.571 --> 00:03:11.865
+switch between items, and compare the
+numbers with the same query in Core SDP.
 
 49
 00:03:15.735 --> 00:03:19.499
@@ -253,9 +253,9 @@ from the examples repository,
 or one a colleague built.
 
 56
-00:03:36.841 --> 00:03:40.340
+00:03:36.841 --> 00:03:40.069
 In the Hub's Manage tab, choose
-Download, to get its ZIP.
+Download, to get its zip.
 
 57
 00:03:40.999 --> 00:03:44.580
@@ -263,9 +263,9 @@ Start a new Claude conversation
 with /core-sdp-plugin,
 
 58
-00:03:44.620 --> 00:03:49.140
-attach the ZIP and your schema,
-and describe the change, or the bug.
+00:03:44.620 --> 00:03:48.312
+attach the zip and your schema, and
+describe the change, or the bug.
 
 59
 00:03:49.180 --> 00:03:53.855
@@ -295,9 +295,9 @@ open the Hub's Manage tab,
 and choose Replace on that extension.
 
 65
-00:04:10.545 --> 00:04:14.621
-Pick the new ZIP, then
-reload your browser, and test again.
+00:04:10.545 --> 00:04:13.735
+Pick the new zip, then reload
+your browser, and test again.
 
 66
 00:04:18.971 --> 00:04:23.781
@@ -360,9 +360,9 @@ with a quick review before they ship.
 All the links are in the description.
 
 79
-00:05:04.673 --> 00:05:08.198
+00:05:04.673 --> 00:05:08.188
 Pick one feature your team has been
-asking for, and just ask.
+asking for, and make it happen.
 
 80
 00:05:08.238 --> 00:05:10.825

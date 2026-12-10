@@ -8,7 +8,7 @@ Voice-over script (synthetic narrator). Duration 6:01.
 
 **0:10**  In this episode, you'll install the Extensibility Hub, and use it to install and manage ready-made extensions for Core SDP, in a few clicks. You don't need to have seen episode one.
 
-**0:23**  Here's what you need. Core SDP 26.1 or later. A space administrator account, because only space administrators can upload extensions. And a sandbox workspace, for your first tests.
+**0:23**  Here's what you need. Core SDP 26.1 or later. A space administrator account, because only space administrators can upload extensions. And a sandbox workspace: a safe space to explore and test.
 
 ## [0:41] The examples repository
 
@@ -22,7 +22,7 @@ Voice-over script (synthetic narrator). Duration 6:01.
 
 **1:29**  The Extensibility Hub is itself an extension, and it's your control center. From one screen, it lists the examples, installs them for you, and manages everything that's installed in your space.
 
-**1:43**  Download the Hub's ZIP file from the examples repository. Keep the ZIP as it is: don't unzip it.
+**1:43**  Download the Hub's zip file from the examples repository. Keep the zip as it is: don't unzip it.
 
 ## [1:55] Install the Hub, once
 
@@ -34,7 +34,7 @@ Voice-over script (synthetic narrator). Duration 6:01.
 
 **2:16**  Now, the most important click. Set the Upload Purpose to Upload New Action. Don't keep the suggested Common action: it's shared by every action in the space, and you'd overwrite it.
 
-**2:28**  Choose the Hub's ZIP file, and click OK. Core SDP confirms the update, and asks you to reload. Reload your browser: new actions only appear after a reload.
+**2:28**  Choose the Hub's zip file, and click OK. Core SDP confirms the update, and asks you to reload. Refresh your browser: new actions only appear after a refresh.
 
 ## [2:45] Open the Hub
 
@@ -56,9 +56,9 @@ Voice-over script (synthetic narrator). Duration 6:01.
 
 **4:10**  Now open the Manage tab. It lists every extension installed in the shared space, with its type, the item types and views it applies to, and its workspace scope.
 
-**4:22**  Each extension has four actions. Edit its settings. Download its ZIP, to back it up, or to change it. Replace its bundle with a new one, without creating a duplicate. And Delete it, when you no longer need it.
+**4:22**  Each extension has four actions. Edit its settings. Download its zip, to back it up, or to change it. Replace its bundle with a new one, without creating a duplicate. And Delete it, when you no longer need it.
 
-**4:36**  Remember: an extension is imported once, for the whole shared space. The space administrator then decides where it's active. Click Edit. Under Workspaces, include only the ones that should see it, or exclude some. Leave both empty, and it's active in all workspaces.
+**4:36**  Remember: you import an extension only one time, for the whole shared space. The space administrator then decides where it's active. To do that, click Edit. Under Workspaces, include only the ones that should see it, or exclude some. Leave both empty, and it's active in all workspaces.
 
 ## [4:57] Tips and troubleshooting
 

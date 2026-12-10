@@ -10,7 +10,7 @@ The text spoken in the film, with the time each line starts. The voice is synthe
 | 0:24 | What the skill is | It builds sidebar panels, toolbar buttons, and full-page tools. And the current kit also builds dashboard widgets. All from a request in plain English. |
 | 0:36 | How it works | Here's how it works. Add the skill to Claude. Then, once, run a read-only script in your browser, to capture your workspace's schema: its real entities, fields and phases. |
 | 0:46 | How it works | Now, in a new conversation, type /core-sdp-plugin, and ask for what you need. Claude answers with a Plan of Record, and builds nothing until you say go. |
-| 0:57 | How it works | You get a ZIP. Test it, review it, and upload it to Core SDP. |
+| 0:57 | How it works | You get a zip. Test it, review it, and upload it to Core SDP. |
 | 1:03 | 1 · Ask | Let's try it. In a new conversation, we type /core-sdp-plugin, and pick the skill in the list. Do this at the start of every new conversation. |
 | 1:14 | 1 · Ask | Then we ask for a sidebar on features that lists the child stories, with phase badges and a progress summary. |
 | 1:22 | 2 · Approve the plan | Claude replies with a Plan of Record: the plugin type, the manifest, the exact REST calls, the fields, and the phases. |
