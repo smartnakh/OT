@@ -60,8 +60,8 @@ For each shot, the video timecodes it replaces are given in brackets.
 - **D5** [14:11] The dialog where the user must *not* click the close button, with that close button fully visible.
 
 **E. Claude (new layout)** [Ep3 2:47–3:01, tutorial 20:54]: only if I'm signed in to claude.ai in this browser, otherwise skip.
-- **E1** Settings › Capabilities with **"Create and edit files"** on.
-- **E2** The path **Customize › Plugins › Add › Upload plugin**, menu open.
+- **E1** The Claude setting **"Create and edit files"** switched on (find it in Claude's settings).
+- **E2** The upload path **Plugins › Add › Upload plugin**, with the menu open.
 
 **F. Ep2 extras**
 - **F1** [3:40] A detail page with the sidebar **closed**, then **F1b** *Manage sidebar tabs* with the extension switch on and *Apply* visible.
