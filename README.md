@@ -8,8 +8,8 @@ your own with the SDP Plugin Generator, a Claude Skill (`/core-sdp-plugin`).
 
 | Folder | Film | Length | Quality | YouTube kit |
 |--------|------|--------|---------|-------------|
-| [`1-series/`](1-series/) | **Extend Core SDP**, a series of four short episodes | 23 min in all | 1080p | Yes |
-| [`2-tutorial/`](2-tutorial/) | **Full tutorial**: install the examples, then build your own plugin with Claude | 34:53 | 720p | Yes |
+| [`1-series/`](1-series/) | **Extend Core SDP**, a series of four short episodes | 22 min in all | 1080p | Yes |
+| [`2-tutorial/`](2-tutorial/) | **Full tutorial**: install the examples, then build your own plugin with Claude | 34:55 | 720p | Yes |
 | [`3-webinar/`](3-webinar/) | **Webinar**, with a host and a specialist | 32:58 | 720p | Yes |
 | [`4-learning-film/`](4-learning-film/) | **Learning film**: a short overview of Core SDP extensibility | 6:44 | 1080p | Yes |
 | [`5-skill-film/`](5-skill-film/) | **Skill film**: the SDP Plugin Generator in under four minutes | 3:56 | 1080p | Yes |
@@ -20,10 +20,10 @@ Each episode stands on its own.
 
 | # | Folder | Episode | Length |
 |---|--------|---------|--------|
-| 1 | [`ep1-what-are-core-sdp-extensions`](1-series/ep1-what-are-core-sdp-extensions/) | What are Core SDP extensions? | 5:58 |
+| 1 | [`ep1-what-are-core-sdp-extensions`](1-series/ep1-what-are-core-sdp-extensions/) | What are Core SDP extensions? | 6:01 |
 | 2 | [`ep2-install-with-the-extensibility-hub`](1-series/ep2-install-with-the-extensibility-hub/) | Install extensions with the Extensibility Hub | 5:58 |
-| 3 | [`ep3-sdp-plugin-generator-get-started`](1-series/ep3-sdp-plugin-generator-get-started/) | SDP Plugin Generator: get started | 5:13 |
-| 4 | [`ep4-build-and-improve-with-claude`](1-series/ep4-build-and-improve-with-claude/) | Build and improve extensions with Claude | 5:27 |
+| 3 | [`ep3-sdp-plugin-generator-get-started`](1-series/ep3-sdp-plugin-generator-get-started/) | SDP Plugin Generator: get started | 4:35 |
+| 4 | [`ep4-build-and-improve-with-claude`](1-series/ep4-build-and-improve-with-claude/) | Build and improve extensions with Claude | 5:30 |
 
 The playlist description is in [`1-series/playlist-description.txt`](1-series/playlist-description.txt).
 

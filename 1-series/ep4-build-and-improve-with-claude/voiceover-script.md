@@ -1,6 +1,6 @@
 # Extend Core SDP, episode 4 of 4: Build and improve extensions with Claude
 
-Voice-over script (synthetic narrator). Duration 5:32.
+Voice-over script (synthetic narrator). Duration 5:30.
 
 ## [0:00] Welcome
 
@@ -36,24 +36,24 @@ Voice-over script (synthetic narrator). Duration 5:32.
 
 **3:02**  Now test it with a few user scenarios: open an item with no data, switch between items, and compare the numbers with the same query in Core SDP.
 
-## [3:15] Step 5: Improve any extension
+## [3:17] Step 5: Improve any extension
 
-**3:15**  To improve it, ask for a change, the way you'd ask a colleague. Add the owner of each story. Highlight the blocked items. Claude updates the plan, waits for your go, and rebuilds it, with a higher build number.
+**3:17**  To improve it, ask for a change, the way you'd ask a colleague. Add the owner of each story. Highlight the blocked items. Claude updates the plan, waits for your go, and rebuilds it, with a higher build number.
 
-**3:30**  The same works for any extension: one from the examples repository, or one a colleague built. In the Hub's Manage tab, choose Download, to get its zip. Start a new Claude conversation with /core-sdp-plugin, attach the zip and your schema, and describe the change, or the bug. For example: add the release of each item to the Work Items panel.
+**3:32**  The same works for any extension: one from the examples repository, or one a colleague built. In the Hub's Manage tab, choose Download, to get its zip. Start a new Claude conversation with /core-sdp-plugin, attach the zip and your schema, and describe the change, or the bug. For example: add the release of each item to the Work Items panel.
 
-**3:54**  Claude reads the existing code, shows a plan of exactly what will change, and waits for your go. Then it builds the new version.
+**3:56**  Claude reads the existing code, shows a plan of exactly what will change, and waits for your go. Then it builds the new version.
 
-**4:04**  To ship any new version, open the Hub's Manage tab, and choose Replace on that extension. Pick the new zip, then reload your browser, and test again.
+**4:06**  To ship any new version, open the Hub's Manage tab, and choose Replace on that extension. Pick the new zip, then reload your browser, and test again.
 
-## [4:18] Troubleshoot and ship
+## [4:20] Troubleshoot and ship
 
-**4:18**  If something fails, take a screenshot of what you see, or copy the error message, and share it with Claude. The most common cause is a gap in the schema: capture it again, and Claude fixes the part that failed.
+**4:20**  If something fails, take a screenshot of what you see, or copy the error message, and share it with Claude. The most common cause is a gap in the schema: capture it again, and Claude fixes the part that failed.
 
-**4:32**  When you're happy with it in the sandbox, follow your usual review: a code and security review, an owner, and a short note for your users. Then upload it to the space your teams use.
+**4:34**  When you're happy with it in the sandbox, follow your usual review: a code and security review, an owner, and a short note for your users. Then upload it to the space your teams use.
 
-## [4:45] Series wrap-up
+## [4:48] Series wrap-up
 
-**4:45**  That's the series. Extensions add the features your teams ask for. The Extensibility Hub installs and manages them. And with the SDP Plugin Generator, you build them by describing what you need, with a quick review before they ship.
+**4:48**  That's the series. Extensions add the features your teams ask for. The Extensibility Hub installs and manages them. And with the SDP Plugin Generator, you build them by describing what you need, with a quick review before they ship.
 
-**5:02**  All the links are in the description. Pick one feature your team has been asking for, and make it happen. Thanks for watching, and happy building.
+**5:04**  All the links are in the description. Pick one feature your team has been asking for, and make it happen. Thanks for watching, and happy building.

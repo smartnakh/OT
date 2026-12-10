@@ -318,8 +318,8 @@
     "fix": "Reveal each bullet as it is spoken.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
+    "status": "done",
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo. Dec 10 round 5: the roadmap slide now comes in at 0:43 and each example appears as it is spoken; the 'Extensions close the gap' card appears with its sentence."
   },
   {
     "id": "FB-015",
@@ -433,8 +433,8 @@
     "fix": "Show them as a small table, and hold it.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
+    "status": "done",
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo. Dec 10 round 5: short pauses between the three mode rules, and the table is held 1.5 s longer."
   },
   {
     "id": "FB-020",
@@ -939,8 +939,8 @@
     "fix": "Reach step one by about 1:00: shorten the pitch and the how-it-works part (0:11–1:40).",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
+    "status": "done",
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo. Dec 10 round 5: intro shortened. Removed the 'What if...' and 'good news' lines and the 'Behind the scenes' part (kit contents). Step one now starts at 1:28 (was 2:07); the review line is kept."
   },
   {
     "id": "FB-042",
@@ -1055,7 +1055,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
+    "notes": "Open: needs a capture of Claude's first answer (disclaimer and notice)."
   },
   {
     "id": "FB-047",
@@ -1376,8 +1376,8 @@
     "fix": "Hold it 2–3 seconds longer.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
+    "status": "done",
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo. Dec 10 round 5: the test checklist is held 2.5 s longer; its title now reads 'Test it with a few user scenarios', like the voice (FB-123)."
   },
   {
     "id": "FB-061",
@@ -1699,7 +1699,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
+    "notes": "Open: left for Gil (renumbering the tutorial steps touches many slides and lines)."
   },
   {
     "id": "FB-075",
@@ -1744,8 +1744,8 @@
     "fix": "Zoom in on the editor, show where to paste, and hold the shot.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
+    "status": "done",
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo. Dec 10 round 5: the JSON step zooms on the editor, with the pasted block highlighted, and is held about 3 s longer."
   },
   {
     "id": "FB-077",
@@ -1951,8 +1951,8 @@
     "fix": "",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
+    "status": "done",
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo. Dec 10 round 5: the first takeaways slide shows only the line the voice reads; the second one is now narrated bullet by bullet (new lines, same voice)."
   },
   {
     "id": "FB-086",
@@ -2112,8 +2112,8 @@
     "fix": "Move it to the middle, or ¾ of the way.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
+    "status": "done",
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo. Dec 10 round 5: the 'your need?' label moved to about 3/4 of the roadmap, between two releases."
   },
   {
     "id": "FB-093",
@@ -2227,8 +2227,8 @@
     "fix": "Sync each tile with the sentence that describes it.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
+    "status": "done",
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo. Dec 10 round 5: the tiles appear as the voice names them (readiness check, export, bulk update), then the other three."
   },
   {
     "id": "FB-098",
@@ -2250,8 +2250,8 @@
     "fix": "Hold the slide until the sentence ends.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
+    "status": "done",
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo. Dec 10 round 5: the widget screenshot stays up until the sentence ends."
   },
   {
     "id": "FB-099",
@@ -2549,8 +2549,8 @@
     "fix": "",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
+    "status": "done",
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo. Dec 10 round 5 (assumed to be the 0:05 card): the zip icon in the 'Get a ZIP' card no longer covers the file name; it is centered above it."
   },
   {
     "id": "FB-112",
@@ -2572,8 +2572,8 @@
     "fix": "Route the lines around the text.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
+    "status": "done",
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo. Dec 10 round 5: the highlight boxes now surround the error line and the two-line warning without crossing any text (same fix in Ep4, FB-121)."
   },
   {
     "id": "FB-113",
@@ -2618,8 +2618,8 @@
     "fix": "",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
+    "status": "done",
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo. Dec 10 round 5: the 'Sanitize before sharing it elsewhere' title no longer runs over the tile edge."
   },
   {
     "id": "FB-115",
@@ -2710,8 +2710,8 @@
     "fix": "Keep the zoom, or match the scroll to the voice.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
+    "status": "done",
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo. Dec 10 round 5: the view holds on the risks section while the voice mentions risks, then scrolls back."
   },
   {
     "id": "FB-119",
@@ -2779,8 +2779,8 @@
     "fix": "",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
+    "status": "done",
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo. Dec 10 round 5: highlight boxes realigned around the error and warning lines."
   },
   {
     "id": "FB-122",
@@ -2802,8 +2802,8 @@
     "fix": "",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
+    "status": "done",
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo. Dec 10 round 5: the Version button outline now surrounds the two icons."
   },
   {
     "id": "FB-123",
@@ -2848,8 +2848,8 @@
     "fix": "",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
+    "status": "done",
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo. Dec 10 round 5: avatar redrawn; the body no longer sticks out of the circle."
   },
   {
     "id": "FB-125",
@@ -2871,8 +2871,8 @@
     "fix": "Make them the same width.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
+    "status": "done",
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo. Dec 10 round 5: the three request bubbles now have the same width."
   },
   {
     "id": "FB-126",

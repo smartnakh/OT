@@ -112,212 +112,212 @@ Single narrator (synthetic voice). Timestamps match the final video (34:50).
 
 **12:31**  For a sidebar example, the repository adds one step. Upload the example's zip from its dist folder in the same way. Then add the contents of its JSON file as the action's definition in the editor, and click Save. Then reload your browser.
 
-**12:50**  So, the whole upload in one breath: Settings, Management, External action editor. Upload Bundle. Upload New Action. Choose the zip. OK. Reload. That's the routine you'll use for every new extension, including the ones you build yourself.
+**12:52**  So, the whole upload in one breath: Settings, Management, External action editor. Upload Bundle. Upload New Action. Choose the zip. OK. Reload. That's the routine you'll use for every new extension, including the ones you build yourself.
 
-## [13:15] Step 3: Turn it on and use it
+## [13:17] Step 3: Turn it on and use it
 
-**13:15**  Step three: find your extension, and turn it on.
+**13:17**  Step three: find your extension, and turn it on.
 
-**13:19**  Dashboard widgets are added from the widget gallery. Open a dashboard, and click Add widget. In the Widget Gallery, open My Organization: that's where your uploaded widgets are. Select yours, and click Add to dashboard.
+**13:21**  Dashboard widgets are added from the widget gallery. Open a dashboard, and click Add widget. In the Widget Gallery, open My Organization: that's where your uploaded widgets are. Select yours, and click Add to dashboard.
 
-**13:34**  Then open the widget's menu, the three dots in its corner, and choose Configure. Go to the Data tab. Pick the item type and the filter by type; use Configure Filter if you need more conditions. Click Save. Then check the numbers against the same query in a list view.
+**13:36**  Then open the widget's menu, the three dots in its corner, and choose Configure. Go to the Data tab. Pick the item type and the filter by type; use Configure Filter if you need more conditions. Click Save. Then check the numbers against the same query in a list view.
 
-**13:53**  Sidebar plugins are off by default, for each user. Open an item of the right type: for example, a feature in the backlog.
+**13:55**  Sidebar plugins are off by default, for each user. Open an item of the right type: for example, a feature in the backlog.
 
-**14:03**  At the top right of the backlog, click the panel settings icon: Manage sidebar tabs. Switch your plugin on, and click Apply. Not the close button: that discards your change.
+**14:05**  At the top right of the backlog, click the panel settings icon: Manage sidebar tabs. Switch your plugin on, and click Apply. Not the close button: that discards your change.
 
-**14:15**  The new tab appears in the right rail. Select another item, and the panel follows the selection.
+**14:17**  The new tab appears in the right rail. Select another item, and the panel follows the selection.
 
-**14:22**  Try the other examples the same way. The Defect SLA and Age Tracker shows how old each defect is, and flags every SLA breach. And the release timeline shows sprints, milestones and scope counts, for the whole release, in one panel.
+**14:24**  Try the other examples the same way. The Defect SLA and Age Tracker shows how old each defect is, and flags every SLA breach. And the release timeline shows sprints, milestones and scope counts, for the whole release, in one panel.
 
-**14:43**  External Action buttons appear in the toolbar of the views listed in their manifest. If you don't see one, open an item's details page, and look under the toolbar's more menu.
+**14:45**  External Action buttons appear in the toolbar of the views listed in their manifest. If you don't see one, open an item's details page, and look under the toolbar's more menu.
 
-**14:54**  When you roll out a sidebar, tell your users where to turn it on. Each person does it once.
+**14:56**  When you roll out a sidebar, tell your users where to turn it on. Each person does it once.
 
-## [15:07] Step 4: The Extensibility Hub
+## [15:09] Step 4: The Extensibility Hub
 
-**15:07**  Step four: install the Extensibility Hub. The Hub is itself an extension, and it's the easiest way to manage all the others.
+**15:09**  Step four: install the Extensibility Hub. The Hub is itself an extension, and it's the easiest way to manage all the others.
 
-**15:16**  Download the Extensibility Hub bundle from the same examples repository.
+**15:18**  Download the Extensibility Hub bundle from the same examples repository.
 
-**15:22**  Upload it exactly like the widget: Settings, Management, External action editor. Upload Bundle. Set the purpose to Upload New Action. Choose the Hub's zip file, click OK, and reload your browser.
+**15:24**  Upload it exactly like the widget: Settings, Management, External action editor. Upload Bundle. Set the purpose to Upload New Action. Choose the Hub's zip file, click OK, and reload your browser.
 
-**15:38**  To open the Hub, go to Settings, then Spaces, then the API Access tab. In the toolbar, click the Extensibility Hub button.
+**15:40**  To open the Hub, go to Settings, then Spaces, then the API Access tab. In the toolbar, click the Extensibility Hub button.
 
-**15:48**  The Manage tab lists every extension installed in the shared space. From here, you can edit an extension and the workspaces it's active in, replace its bundle with a new one, or delete it.
+**15:50**  The Manage tab lists every extension installed in the shared space. From here, you can edit an extension and the workspaces it's active in, replace its bundle with a new one, or delete it.
 
-**16:02**  The Download tab lists the examples from the repository. Open an example's details, and click Install. Choose its workspaces, click Install, and accept the terms of use: the Hub adds the example for you. Then reload your browser, and turn it on as we just saw.
+**16:04**  The Download tab lists the examples from the repository. Open an example's details, and click Install. Choose its workspaces, click Install, and accept the terms of use: the Hub adds the example for you. Then reload your browser, and turn it on as we just saw.
 
-**16:21**  A good routine: install an example from the Download tab in your sandbox, try it, read its source, and decide what your own version should do differently.
+**16:23**  A good routine: install an example from the Download tab in your sandbox, try it, read its source, and decide what your own version should do differently.
 
-## [16:37] Step 5: Update and remove
+## [16:39] Step 5: Update and remove
 
-**16:37**  Step five: update and remove extensions.
+**16:39**  Step five: update and remove extensions.
 
-**16:41**  To ship a new version, use the Hub: in the Manage tab, choose Replace on your extension. Or, in the External action editor, click Upload Bundle, set the purpose to Update Existing Action, and select your own action, never Common. Choose the new zip, click OK, and reload. The existing entry is updated, without a duplicate.
+**16:43**  To ship a new version, use the Hub: in the Manage tab, choose Replace on your extension. Or, in the External action editor, click Upload Bundle, set the purpose to Update Existing Action, and select your own action, never Common. Choose the new zip, click OK, and reload. The existing entry is updated, without a duplicate.
 
-**17:05**  To remove an extension, delete it in the Hub's Manage tab. In the External action editor, you can also remove its entry and click Save. The editor lists the bundles it will delete: check that they are only the ones you expect, then confirm.
+**17:07**  To remove an extension, delete it in the Hub's Manage tab. In the External action editor, you can also remove its entry and click Save. The editor lists the bundles it will delete: check that they are only the ones you expect, then confirm.
 
-**17:23**  And after any change, test it the way your users will: open the panel, dialog or tab, compare the numbers with the same query in Core SDP, and check the browser console for errors.
+**17:25**  And after any change, test it the way your users will: open the panel, dialog or tab, compare the numbers with the same query in Core SDP, and check the browser console for errors.
 
-**17:36**  Over time, keep the list tidy. Once a quarter, open the Hub's Manage tab, check that every extension still has an owner and users, and remove the ones you no longer need.
+**17:38**  Over time, keep the list tidy. Once a quarter, open the Hub's Manage tab, check that every extension still has an owner and users, and remove the ones you no longer need.
 
-## [17:54] Troubleshooting
+## [17:56] Troubleshooting
 
-**17:54**  Before we build our own, here are the problems people run into most often, and how to fix them.
+**17:56**  Before we build our own, here are the problems people run into most often, and how to fix them.
 
-**18:00**  The upload worked, but nothing changed? Reload your browser. Actions only take effect after a reload.
+**18:02**  The upload worked, but nothing changed? Reload your browser. Actions only take effect after a reload.
 
-**18:07**  You can't find a sidebar? It's off by default. Open an item of the right type, open Manage sidebar tabs, switch it on, and click Apply. If it isn't listed, check the entity types and modules in its manifest.
+**18:09**  You can't find a sidebar? It's off by default. Open an item of the right type, open Manage sidebar tabs, switch it on, and click Apply. If it isn't listed, check the entity types and modules in its manifest.
 
-**18:22**  You can't find a button? A button only appears for the item types in its manifest. Try the item's details page, and look under the toolbar's more menu.
+**18:24**  You can't find a button? A button only appears for the item types in its manifest. Try the item's details page, and look under the toolbar's more menu.
 
-**18:34**  The widget isn't in the gallery? Check that you uploaded it with Upload New Action, and reload. Then add it from the widget gallery of the dashboard.
+**18:36**  The widget isn't in the gallery? Check that you uploaded it with Upload New Action, and reload. Then add it from the widget gallery of the dashboard.
 
-**18:44**  Another extension stopped working right after an upload? The upload probably targeted Common. Restore the backup you took before the upload, and upload again with Upload New Action.
+**18:46**  Another extension stopped working right after an upload? The upload probably targeted Common. Restore the backup you took before the upload, and upload again with Upload New Action.
 
-**18:56**  And a panel shows an error? Open the browser console and the network tab. A 403 error often means the plugin tried to write a field that's read-only, or that the user lacks a permission. The response's description tells you which.
+**18:58**  And a panel shows an error? Open the browser console and the network tab. A 403 error often means the plugin tried to write a field that's read-only, or that the user lacks a permission. The response's description tells you which.
 
-## [19:18] Build your own: the SDP Plugin Generator
+## [19:20] Build your own: the SDP Plugin Generator
 
-**19:18**  Now let's build your own. The SDP Plugin Generator is a free, pre-release Claude Skill from OpenText. You describe the feature in plain English, Claude shows you a plan, waits for your go, and builds a bundle that's ready to upload.
+**19:20**  Now let's build your own. The SDP Plugin Generator is a free, pre-release Claude Skill from OpenText. You describe the feature in plain English, Claude shows you a plan, waits for your go, and builds a bundle that's ready to upload.
 
-**19:35**  The kit contains more than a hundred proven patterns from real plugins, a design system and the Core SDP icon list, so everything looks native, a builder that validates and packages every bundle, and scripts for your workspace schema, backups and sanitizing.
+**19:37**  The kit contains more than a hundred proven patterns from real plugins, a design system and the Core SDP icon list, so everything looks native, a builder that validates and packages every bundle, and scripts for your workspace schema, backups and sanitizing.
 
-**19:54**  It's provided as-is, with community support, and it's not covered by OpenText support agreements. Claude access is not included. Generated code is a starting point: review, test and security-validate it before production.
+**19:56**  It's provided as-is, with community support, and it's not covered by OpenText support agreements. Claude access is not included. Generated code is a starting point: review, test and security-validate it before production.
 
-## [20:16] Step 6: Install the skill in Claude
+## [20:18] Step 6: Install the skill in Claude
 
-**20:16**  Step six: install the skill in Claude.
+**20:18**  Step six: install the skill in Claude.
 
-**20:19**  Open the OpenText AppDelivery Marketplace, and search for SDP Plugin Generator. The link is in the description. Read the description, the minimum requirements and the notice. Then click Download. You can also download a specific version from the Releases list. You get a small zip file: upload it as it is.
+**20:21**  Open the OpenText AppDelivery Marketplace, and search for SDP Plugin Generator. The link is in the description. Read the description, the minimum requirements and the notice. Then click Download. You can also download a specific version from the Releases list. You get a small zip file: upload it as it is.
 
-**20:42**  In Claude, open Settings, then Capabilities, and make sure Create and edit files is on. In older layouts, it's called Code execution and file creation.
+**20:44**  In Claude, open Settings, then Capabilities, and make sure Create and edit files is on. In older layouts, it's called Code execution and file creation.
 
-**20:54**  Then open Plugins, click Add, then Upload plugin. In older layouts, it's Customize, Skills, then Upload a skill. Select the zip file you downloaded.
+**20:56**  Then open Plugins, click Add, then Upload plugin. In older layouts, it's Customize, Skills, then Upload a skill. Select the zip file you downloaded.
 
-**21:04**  The skill appears in your list. Make sure its toggle is on.
+**21:06**  The skill appears in your list. Make sure its toggle is on.
 
-**21:10**  On a Team or Enterprise plan, an owner may first need to allow skills, and code execution, in the organization settings. If you don't see the upload option, ask your Claude administrator. The Claude Help Center link in the description has the latest steps.
+**21:12**  On a Team or Enterprise plan, an owner may first need to allow skills, and code execution, in the organization settings. If you don't see the upload option, ask your Claude administrator. The Claude Help Center link in the description has the latest steps.
 
-**21:26**  In Claude Code, or through the Claude API, you add the same skill folder to your environment instead. Then, in each new conversation, type /core-sdp-plugin before you ask. Claude's first answer shows the disclaimer and the notice.
+**21:28**  In Claude Code, or through the Claude API, you add the same skill folder to your environment instead. Then, in each new conversation, type /core-sdp-plugin before you ask. Claude's first answer shows the disclaimer and the notice.
 
-## [21:49] Step 7: Capture your workspace schema
+## [21:51] Step 7: Capture your workspace schema
 
-**21:49**  Step seven: capture your workspace schema. This is what makes the results trustworthy: every plan is checked against your real entities, fields, phases and modules, including your custom fields.
+**21:51**  Step seven: capture your workspace schema. This is what makes the results trustworthy: every plan is checked against your real entities, fields, phases and modules, including your custom fields.
 
-**22:04**  In the kit you downloaded, open the scripts folder, and open the file core-sdp-introspect.js.txt in a text editor. Select all, and copy.
+**22:06**  In the kit you downloaded, open the scripts folder, and open the file core-sdp-introspect.js.txt in a text editor. Select all, and copy.
 
-**22:17**  Sign in to your sandbox workspace, in Chrome or Edge, and open any workspace view, like the backlog.
+**22:19**  Sign in to your sandbox workspace, in Chrome or Edge, and open any workspace view, like the backlog.
 
-**22:24**  Press F12, or Option Command J on a Mac, and open the Console tab. The first time you paste, Chrome asks you to type allow pasting, and press Enter.
+**22:26**  Press F12, or Option Command J on a Mac, and open the Console tab. The first time you paste, Chrome asks you to type allow pasting, and press Enter.
 
-**22:34**  Paste the script, and press Enter. It prints its progress, and takes one to three minutes. Then a file named core-sdp-schema, followed by your space and workspace ids, downloads automatically.
+**22:36**  Paste the script, and press Enter. It prints its progress, and takes one to three minutes. Then a file named core-sdp-schema, followed by your space and workspace ids, downloads automatically.
 
-**22:49**  The script is plain, readable JavaScript. It only reads, and it only talks to your own Core SDP instance. Check that the workspace in the file's header is the one you expected.
+**22:51**  The script is plain, readable JavaScript. It only reads, and it only talks to your own Core SDP instance. Check that the workspace in the file's header is the one you expected.
 
-**23:02**  Attach that file to your Claude conversation. Before sharing it with anyone else, the kit's sanitize script can remove the host name, user details and custom field names.
+**23:04**  Attach that file to your Claude conversation. Before sharing it with anyone else, the kit's sanitize script can remove the host name, user details and custom field names.
 
-**23:13**  If you use Claude in Chrome, Claude's browser extension, it can also run the script for you, in your signed-in sandbox tab, once you've confirmed it's a sandbox. And without a schema, the skill still works, in a clearly labeled demo mode.
+**23:15**  If you use Claude in Chrome, Claude's browser extension, it can also run the script for you, in your signed-in sandbox tab, once you've confirmed it's a sandbox. And without a schema, the skill still works, in a clearly labeled demo mode.
 
-## [23:33] Step 8: Ask, review the plan, say go
+## [23:35] Step 8: Ask, review the plan, say go
 
-**23:33**  Step eight: ask for your plugin. Start a new conversation in Claude, and type /core-sdp-plugin. Pick the SDP Plugin Generator skill in the list. Do this at the start of every new conversation. Then attach your schema file.
+**23:35**  Step eight: ask for your plugin. Start a new conversation in Claude, and type /core-sdp-plugin. Pick the SDP Plugin Generator skill in the list. Do this at the start of every new conversation. Then attach your schema file.
 
-**23:50**  A good request says five things. Who it's for. Where it appears: which item type, list or details view. What it shows or does. Whether it only reads, or also writes. And, for a button, the dialog size.
+**23:52**  A good request says five things. Who it's for. Where it appears: which item type, list or details view. What it shows or does. Whether it only reads, or also writes. And, for a button, the dialog size.
 
-**24:04**  For example: for our QA leads, a button on the defects list that exports the selected defects, with their severity, owner and phase, to a CSV file. Read only, in a medium dialog.
+**24:06**  For example: for our QA leads, a button on the defects list that exports the selected defects, with their severity, owner and phase, to a CSV file. Read only, in a medium dialog.
 
-**24:19**  Here, we ask for a sidebar on features that lists their child stories, with their phase and story points.
+**24:21**  Here, we ask for a sidebar on features that lists their child stories, with their phase and story points.
 
-**24:27**  Claude answers with a plan of record. Take a moment on it: it's your control point. It names the schema it was checked against. It previews the manifest. It lists every REST call, and every field it reads or writes. And it flags risks, like a permission the user will need.
+**24:29**  Claude answers with a plan of record. Take a moment on it: it's your control point. It names the schema it was checked against. It previews the manifest. It lists every REST call, and every field it reads or writes. And it flags risks, like a permission the user will need.
 
-**24:45**  Let's read this plan together. At the top, the schema source: here, the live schema of the sandbox workspace, with the date it was captured. Then the plugin type, a sidebar, and the manifest preview: entity type feature, list and details views, side panel mode, in the backlog modules. Then the REST calls: one query that reads the feature, and one that reads its child stories, with the exact fields: name, phase, story points and owner. Nothing is written. And finally, the phases the filter chips will use, taken from your own workflow.
+**24:47**  Let's read this plan together. At the top, the schema source: here, the live schema of the sandbox workspace, with the date it was captured. Then the plugin type, a sidebar, and the manifest preview: entity type feature, list and details views, side panel mode, in the backlog modules. Then the REST calls: one query that reads the feature, and one that reads its child stories, with the exact fields: name, phase, story points and owner. Nothing is written. And finally, the phases the filter chips will use, taken from your own workflow.
 
-**25:22**  If something isn't in your schema, the plan says so, and suggests an alternative instead of inventing it. Change anything you like. When the plan is right, say go.
+**25:24**  If something isn't in your schema, the plan says so, and suggests an alternative instead of inventing it. Change anything you like. When the plan is right, say go.
 
-**25:34**  Claude generates the code, and runs the builder. The builder checks the package, and reports errors and warnings. You get a zip file, ready to upload, and a short note on how to install and test it.
+**25:36**  Claude generates the code, and runs the builder. The builder checks the package, and reports errors and warnings. You get a zip file, ready to upload, and a short note on how to install and test it.
 
-**25:47**  Look at the validation report. It shows the schema the build was checked against, then the errors and warnings, here zero and zero, then a self-check of the zip itself. If the builder finds a problem, Claude fixes it and builds again, before you ever see the file.
+**25:49**  Look at the validation report. It shows the schema the build was checked against, then the errors and warnings, here zero and zero, then a self-check of the zip itself. If the builder finds a problem, Claude fixes it and builds again, before you ever see the file.
 
-## [26:11] Step 9: Upload, test and iterate
+## [26:13] Step 9: Upload, test and iterate
 
-**26:11**  Step nine: upload, test and improve.
+**26:13**  Step nine: upload, test and improve.
 
-**26:15**  Upload the zip exactly as in step two: External action editor, Upload Bundle, Upload New Action, choose the file, OK, and reload. Claude can also do the upload and the test for you through Claude in Chrome, in your sandbox.
+**26:17**  Upload the zip exactly as in step two: External action editor, Upload Bundle, Upload New Action, choose the file, OK, and reload. Claude can also do the upload and the test for you through Claude in Chrome, in your sandbox.
 
-**26:33**  Here's the result: the Child Stories sidebar. At the top, the feature, and how many stories are done. Below, filter chips by phase. Then the stories, where each id opens the item.
+**26:35**  Here's the result: the Child Stories sidebar. At the top, the feature, and how many stories are done. Below, filter chips by phase. Then the stories, where each id opens the item.
 
-**26:45**  In the title bar, the version button shows exactly which build you're running, and the other button opens the plugin in a new tab.
+**26:47**  In the title bar, the version button shows exactly which build you're running, and the other button opens the plugin in a new tab.
 
-**26:55**  The same works for widgets. This defects widget, generated from a short request, groups defects by severity or by priority, and its settings are saved with each dashboard.
+**26:57**  The same works for widgets. This defects widget, generated from a short request, groups defects by severity or by priority, and its settings are saved with each dashboard.
 
-**27:07**  Open the widget's menu, choose Configure, and go to the Data tab. It has two settings: group the defects by severity or by priority, and whether to include deferred defects. Each team can tune its own copy of the dashboard.
+**27:09**  Open the widget's menu, choose Configure, and go to the Data tab. It has two settings: group the defects by severity or by priority, and whether to include deferred defects. Each team can tune its own copy of the dashboard.
 
-**27:23**  To improve it, ask for a change the way you'd ask a colleague. Add the owner of each story. Highlight the blocked items. Add an export button. Claude updates the plan, rebuilds, and the build number goes up. Then upload it with Update Existing Action, selecting your own action.
+**27:25**  To improve it, ask for a change the way you'd ask a colleague. Add the owner of each story. Highlight the blocked items. Add an export button. Claude updates the plan, rebuilds, and the build number goes up. Then upload it with Update Existing Action, selecting your own action.
 
-**27:43**  If something fails after the upload, open the browser console and the network tab, and share what you see with Claude. The most common cause is a gap in the schema: re-run the schema step, and Claude fixes the part that failed.
+**27:45**  If something fails after the upload, open the browser console and the network tab, and share what you see with Claude. The most common cause is a gap in the schema: re-run the schema step, and Claude fixes the part that failed.
 
-**27:58**  And when you're happy with a plugin in the sandbox, follow your usual review: a code and security review, an owner, and a short note for your users on where to find it. Then upload it to the shared space your teams use.
+**28:00**  And when you're happy with a plugin in the sandbox, follow your usual review: a code and security review, an owner, and a short note for your users on where to find it. Then upload it to the shared space your teams use.
 
-## [28:17] Example 2: a dashboard widget
+## [28:19] Example 2: a dashboard widget
 
-**28:17**  Let's run the whole cycle once more, this time for a dashboard widget.
+**28:19**  Let's run the whole cycle once more, this time for a dashboard widget.
 
-**28:22**  The request: for our QA team, a dashboard widget that counts open defects, grouped by severity or by priority, with an option to include deferred defects. Read only.
+**28:24**  The request: for our QA team, a dashboard widget that counts open defects, grouped by severity or by priority, with an option to include deferred defects. Read only.
 
-**28:34**  The plan confirms a widget mode in the manifest, the defect fields it reads, from your schema, and two settings for the Data tab. It writes nothing. We say go, and the builder reports zero errors and zero warnings.
+**28:36**  The plan confirms a widget mode in the manifest, the defect fields it reads, from your schema, and two settings for the Data tab. It writes nothing. We say go, and the builder reports zero errors and zero warnings.
 
-**28:50**  We upload the zip with Upload New Action, and reload. On the dashboard, we add the widget from the gallery, open its menu, choose Configure, and set the Data tab: severity, and no deferred defects.
+**28:52**  We upload the zip with Upload New Action, and reload. On the dashboard, we add the widget from the gallery, open its menu, choose Configure, and set the Data tab: severity, and no deferred defects.
 
-**29:05**  Finally, we compare the counts with the same filter in the defects list. They match, so the widget is ready for review.
+**29:07**  Finally, we compare the counts with the same filter in the defects list. They match, so the widget is ready for review.
 
-## [29:19] Built into every plugin
+## [29:21] Built into every plugin
 
-**29:19**  Every generated plugin comes with the same baseline. A title bar with its name, its version, and a button to open it in a new tab. A build number that increases with every build. And a light theme that matches Core SDP.
+**29:21**  Every generated plugin comes with the same baseline. A title bar with its name, its version, and a button to open it in a new tab. A build number that increases with every build. And a light theme that matches Core SDP.
 
-**29:35**  On the security side, the builder blocks inline event handlers, unsafe messages between windows, and unescaped HTML. The plugin checks that it's talking to its own Core SDP origin. And every control has an accessible name, with a visible keyboard focus.
+**29:37**  On the security side, the builder blocks inline event handlers, unsafe messages between windows, and unescaped HTML. The plugin checks that it's talking to its own Core SDP origin. And every control has an accessible name, with a visible keyboard focus.
 
-**29:55**  Before production, test like your users: an item with no data, switching between items, and, for plugins that write, throw-away items only. Try an item whose name contains HTML, to make sure it shows as plain text. And have the code reviewed, like any code you deploy.
+**29:57**  Before production, test like your users: an item with no data, switching between items, and, for plugins that write, throw-away items only. Try an item whose name contains HTML, to make sure it shows as plain text. And have the code reviewed, like any code you deploy.
 
-## [30:15] Frequently asked questions
+## [30:17] Frequently asked questions
 
-**30:15**  Let's finish with the questions we hear most often.
+**30:17**  Let's finish with the questions we hear most often.
 
-**30:20**  Do I need to be a developer? To ask for an extension, no. But you need one technical person to capture the schema once, and to review the code, including security, before production.
+**30:22**  Do I need to be a developer? To ask for an extension, no. But you need one technical person to capture the schema once, and to review the code, including security, before production.
 
-**30:32**  Are the examples and the skill supported? The examples are not officially supported, and they're pre-release software. The skill is free and pre-release, provided as-is with community support, and it isn't covered by an OpenText support agreement.
+**30:34**  Are the examples and the skill supported? The examples are not officially supported, and they're pre-release software. The skill is free and pre-release, provided as-is with community support, and it isn't covered by an OpenText support agreement.
 
-**30:49**  Does my data leave Core SDP when I run the schema script? The script runs in your browser and only calls your own instance. You decide whether to share the schema file with Claude, and you can sanitize it first.
+**30:51**  Does my data leave Core SDP when I run the schema script? The script runs in your browser and only calls your own instance. You decide whether to share the schema file with Claude, and you can sanitize it first.
 
-**31:04**  Can an extension change data? Sidebars and buttons can, through the REST API, always with the user's own permissions. Widgets read data. And the plan lists exactly what will be read and written.
+**31:06**  Can an extension change data? Sidebars and buttons can, through the REST API, always with the user's own permissions. Widgets read data. And the plan lists exactly what will be read and written.
 
-**31:18**  What about Core SDP upgrades? Retest your extensions in your sandbox after an upgrade, and re-run the schema step. The skill warns you when your schema is more than sixty days old.
+**31:20**  What about Core SDP upgrades? Retest your extensions in your sandbox after an upgrade, and re-run the schema step. The skill warns you when your schema is more than sixty days old.
 
-**31:31**  Will users see a new extension right away? After a browser refresh. Buttons appear where their manifest says, widgets in the widget gallery, and sidebars once each user turns them on.
+**31:33**  Will users see a new extension right away? After a browser refresh. Buttons appear where their manifest says, widgets in the widget gallery, and sidebars once each user turns them on.
 
-**31:45**  Can we change the generated code ourselves? Absolutely. It's plain HTML, JavaScript and CSS in a zip. It's your code: review it, adapt it, and own it.
+**31:47**  Can we change the generated code ourselves? Absolutely. It's plain HTML, JavaScript and CSS in a zip. It's your code: review it, adapt it, and own it.
 
-**31:58**  Can an extension call services outside Core SDP? It can, but make it a deliberate, reviewed choice. The builder warns whenever a plugin calls an outside address, so your reviewer can decide.
+**32:00**  Can an extension call services outside Core SDP? It can, but make it a deliberate, reviewed choice. The builder warns whenever a plugin calls an outside address, so your reviewer can decide.
 
-**32:12**  Which Core SDP versions does the kit support? Core SDP 26.1 and later. It was verified live on version 26.4, where plugins were built, uploaded and tested.
+**32:14**  Which Core SDP versions does the kit support? Core SDP 26.1 and later. It was verified live on version 26.4, where plugins were built, uploaded and tested.
 
-**32:27**  Who can install extensions? Only a space administrator, with the External action editor or the Extensibility Hub. The administrator then activates each extension for all workspaces, or only for the ones they choose.
+**32:29**  Who can install extensions? Only a space administrator, with the External action editor or the Extensibility Hub. The administrator then activates each extension for all workspaces, or only for the ones they choose.
 
-**32:43**  Can the skill build dashboard widgets? Yes. The current kit builds sidebars, toolbar buttons, new-tab tools, and scripted dashboard widgets, like the defects widget you saw.
+**32:45**  Can the skill build dashboard widgets? Yes. The current kit builds sidebars, toolbar buttons, new-tab tools, and scripted dashboard widgets, like the defects widget you saw.
 
-**33:19**  Where do I get help? For Core SDP itself, the online help and your usual support channel. For the skill, the OpenText Community. And for Claude, the Claude Help Center.
+**33:21**  Where do I get help? For Core SDP itself, the online help and your usual support channel. For the skill, the OpenText Community. And for Claude, the Claude Help Center.
 
-**32:55**  Can we use the examples as templates? Yes. The external panel template example is an empty plugin skeleton, and every example comes with its source code.
+**32:57**  Can we use the examples as templates? Yes. The external panel template example is an empty plugin skeleton, and every example comes with its source code.
 
-**33:07**  Is the Extensibility Hub required? No. The External action editor does everything. The Hub just makes installing, replacing and removing extensions easier.
+**33:09**  Is the Extensibility Hub required? No. The External action editor does everything. The Hub just makes installing, replacing and removing extensions easier.
 
-## [33:32] Recap and resources
+## [33:34] Recap and resources
 
-**33:32**  Let's recap. One framework, External Actions, gives you four ways to extend Core SDP: sidebars, buttons, widgets and new-tab tools.
+**33:34**  Let's recap. One framework, External Actions, gives you four ways to extend Core SDP: sidebars, buttons, widgets and new-tab tools.
 
-**33:44**  Here's your checklist. One: download the examples. Two: upload with Upload New Action, and reload. Three: turn the extension on. Four: install the Extensibility Hub. Five: update and remove with care. Six: install the skill in Claude. Seven: capture your schema. Eight: ask, review the plan, and say go. And nine: upload, test, and iterate.
+**33:46**  Here's your checklist. One: download the examples. Two: upload with Upload New Action, and reload. Three: turn the extension on. Four: install the Extensibility Hub. Five: update and remove with care. Six: install the skill in Claude. Seven: capture your schema. Eight: ask, review the plan, and say go. And nine: upload, test, and iterate.
 
-**34:10**  Start with the examples, upload them with Upload New Action, reload, and turn them on. Manage everything with the Extensibility Hub. And when you're ready, describe your own feature to the SDP Plugin Generator, review the plan, and say go.
+**34:12**  In short: one framework, four places to extend. Extensions run with each user's own permissions. Each is a zip, installed in the editor. And you can generate them, just by asking. Always review, and test in a sandbox first.
 
-**34:27**  All the links are in the description: the examples repository, the SDP Plugin Generator on the Marketplace, and the Claude Help Center. Start small: pick one feature your team has been asking for, and just ask. Thanks for watching, and happy building.
+**34:29**  All the links are in the description: the examples repository, the SDP Plugin Generator on the Marketplace, and the Claude Help Center. Start small: pick one feature your team has been asking for, and just ask. Thanks for watching, and happy building.

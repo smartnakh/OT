@@ -14,19 +14,19 @@ CHAPTERS
 9:04 Before you install
 10:12 Step 1: Download the examples
 11:21 Step 2: Upload an extension
-13:09 Step 3: Turn it on and use it
-15:01 Step 4: The Extensibility Hub
-16:32 Step 5: Update and remove
-17:49 Troubleshooting
-19:12 Build your own: SDP Plugin Generator
-20:10 Step 6: Install the skill in Claude
-21:44 Step 7: Capture your workspace schema
-23:28 Step 8: Ask, review the plan, say go
-26:05 Step 9: Upload, test and iterate
-28:12 Example 2: a dashboard widget
-29:14 Built into every plugin
-30:14 Frequently asked questions
-33:31 Recap and resources
+13:11 Step 3: Turn it on and use it
+15:03 Step 4: The Extensibility Hub
+16:34 Step 5: Update and remove
+17:51 Troubleshooting
+19:14 Build your own: SDP Plugin Generator
+20:12 Step 6: Install the skill in Claude
+21:46 Step 7: Capture your workspace schema
+23:30 Step 8: Ask, review the plan, say go
+26:07 Step 9: Upload, test and iterate
+28:14 Example 2: a dashboard widget
+29:16 Built into every plugin
+30:16 Frequently asked questions
+33:33 Recap and resources
 
 STEP BY STEP
 1. Download the examples: open the GitHub repo below → Code → Download ZIP → unzip. Each example's dist folder has the ready-to-upload ZIP; sidebar examples also have a JSON definition.

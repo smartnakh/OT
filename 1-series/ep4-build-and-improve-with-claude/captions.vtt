@@ -222,148 +222,148 @@ switch between items, and compare the
 numbers with the same query in Core SDP.
 
 49
-00:03:15.735 --> 00:03:19.499
+00:03:18.235 --> 00:03:21.999
 To improve it, ask for a
 change, the way you'd ask a colleague.
 
 50
-00:03:19.539 --> 00:03:21.189
+00:03:22.039 --> 00:03:23.689
 Add the owner of each story.
 
 51
-00:03:21.229 --> 00:03:22.880
+00:03:23.729 --> 00:03:25.380
 Highlight the blocked items.
 
 52
-00:03:22.920 --> 00:03:26.502
+00:03:25.420 --> 00:03:29.002
 Claude updates the plan,
 waits for your go, and rebuilds it,
 
 53
-00:03:26.542 --> 00:03:28.422
+00:03:29.042 --> 00:03:30.922
 with a higher build number.
 
 54
-00:03:30.672 --> 00:03:35.125
+00:03:33.172 --> 00:03:37.625
 The same works for any extension: one
 from the examples repository,
 
 55
-00:03:35.165 --> 00:03:36.801
+00:03:37.665 --> 00:03:39.301
 or one a colleague built.
 
 56
-00:03:36.841 --> 00:03:40.069
+00:03:39.341 --> 00:03:42.569
 In the Hub's Manage tab, choose
 Download, to get its zip.
 
 57
-00:03:40.999 --> 00:03:44.580
+00:03:43.499 --> 00:03:47.080
 Start a new Claude conversation
 with /core-sdp-plugin,
 
 58
-00:03:44.620 --> 00:03:48.312
+00:03:47.120 --> 00:03:50.812
 attach the zip and your schema, and
 describe the change, or the bug.
 
 59
-00:03:49.180 --> 00:03:53.855
+00:03:51.680 --> 00:03:56.355
 For example: add the release
 of each item to the Work Items panel.
 
 60
-00:03:54.605 --> 00:03:58.916
+00:03:57.105 --> 00:04:01.416
 Claude reads the existing code,
 shows a plan of exactly what will change,
 
 61
-00:03:58.956 --> 00:04:00.227
+00:04:01.456 --> 00:04:02.727
 and waits for your go.
 
 62
-00:04:00.267 --> 00:04:02.364
+00:04:02.767 --> 00:04:04.864
 Then it builds the new version.
 
 63
-00:04:04.515 --> 00:04:07.420
+00:04:07.015 --> 00:04:09.920
 To ship any new version,
 open the Hub's Manage tab,
 
 64
-00:04:08.146 --> 00:04:10.505
+00:04:10.646 --> 00:04:13.005
 and choose Replace on that extension.
 
 65
-00:04:10.545 --> 00:04:13.735
+00:04:13.045 --> 00:04:16.235
 Pick the new zip, then reload
 your browser, and test again.
 
 66
-00:04:18.971 --> 00:04:23.781
+00:04:21.471 --> 00:04:26.281
 If something fails, take a screenshot of what
 you see, or copy the error message,
 
 67
-00:04:23.821 --> 00:04:25.278
+00:04:26.321 --> 00:04:27.778
 and share it with Claude.
 
 68
-00:04:25.318 --> 00:04:29.050
+00:04:27.818 --> 00:04:31.550
 The most common cause is
 a gap in the schema: capture it again,
 
 69
-00:04:29.090 --> 00:04:31.616
+00:04:31.590 --> 00:04:34.116
 and Claude fixes the part that failed.
 
 70
-00:04:32.465 --> 00:04:36.403
+00:04:34.965 --> 00:04:38.903
 When you're happy with it
 in the sandbox, follow your usual review:
 
 71
-00:04:36.443 --> 00:04:40.560
+00:04:38.943 --> 00:04:43.060
 a code and security review,
 an owner, and a short note for your users.
 
 72
-00:04:40.600 --> 00:04:43.403
+00:04:43.100 --> 00:04:45.903
 Then upload it
 to the space your teams use.
 
 73
-00:04:45.753 --> 00:04:46.846
+00:04:48.253 --> 00:04:49.346
 That's the series.
 
 74
-00:04:46.886 --> 00:04:49.806
+00:04:49.386 --> 00:04:52.306
 Extensions add the
 features your teams ask for.
 
 75
-00:04:49.846 --> 00:04:52.829
+00:04:52.346 --> 00:04:55.329
 The Extensibility
 Hub installs and manages them.
 
 76
-00:04:52.869 --> 00:04:57.740
+00:04:55.369 --> 00:05:00.240
 And with the SDP Plugin Generator, you build
 them by describing what you need,
 
 77
-00:04:57.780 --> 00:05:00.360
+00:05:00.280 --> 00:05:02.860
 with a quick review before they ship.
 
 78
-00:05:02.511 --> 00:05:04.633
+00:05:05.011 --> 00:05:07.133
 All the links are in the description.
 
 79
-00:05:04.673 --> 00:05:08.188
+00:05:07.173 --> 00:05:10.688
 Pick one feature your team has been
 asking for, and make it happen.
 
 80
-00:05:08.238 --> 00:05:10.825
+00:05:10.738 --> 00:05:13.325
 Thanks for watching, and happy building.

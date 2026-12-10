@@ -1,6 +1,6 @@
 # Extend Core SDP, episode 1 of 4: What are Core SDP extensions?
 
-Voice-over script (synthetic narrator). Duration 6:03.
+Voice-over script (synthetic narrator). Duration 6:01.
 
 ## [0:00] Welcome
 
@@ -28,30 +28,30 @@ Voice-over script (synthetic narrator). Duration 6:03.
 
 **2:32**  Change one setting, and you get another type. Mode widget makes a dashboard tile. No mode, and a dialog size, makes a toolbar button. No mode and no dialog opens a new tab.
 
-**2:46**  The page and its manifest travel together in a zip file, called a bundle. Core SDP hosts it for you, so there's no server to deploy.
+**2:49**  The page and its manifest travel together in a zip file, called a bundle. Core SDP hosts it for you, so there's no server to deploy.
 
-**2:58**  One more point. Only a space administrator can upload extensions. Each one is imported once, at the level of the shared space, and the administrator then activates it for all workspaces, or only for the ones they choose. That's why every first upload belongs in a sandbox.
+**3:01**  One more point. Only a space administrator can upload extensions. Each one is imported once, at the level of the shared space, and the administrator then activates it for all workspaces, or only for the ones they choose. That's why every first upload belongs in a sandbox.
 
-## [3:19] The four extension types
+## [3:22] The four extension types
 
-**3:19**  Now, the four types, with real examples from the public examples repository.
+**3:22**  Now, the four types, with real examples from the public examples repository.
 
-**3:27**  Sidebar plugins add a panel beside the selected item. Release Overview charts a release's defects and test results. The Defect SLA and Age Tracker shows how old each defect is, and flags every SLA breach, right beside the defect list.
+**3:30**  Sidebar plugins add a panel beside the selected item. Release Overview charts a release's defects and test results. The Defect SLA and Age Tracker shows how old each defect is, and flags every SLA breach, right beside the defect list.
 
-**3:45**  And the release timeline puts sprints, milestones and scope counts in the same panel: a rich model when you start your own.
+**3:48**  And the release timeline puts sprints, milestones and scope counts in the same panel: a rich model when you start your own.
 
-**3:56**  External Action buttons sit in the toolbar of a list or a details page, and act on one item or on the whole selection: a readiness check, an export, a bulk update. When a button writes data, it shows a preview, asks for confirmation, and reports what changed.
+**3:59**  External Action buttons sit in the toolbar of a list or a details page, and act on one item or on the whole selection: a readiness check, an export, a bulk update. When a button writes data, it shows a preview, asks for confirmation, and reports what changed.
 
-**4:15**  Dashboard widgets give the team a shared overview. This one analyzes the backlog by priority, and each row drills down to the matching items. The dashboard owner picks the data in the widget's settings.
+**4:18**  Dashboard widgets give the team a shared overview. This one analyzes the backlog by priority, and each row drills down to the matching items. The dashboard owner picks the data in the widget's settings.
 
-**4:29**  And new-tab plugins are complete web pages in their own browser tab: ideal for boards, importers, or views across several workspaces.
+**4:32**  And new-tab plugins are complete web pages in their own browser tab: ideal for boards, importers, or views across several workspaces.
 
-**4:41**  Across a company, it looks like this. A QA lead asks for related defects beside each story. A PMO asks for a portfolio export. A release manager asks for a readiness gate. Different needs, each met by its own extension.
+**4:44**  Across a company, it looks like this. A QA lead asks for related defects beside each story. A PMO asks for a portfolio export. A release manager asks for a readiness gate. Different needs, each met by its own extension.
 
-**4:58**  Where to start? With a read-only sidebar. It's low risk, useful from day one, and it teaches your team the whole cycle: request, review, upload and test.
+**5:01**  Where to start? With a read-only sidebar. It's low risk, useful from day one, and it teaches your team the whole cycle: request, review, upload and test.
 
-## [5:10] Recap and next episode
+## [5:13] Recap and next episode
 
-**5:10**  To recap: one framework, External Actions. Four types: sidebars, buttons, widgets and new-tab tools. Each one is a web page and a manifest, in a bundle that Core SDP hosts for you.
+**5:13**  To recap: one framework, External Actions. Four types: sidebars, buttons, widgets and new-tab tools. Each one is a web page and a manifest, in a bundle that Core SDP hosts for you.
 
-**5:26**  In episode two, you'll install the Extensibility Hub, and from there, install and manage ready-made extensions in a few clicks. Then, in episodes three and four, you'll build your own with Claude, just by describing them. All the links are in the description.
+**5:29**  In episode two, you'll install the Extensibility Hub, and from there, install and manage ready-made extensions in a few clicks. Then, in episodes three and four, you'll build your own with Claude, just by describing them. All the links are in the description.

@@ -15,12 +15,12 @@ Before production, a technical colleague reviews and tests what Claude built, li
 
 CHAPTERS
 0:00 Welcome
-0:37 How it works
-1:41 What you need
-2:03 Step 1: Download the skill
-2:43 Step 2: Add it to Claude
-3:40 Step 3: Capture your workspace schema
-4:40 Recap and next episode
+0:19 How it works
+1:03 What you need
+1:25 Step 1: Download the skill
+2:05 Step 2: Add it to Claude
+3:02 Step 3: Capture your workspace schema
+4:02 Recap and next episode
 
 THE SERIES: EXTEND CORE SDP (four episodes, each one stands on its own)
 1. What are Core SDP extensions?

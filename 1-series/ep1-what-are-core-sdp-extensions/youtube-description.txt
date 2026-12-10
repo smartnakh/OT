@@ -12,8 +12,8 @@ CHAPTERS
 0:00 Welcome
 0:37 Why extend Core SDP
 1:33 How extensions work
-3:17 The four extension types
-5:10 Recap and next episode
+3:20 The four extension types
+5:13 Recap and next episode
 
 THE SERIES: EXTEND CORE SDP (four episodes, each one stands on its own)
 1. What are Core SDP extensions?  (this video)
