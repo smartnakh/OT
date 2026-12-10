@@ -66,7 +66,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": "Cross-video theme; the per-video items are listed separately."
+    "notes": "Cross-video theme. Skill film 2:57–3:15: requirement text patched to \"Any Claude plan with code execution on, Claude Code, or the Claude API\". The voice in Ep3, tutorial and webinar still needs the production sources."
   },
   {
     "id": "FB-004",
@@ -89,7 +89,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": "Cross-video theme; the per-video items are listed separately."
+    "notes": "Cross-video theme. Applied in every film: the Hub now shows the Manage / Download tabs (no Public tab), new install and ZIP captures in Ep2, Ep4, tutorial, webinar, learning film and skill film."
   },
   {
     "id": "FB-005",
@@ -2457,8 +2457,8 @@
     "fix": "Show the workspace field being left empty.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": "Needs a retake: F3 shows the WSJF install, not Work Items."
+    "status": "done",
+    "notes": "Done: Ep2 4:49–4:55 now shows a crop of the install dialog with only the empty Workspaces field."
   },
   {
     "id": "FB-108",
