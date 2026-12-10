@@ -96,11 +96,11 @@ Recorded webinar, 32:55. Two synthetic voices: **Host** and **Product specialist
 
 **Host** `7:26` — Sidebar panels are off by default. Each user turns them on, in the panel preferences of the page.
 
-**Product specialist** `7:34` — The examples repository has three sidebar plugins that show what's possible. The Work Items plugin lists the defects and stories that belong to the selected feature. Click an id, and the item opens.
+**Product specialist** `7:34` — The examples repository has three sidebar plugins that show what's possible. Release Overview charts a release's defects, by priority and severity, and its test results.
 
-**Product specialist** `7:49` — The WSJF plugin reads a feature's weighted shortest job first data, and lets you update the job size right from the panel. It then refreshes the feature in the grid.
+**Product specialist** `7:49` — The Defect SLA and Age Tracker shows how old each defect is, and flags every SLA breach, right beside the defect list.
 
-**Product specialist** `8:02` — And the details example shows every piece of context a plugin receives, and every event it can send. It's the best reference when you start your own.
+**Product specialist** `8:02` — And the release timeline puts sprints, milestones and scope counts in the same panel. It's a rich model when you start your own.
 
 **Product specialist** `8:13` — A few tips for great sidebars. Keep each one focused on a single question, like: what's left to do on this feature? Make it follow the selection, so it updates as people move through the list. And show a friendly empty state when there's nothing to display.
 
@@ -210,13 +210,13 @@ Recorded webinar, 32:55. Two synthetic voices: **Host** and **Product specialist
 
 **Host** `16:55` — Now open the API Access settings. A new Extensibility Hub button appears in the toolbar.
 
-**Host** `17:04` — The Hub has two tabs. In Actions Manager, you manage every extension that is installed: External Actions, sidebar panels and widgets. Filter them, then edit, replace, or delete any of them.
+**Host** `17:04` — The Hub has two tabs. The Manage tab lists every extension that is installed: External Actions, sidebar panels and widgets. Filter them, then edit, replace, or delete any of them.
 
-**Host** `17:19` — In the Public tab, you see every example from the repository, with its type and status. Download any of them, or install it directly from the Hub.
+**Host** `17:19` — In the Download tab, you see every example from the repository, with its type and status. Download any of them, or install it directly from the Hub.
 
-**Product specialist** `17:30` — The Hub is the easiest way to keep an eye on everything that's installed. I suggest a simple routine: install an example from the Public tab in your sandbox, try it, read its source, and then decide what your own version should do differently.
+**Product specialist** `17:30` — The Hub is the easiest way to keep an eye on everything that's installed. I suggest a simple routine: install an example from the Download tab, in your sandbox, try it, read its source, and then decide what your own version should do differently.
 
-**Product specialist** `17:47` — And when you ship a new version of an extension, replace it from Actions Manager, so the existing entry is updated, instead of adding a duplicate.
+**Product specialist** `17:47` — And when you ship a new version of an extension, replace it from the Hub's Manage tab, so the existing entry is updated, instead of adding a duplicate.
 
 ## Part 9 — Build your own: SDP Plugin Generator  `17:59`
 
@@ -294,7 +294,7 @@ Recorded webinar, 32:55. Two synthetic voices: **Host** and **Product specialist
 
 **Host** `25:30` — What do you need? Claude with Skills, a space admin to upload extensions, and one person to run the schema step and do a final code and security review. No programming is needed to ask for an extension. The skill is pre-release, provided as-is, with community support.
 
-**Product specialist** `25:49` — Where do you run it? In Claude dot AI, on a Team or Enterprise plan with Skills, in Claude Code, or through the Claude API. You download the kit from the Marketplace as a ZIP file, and add it to Claude as a skill. Then, in each new conversation, type /core-sdp-plugin before you ask.
+**Product specialist** `25:49` — Where do you run it? In Claude dot AI, on any plan with code execution on, in Claude Code, or through the Claude API. You download the kit from the Marketplace as a ZIP file, and add it to Claude as a skill. Then, in each new conversation, type /core-sdp-plugin before you ask.
 
 ## Part 10 — Your questions  `26:12`
 
@@ -338,7 +338,7 @@ Recorded webinar, 32:55. Two synthetic voices: **Host** and **Product specialist
 
 **Host** `29:32` — And how do we remove an extension we no longer need?
 
-**Product specialist** `29:36` — In the Extensibility Hub, open Actions Manager, and delete it. In the External Actions editor, you can also remove its entry and save. The editor lists the bundles it will delete, so check that they're only the ones you expect.
+**Product specialist** `29:36` — In the Extensibility Hub, open the Manage tab, and delete it. In the External Actions editor, you can also remove its entry and save. The editor lists the bundles it will delete, so check that they're only the ones you expect.
 
 **Host** `29:53` — Can we modify the generated code ourselves?
 
@@ -368,7 +368,7 @@ Recorded webinar, 32:55. Two synthetic voices: **Host** and **Product specialist
 
 **Host** `31:47` — New to extensions? Start with the examples on GitHub. Download the Extensibility Hub from the same repository, upload it as a new action, and refresh your browser.
 
-**Host** `31:58` — In API Access, the Hub's Actions Manager lets you edit, replace, or delete every installed extension. And its Public tab installs the examples directly.
+**Host** `31:58` — In API Access, the Hub's Manage tab lets you edit, replace, or delete every installed extension. And its Download tab installs the examples directly.
 
 **Host** `32:09` — Then, create your own, with the SDP Plugin Generator.
 

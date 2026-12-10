@@ -306,26 +306,20 @@ WEBVTT
 00:07:34.696 --> 00:07:39.992
 <v Product specialist>The examples repository has three sidebar plugins that show what's possible.
 
-00:07:40.032 --> 00:07:46.169
-<v Product specialist>The Work Items plugin lists the defects and stories that belong to the selected feature.
+00:07:40.032 --> 00:07:46.850
+<v Product specialist>Release Overview charts a release's defects, by priority and severity, and its test results.
 
-00:07:46.209 --> 00:07:48.656
-<v Product specialist>Click an id, and the item opens.
+00:07:49.356 --> 00:07:54.300
+<v Product specialist>The Defect SLA and Age Tracker shows how old each defect is,
 
-00:07:49.356 --> 00:07:54.174
-<v Product specialist>The WSJF plugin reads a feature's weighted shortest job first data,
+00:07:54.340 --> 00:07:59.080
+<v Product specialist>and flags every SLA breach, right beside the defect list.
 
-00:07:54.214 --> 00:07:58.089
-<v Product specialist>and lets you update the job size right from the panel.
+00:08:02.075 --> 00:08:06.600
+<v Product specialist>And the release timeline puts sprints, milestones and scope counts in the same panel.
 
-00:07:58.129 --> 00:08:01.375
-<v Product specialist>It then refreshes the feature in the grid.
-
-00:08:02.075 --> 00:08:08.594
-<v Product specialist>And the details example shows every piece of context a plugin receives, and every event it can send.
-
-00:08:08.634 --> 00:08:11.982
-<v Product specialist>It's the best reference when you start your own.
+00:08:06.640 --> 00:08:10.380
+<v Product specialist>It's a rich model when you start your own.
 
 00:08:13.981 --> 00:08:15.884
 <v Product specialist>A few tips for great sidebars.
@@ -696,8 +690,8 @@ WEBVTT
 00:17:04.514 --> 00:17:05.844
 <v Host>The Hub has two tabs.
 
-00:17:05.884 --> 00:17:11.261
-<v Host>In Actions Manager, you manage every extension that is installed: External Actions,
+00:17:05.884 --> 00:17:10.510
+<v Host>The Manage tab lists every extension that is installed: External Actions,
 
 00:17:11.301 --> 00:17:13.023
 <v Host>sidebar panels and widgets.
@@ -705,8 +699,8 @@ WEBVTT
 00:17:13.063 --> 00:17:16.853
 <v Host>Filter them, then edit, replace, or delete any of them.
 
-00:17:19.053 --> 00:17:24.325
-<v Host>In the Public tab, you see every example from the repository, with its type and status.
+00:17:19.053 --> 00:17:24.330
+<v Host>In the Download tab, you see every example from the repository, with its type and status.
 
 00:17:24.365 --> 00:17:28.106
 <v Host>Download any of them, or install it directly from the Hub.
@@ -714,14 +708,14 @@ WEBVTT
 00:17:30.306 --> 00:17:35.235
 <v Product specialist>The Hub is the easiest way to keep an eye on everything that's installed.
 
-00:17:35.275 --> 00:17:42.587
-<v Product specialist>I suggest a simple routine: install an example from the Public tab in your sandbox, try it, read its source,
+00:17:35.275 --> 00:17:42.490
+<v Product specialist>I suggest a simple routine: install an example from the Download tab, in your sandbox, try it, read its source,
 
 00:17:42.627 --> 00:17:46.911
 <v Product specialist>and then decide what your own version should do differently.
 
-00:17:47.411 --> 00:17:52.841
-<v Product specialist>And when you ship a new version of an extension, replace it from Actions Manager,
+00:17:47.411 --> 00:17:52.720
+<v Product specialist>And when you ship a new version of an extension, replace it from the Hub's Manage tab,
 
 00:17:52.881 --> 00:17:57.403
 <v Product specialist>so the existing entry is updated, instead of adding a duplicate.
@@ -1062,8 +1056,8 @@ WEBVTT
 00:25:49.242 --> 00:25:50.693
 <v Product specialist>Where do you run it?
 
-00:25:50.733 --> 00:25:58.298
-<v Product specialist>In Claude dot AI, on a Team or Enterprise plan with Skills, in Claude Code, or through the Claude API.
+00:25:50.733 --> 00:25:58.290
+<v Product specialist>In Claude dot AI, on any plan with code execution on, in Claude Code, or through the Claude API.
 
 00:25:58.338 --> 00:26:04.933
 <v Product specialist>You download the kit from the Marketplace as a ZIP file, and add it to Claude as a skill.
@@ -1206,8 +1200,8 @@ WEBVTT
 00:29:32.565 --> 00:29:35.752
 <v Host>And how do we remove an extension we no longer need?
 
-00:29:36.351 --> 00:29:40.544
-<v Product specialist>In the Extensibility Hub, open Actions Manager, and delete it.
+00:29:36.351 --> 00:29:40.240
+<v Product specialist>In the Extensibility Hub, open the Manage tab, and delete it.
 
 00:29:40.584 --> 00:29:45.390
 <v Product specialist>In the External Actions editor, you can also remove its entry and save.
@@ -1299,11 +1293,11 @@ WEBVTT
 00:31:50.974 --> 00:31:58.207
 <v Host>Download the Extensibility Hub from the same repository, upload it as a new action, and refresh your browser.
 
-00:31:58.807 --> 00:32:05.645
-<v Host>In API Access, the Hub's Actions Manager lets you edit, replace, or delete every installed extension.
+00:31:58.807 --> 00:32:05.350
+<v Host>In API Access, the Hub's Manage tab lets you edit, replace, or delete every installed extension.
 
-00:32:05.685 --> 00:32:09.290
-<v Host>And its Public tab installs the examples directly.
+00:32:05.685 --> 00:32:08.960
+<v Host>And its Download tab installs the examples directly.
 
 00:32:09.690 --> 00:32:13.218
 <v Host>Then, create your own, with the SDP Plugin Generator.

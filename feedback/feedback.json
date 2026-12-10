@@ -66,7 +66,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": "Cross-video theme. Skill film 2:57–3:15: requirement text patched to \"Any Claude plan with code execution on, Claude Code, or the Claude API\". The voice in Ep3, tutorial and webinar still needs the production sources."
+    "notes": "Cross-video theme. Skill film 2:57–3:15: requirement text patched to \"Any Claude plan with code execution on, Claude Code, or the Claude API\". The voice in Ep3, tutorial and webinar still needs the production sources. Dec 10: the plan requirement is now fixed in voice + slides in Ep3, tutorial and webinar (25:50 and the 25:31 / 25:50 cards). Upload menus not re-checked in this round."
   },
   {
     "id": "FB-004",
@@ -89,7 +89,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": "Cross-video theme. Applied in every film: the Hub now shows the Manage / Download tabs (no Public tab), new install and ZIP captures in Ep2, Ep4, tutorial, webinar, learning film and skill film."
+    "notes": "Cross-video theme. Applied in every film: the Hub now shows the Manage / Download tabs (no Public tab), new install and ZIP captures in Ep2, Ep4, tutorial, webinar, learning film and skill film. Dec 10 audit: voice, captions and scripts now also say Manage / Download everywhere (Ep2, Ep4, tutorial, webinar, learning film, skill film)."
   },
   {
     "id": "FB-005",
@@ -341,8 +341,8 @@
     "fix": "Say: “It can do everything that user can do, and never more.”",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
+    "status": "done",
+    "notes": "Done (Dec 10, audit round): voice regenerated with the film's own synthetic voice: \"…run with each user's own session and permissions: they can do everything that user can do, and never more.\" The rights card on screen says the same."
   },
   {
     "id": "FB-016",
@@ -916,8 +916,8 @@
     "fix": "Say “any Claude plan with code execution on, Claude Code, or the Claude API”. If Team/Enterprise is deliberate, say “we recommend”.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
+    "status": "done",
+    "notes": "Done (Dec 10): voice, slide and captions now say \"Any Claude plan with code execution turned on, Claude Code, or the Claude API\" (Ep3 1:49 and 3:18 card)."
   },
   {
     "id": "FB-041",
@@ -1583,8 +1583,8 @@
     "fix": "Use the same wording as the Ep3 fix, and make slide and voice agree.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
+    "status": "done",
+    "notes": "Done (Dec 10): tutorial 1:03 voice and slide now say \"any Claude plan with code execution turned on, Claude Code, or the Claude API\"."
   },
   {
     "id": "FB-070",
@@ -2135,8 +2135,8 @@
     "fix": "Fix the pronunciation, or replace with “run” / “are stored”.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
+    "status": "done",
+    "notes": "Done (Dec 10): \"Extensions live right where people work\" re-voiced as \"Extensions sit right where people work\"."
   },
   {
     "id": "FB-094",
@@ -2158,8 +2158,8 @@
     "fix": "E.g. “Never more rights than the logged-in user, but the extension is available for all users.”",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
+    "status": "done",
+    "notes": "Done with FB-015: the sentence now reads \"they can do everything that user can do, and never more.\""
   },
   {
     "id": "FB-095",
@@ -2942,5 +2942,28 @@
     "rating": "",
     "status": "done",
     "notes": "Ep4 end card trimmed to 7 s (5:17–5:24). Film is now 5:27."
+  },
+  {
+    "id": "FB-129",
+    "batch": 5,
+    "reviewer": "Gil",
+    "date": "2026-12-10",
+    "source": "Message in the project chat",
+    "film": "all",
+    "also_applies_to": "",
+    "timecode": "",
+    "severity": "must_fix",
+    "triage": "breaker",
+    "triage_reason": "The voice described images that were no longer on screen.",
+    "kind": "problem",
+    "aspect": "screen_vs_voice",
+    "title": "Voice-over not aligned with the screen",
+    "said": "",
+    "problem": "After the image updates, parts of the voice-over (and captions) still described the old screens: Work Items / WSJF / Custom Preview sidebars, Actions Manager and Public tabs.",
+    "fix": "Full audit of all films; re-voice every mismatched line with the same synthetic voices, and replace the forbidden example screenshots.",
+    "raw_quote": "il y a des moments où le script, le transcript, le voice-over… il n'est pas du tout aligné avec le contexte",
+    "rating": "",
+    "status": "done",
+    "notes": "Dec 10 audit (feedback/audit-voix-ecran.md in the project files). Voices found: Kokoro af_heart (series, tutorial, learning and skill films, webinar Host) and am_michael (webinar Product specialist). Fixed: Ep1 sidebars + rights; Ep2/Ep4 Hub tabs; Ep3, tutorial and webinar plan requirement; tutorial sidebars, examples stack, Turn on a sidebar, Hub steps; webinar sidebars, Hub lines and popup tabs; learning film examples stack; learning/skill film Hub lines."
   }
 ]

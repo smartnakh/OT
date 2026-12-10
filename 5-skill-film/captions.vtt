@@ -63,8 +63,8 @@ What do you need? Claude with Skills, a space admin to upload extensions, and on
 00:03:14.925 --> 00:03:25.564
 New to extensions? Start with the examples on GitHub. Download the Extensibility Hub from the same repository, upload it as a new action, and refresh your browser.
 
-00:03:26.115 --> 00:03:36.648
-In API Access, the Hub's Actions Manager lets you edit, replace, or delete every installed extension. And its Public tab installs the examples directly.
+00:03:26.115 --> 00:03:36.600
+In API Access, the Hub's Manage tab lets you edit, replace, or delete every installed extension. And its Download tab installs the examples directly.
 
 00:03:36.997 --> 00:03:40.575
 Then, create your own, with the SDP Plugin Generator.

@@ -40,11 +40,11 @@ Voice-over script (synthetic narrator). Duration 6:01.
 
 **2:45**  To open the Hub, go to Settings, then Spaces, then the API Access tab. In the toolbar, click the Extensibility Hub button.
 
-**2:54**  The Hub has two tabs. Public, for the examples you can install. And Actions Manager, for everything that's installed.
+**2:54**  The Hub has two tabs. Download, for the examples you can install. And Manage, for everything that's installed.
 
 ## [3:06] Install an extension
 
-**3:06**  Open the Public tab. It lists the examples from the repository, with their status. Each row lets you download the example, see its details, or install it.
+**3:06**  Open the Download tab. It lists the examples from the repository, with their status. Each row lets you download the example, see its details, or install it.
 
 **3:17**  Let's install the Work Items sidebar. Click its details button to read what it does, then click Install. The install dialog shows what will be added, and where: all workspaces, or only the ones you select. Click Install, and accept the terms of use. The Hub uploads it for you, as a new action. Then reload your browser.
 
@@ -54,7 +54,7 @@ Voice-over script (synthetic narrator). Duration 6:01.
 
 ## [4:10] Manage your extensions
 
-**4:10**  Now open Actions Manager. It lists every extension installed in the shared space, with its type, the item types and views it applies to, and its workspace scope.
+**4:10**  Now open the Manage tab. It lists every extension installed in the shared space, with its type, the item types and views it applies to, and its workspace scope.
 
 **4:22**  Each extension has four actions. Edit its settings. Download its ZIP, to back it up, or to change it. Replace its bundle with a new one, without creating a duplicate. And Delete it, when you no longer need it.
 

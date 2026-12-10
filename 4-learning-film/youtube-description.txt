@@ -11,8 +11,8 @@ CHAPTERS
 3:00 4 · Package and install
 3:47 5 · How to get started
 4:20 Install the Extensibility Hub
-4:48 Hub: Actions Manager
-5:02 Hub: Public tab
+4:48 Hub: Manage tab
+5:02 Hub: Download tab
 5:14 6 · Create your own
 5:52 Knowledge check
 6:15 Key takeaways

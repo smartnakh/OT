@@ -38,8 +38,8 @@ The text spoken in the film, with the time each line starts. The voice is synthe
 | 4:21 | Install the Extensibility Hub | From the same repository, download the Extensibility Hub. Then, in Core SDP, open the External Actions editor, click Upload Bundle, keep Upload New Action as the purpose, select the bundle, and click OK. |
 | 4:35 | Install the Extensibility Hub | Once it's uploaded, refresh your browser. |
 | 4:40 | Install the Extensibility Hub | Now open the API Access settings. A new Extensibility Hub button appears in the toolbar. |
-| 4:48 | Hub: Actions Manager | The Hub has two tabs. In Actions Manager, you manage every extension that is installed: External Actions, sidebar panels and widgets. Filter them, then edit, replace, or delete any of them. |
-| 5:03 | Hub: Public tab | In the Public tab, you see every example from the repository, with its type and status. Download any of them, or install it directly from the Hub. |
+| 4:48 | Hub: Manage tab | The Hub has two tabs. The Manage tab lists every extension that is installed: External Actions, sidebar panels and widgets. Filter them, then edit, replace, or delete any of them. |
+| 5:03 | Hub: Download tab | In the Download tab, you see every example from the repository, with its type and status. Download any of them, or install it directly from the Hub. |
 | 5:14 | 6 · Create your own | Chapter six. The next step: create your own External Actions, with the Claude Skill. |
 | 5:20 | 6 · Create your own | The SDP Plugin Generator is a free Claude Skill, on the OpenText Marketplace. In a new conversation, type /core-sdp-plugin, then describe the extension in plain English. Claude shows you a plan, waits for your go, and builds the ZIP. |
 | 5:37 | 6 · Create your own | The Child Stories sidebar and the defects widget in this lesson were generated this way, and are shown here with sample data. |
