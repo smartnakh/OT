@@ -102,11 +102,11 @@ Once it's uploaded, refresh your browser.
 00:04:40.057 --> 00:04:45.918
 Now open the API Access settings. A new Extensibility Hub button appears in the toolbar.
 
-00:04:48.867 --> 00:05:01.256
-The Hub has two tabs. In Actions Manager, you manage every extension that is installed: External Actions, sidebar panels and widgets. Filter them, then edit, replace, or delete any of them.
+00:04:48.867 --> 00:05:01.200
+The Hub has two tabs. The Manage tab lists every extension that is installed: External Actions, sidebar panels and widgets. Filter them, then edit, replace, or delete any of them.
 
-00:05:03.406 --> 00:05:12.509
-In the Public tab, you see every example from the repository, with its type and status. Download any of them, or install it directly from the Hub.
+00:05:03.406 --> 00:05:12.500
+In the Download tab, you see every example from the repository, with its type and status. Download any of them, or install it directly from the Hub.
 
 00:05:14.459 --> 00:05:19.509
 Chapter six. The next step: create your own External Actions, with the Claude Skill.

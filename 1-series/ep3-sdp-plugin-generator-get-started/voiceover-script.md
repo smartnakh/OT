@@ -22,7 +22,7 @@ Voice-over script (synthetic narrator). Duration 5:18.
 
 ## [1:44] What you need
 
-**1:44**  Here's what you need. Core SDP 26.1 or later, and a sandbox workspace. A Claude plan with Skills: Team or Enterprise with Skills enabled, Claude Code, or the Claude API. And, to upload the result, a space administrator: that may be you, or a colleague.
+**1:44**  Here's what you need. Core SDP 26.1 or later, and a sandbox workspace. Any Claude plan with code execution turned on, Claude Code, or the Claude API. And, to upload the result, a space administrator: that may be you, or a colleague.
 
 ## [2:06] Step 1: Download the skill
 

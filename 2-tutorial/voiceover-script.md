@@ -12,7 +12,7 @@ Single narrator (synthetic voice). Timestamps match the final video (34:50).
 
 **0:36**  Every procedure in this video is shown click by click, and you'll find all the steps and links in the video description. Use the chapters to jump to the part you need.
 
-**0:47**  Here's what you need. Core SDP 26.1 or later. Access to Settings, Management, to upload extensions; that's usually a space administrator. A sandbox workspace for your first tests. And, for the second half, a Claude environment with Skills: a Claude Team or Enterprise plan with Skills enabled, Claude Code, or the Claude API.
+**0:47**  Here's what you need. Core SDP 26.1 or later. Access to Settings, Management, to upload extensions; that's usually a space administrator. A sandbox workspace for your first tests. And, for the second half, a Claude environment with Skills: any Claude plan with code execution turned on, Claude Code, or the Claude API.
 
 ## [1:16] Why extend Core SDP
 
@@ -52,9 +52,9 @@ Single narrator (synthetic voice). Timestamps match the final video (34:50).
 
 **5:52**  Let's look at the four types, with real examples from the public examples repository.
 
-**5:59**  Sidebar plugins add a panel beside the selected item. The Work Items plugin lists the defects and stories of the selected feature; click an id, and the item opens. The WSJF plugin shows a feature's weighted shortest job first data, and lets you update the job size from the panel.
+**5:59**  Sidebar plugins add a panel beside the selected item. Release Overview charts a release's defects, by priority and severity, and its test results. The Defect SLA and Age Tracker shows how old each defect is, and flags every SLA breach, right beside the defect list.
 
-**6:19**  And the details example shows every piece of context a plugin receives, and every event it can send. It's the best reference when you start your own. Good sidebars answer one question, follow the selection, and show a friendly empty state.
+**6:19**  And the release timeline puts sprints, milestones and scope counts in the same panel. It's a rich model when you start your own. Good sidebars answer one question, follow the selection, and show a friendly empty state.
 
 **6:36**  External Action buttons appear in the toolbar of a list or a details page, and act on one item or on the whole selection. Think of a readiness check before sprint planning, an export of the selected items, a push to your pipeline, a bulk update, or a first draft of release notes.
 
@@ -122,13 +122,13 @@ Single narrator (synthetic voice). Timestamps match the final video (34:50).
 
 **13:34**  Then open the widget's menu, the three dots in its corner, and choose Configure. Go to the Data tab. Pick the item type and the filter by type; use Configure Filter if you need more conditions. Click Save. Then check the numbers against the same query in a list view.
 
-**13:53**  Sidebar plugins are off by default, for each user. Open an item of the right type: for the Work Items plugin, a feature in the backlog.
+**13:53**  Sidebar plugins are off by default, for each user. Open an item of the right type: for example, a feature in the backlog.
 
 **14:03**  At the top right of the backlog, click the panel settings icon: Manage sidebar tabs. Switch your plugin on, and click Apply. Not the close button: that discards your change.
 
-**14:15**  The new tab appears in the right rail. Select another feature, and the panel follows the selection.
+**14:15**  The new tab appears in the right rail. Select another item, and the panel follows the selection.
 
-**14:22**  Try the other examples the same way. In the WSJF panel, change a feature's job size, click Update, and the grid refreshes. And the Custom Preview example lists every value your plugin receives in its address, and lets you send each event, so you can see exactly what happens.
+**14:22**  Try the other examples the same way. The Defect SLA and Age Tracker shows how old each defect is, and flags every SLA breach. And the release timeline shows sprints, milestones and scope counts, for the whole release, in one panel.
 
 **14:43**  External Action buttons appear in the toolbar of the views listed in their manifest. If you don't see one, open an item's details page, and look under the toolbar's more menu.
 
@@ -144,23 +144,23 @@ Single narrator (synthetic voice). Timestamps match the final video (34:50).
 
 **15:38**  To open the Hub, go to Settings, then Spaces, then the API Access tab. In the toolbar, click the Extensibility Hub button.
 
-**15:48**  The Actions Manager tab lists every extension installed in the shared space. From here, you can edit an extension and the workspaces it's active in, replace its bundle with a new one, or delete it.
+**15:48**  The Manage tab lists every extension installed in the shared space. From here, you can edit an extension and the workspaces it's active in, replace its bundle with a new one, or delete it.
 
-**16:02**  The Public tab lists the examples from the repository. Open an example's details, and click Install. Choose its workspaces, click Install, and accept the terms of use: the Hub adds the example for you. Then reload your browser, and turn it on as we just saw.
+**16:02**  The Download tab lists the examples from the repository. Open an example's details, and click Install. Choose its workspaces, click Install, and accept the terms of use: the Hub adds the example for you. Then reload your browser, and turn it on as we just saw.
 
-**16:21**  A good routine: install an example from the Public tab in your sandbox, try it, read its source, and decide what your own version should do differently.
+**16:21**  A good routine: install an example from the Download tab in your sandbox, try it, read its source, and decide what your own version should do differently.
 
 ## [16:37] Step 5: Update and remove
 
 **16:37**  Step five: update and remove extensions.
 
-**16:41**  To ship a new version, use the Hub: in Actions Manager, choose Replace on your extension. Or, in the External action editor, click Upload Bundle, set the purpose to Update Existing Action, and select your own action, never Common. Choose the new ZIP, click OK, and reload. The existing entry is updated, without a duplicate.
+**16:41**  To ship a new version, use the Hub: in the Manage tab, choose Replace on your extension. Or, in the External action editor, click Upload Bundle, set the purpose to Update Existing Action, and select your own action, never Common. Choose the new ZIP, click OK, and reload. The existing entry is updated, without a duplicate.
 
-**17:05**  To remove an extension, delete it in the Hub's Actions Manager. In the External action editor, you can also remove its entry and click Save. The editor lists the bundles it will delete: check that they are only the ones you expect, then confirm.
+**17:05**  To remove an extension, delete it in the Hub's Manage tab. In the External action editor, you can also remove its entry and click Save. The editor lists the bundles it will delete: check that they are only the ones you expect, then confirm.
 
 **17:23**  And after any change, test it the way your users will: open the panel, dialog or tab, compare the numbers with the same query in Core SDP, and check the browser console for errors.
 
-**17:36**  Over time, keep the list tidy. Once a quarter, open Actions Manager, check that every extension still has an owner and users, and remove the ones you no longer need.
+**17:36**  Over time, keep the list tidy. Once a quarter, open the Hub's Manage tab, check that every extension still has an owner and users, and remove the ones you no longer need.
 
 ## [17:54] Troubleshooting
 

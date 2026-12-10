@@ -78,8 +78,8 @@ and without waiting for a release.
 And they work within your security model.
 
 17
-00:01:14.435 --> 00:01:16.737
-Extensions live right where people work,
+00:01:14.435 --> 00:01:16.480
+Extensions sit right where people work,
 
 18
 00:01:16.777 --> 00:01:19.839
@@ -87,9 +87,9 @@ and run with each user's own
 session and permissions:
 
 19
-00:01:19.879 --> 00:01:22.766
-never more rights
-than that user, but all of them.
+00:01:19.879 --> 00:01:22.750
+they can do everything that user can do,
+and never more.
 
 20
 00:01:22.806 --> 00:01:26.454
@@ -237,29 +237,29 @@ Sidebar plugins add
 a panel beside the selected item.
 
 51
-00:03:30.856 --> 00:03:35.978
-The Work Items plugin lists the
-defects and stories of the selected feature.
+00:03:30.856 --> 00:03:34.440
+Release Overview charts
+a release's defects and test results.
 
 52
-00:03:36.018 --> 00:03:40.529
-The WSJF plugin shows a feature's
-weighted shortest job first data,
+00:03:36.018 --> 00:03:39.900
+The Defect SLA and Age Tracker
+shows how old each defect is,
 
 53
-00:03:40.569 --> 00:03:44.487
-and lets you update
-its job size right from the panel.
+00:03:39.940 --> 00:03:44.110
+and flags every SLA breach,
+right beside the defect list.
 
 54
-00:03:45.337 --> 00:03:49.266
-And the Custom Preview example shows
-every value a plugin receives,
+00:03:45.337 --> 00:03:49.000
+And the release timeline puts sprints,
+milestones and scope counts in the same panel:
 
 55
-00:03:49.306 --> 00:03:53.822
-and every event it can send:
-the best reference when you start your own.
+00:03:49.040 --> 00:03:52.210
+a rich model
+when you start your own.
 
 56
 00:03:56.072 --> 00:04:00.635

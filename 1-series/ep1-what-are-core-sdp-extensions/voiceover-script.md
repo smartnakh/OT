@@ -16,7 +16,7 @@ Voice-over script (synthetic narrator). Duration 6:03.
 
 **0:55**  A roadmap that serves thousands of customers may never get to needs this specific. Extensions close that gap: you add your own features on top of Core SDP, without changing the product, and without waiting for a release.
 
-**1:12**  And they work within your security model. Extensions live right where people work, and run with each user's own session and permissions: never more rights than that user, but all of them. That's why every extension gets a review before it's installed. And they're yours: you decide what they do, who reviews them, and where they're installed.
+**1:12**  And they work within your security model. Extensions sit right where people work, and run with each user's own session and permissions: they can do everything that user can do, and never more. That's why every extension gets a review before it's installed. And they're yours: you decide what they do, who reviews them, and where they're installed.
 
 ## [1:36] How extensions work
 
@@ -36,9 +36,9 @@ Voice-over script (synthetic narrator). Duration 6:03.
 
 **3:19**  Now, the four types, with real examples from the public examples repository.
 
-**3:27**  Sidebar plugins add a panel beside the selected item. The Work Items plugin lists the defects and stories of the selected feature. The WSJF plugin shows a feature's weighted shortest job first data, and lets you update its job size right from the panel.
+**3:27**  Sidebar plugins add a panel beside the selected item. Release Overview charts a release's defects and test results. The Defect SLA and Age Tracker shows how old each defect is, and flags every SLA breach, right beside the defect list.
 
-**3:45**  And the Custom Preview example shows every value a plugin receives, and every event it can send: the best reference when you start your own.
+**3:45**  And the release timeline puts sprints, milestones and scope counts in the same panel: a rich model when you start your own.
 
 **3:56**  External Action buttons sit in the toolbar of a list or a details page, and act on one item or on the whole selection: a readiness check, an export, a bulk update. When a button writes data, it shows a preview, asks for confirmation, and reports what changed.
 

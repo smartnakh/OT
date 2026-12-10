@@ -10,7 +10,7 @@ STEP BY STEP
 2. Review the plan of record: schema used, manifest preview, every REST call and field read or written, risks. Change anything, then say "go".
 3. Build: Claude writes the code and runs the builder (errors and warnings report) and gives you a ZIP.
 4. Upload: Settings → Management → External action editor → Upload Bundle → Upload New Action → choose the ZIP → OK → reload. Turn it on (sidebar: Manage sidebar tabs → on → Apply) and test: empty item, switching items, numbers vs the same query.
-5. Improve any extension: ask for a change like you'd ask a colleague; the build number goes up. For one you didn't build (examples repository, or a colleague's): Hub → Actions Manager → Download its ZIP → new Claude conversation → type /core-sdp-plugin → attach the ZIP and your schema → describe the change or the bug → review the plan → go. Ship any new version: Hub → Actions Manager → Replace → the new ZIP → reload, test again.
+5. Improve any extension: ask for a change like you'd ask a colleague; the build number goes up. For one you didn't build (examples repository, or a colleague's): Hub → Manage tab → Download its ZIP → new Claude conversation → type /core-sdp-plugin → attach the ZIP and your schema → describe the change or the bug → review the plan → go. Ship any new version: Hub → Manage tab → Replace → the new ZIP → reload, test again.
 6. Troubleshoot and ship: send Claude a screenshot or the error message; a schema gap is the most common cause (capture it again). Then a code and security review, an owner, a note for users, and upload to your teams' space.
 
 CHAPTERS

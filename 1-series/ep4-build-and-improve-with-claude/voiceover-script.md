@@ -40,11 +40,11 @@ Voice-over script (synthetic narrator). Duration 5:32.
 
 **3:15**  To improve it, ask for a change, the way you'd ask a colleague. Add the owner of each story. Highlight the blocked items. Claude updates the plan, waits for your go, and rebuilds it, with a higher build number.
 
-**3:30**  The same works for any extension: one from the examples repository, or one a colleague built. In the Hub's Actions Manager, choose Download, to get its ZIP. Start a new Claude conversation with /core-sdp-plugin, attach the ZIP and your schema, and describe the change, or the bug. For example: add the release of each item to the Work Items panel.
+**3:30**  The same works for any extension: one from the examples repository, or one a colleague built. In the Hub's Manage tab, choose Download, to get its ZIP. Start a new Claude conversation with /core-sdp-plugin, attach the ZIP and your schema, and describe the change, or the bug. For example: add the release of each item to the Work Items panel.
 
 **3:54**  Claude reads the existing code, shows a plan of exactly what will change, and waits for your go. Then it builds the new version.
 
-**4:04**  To ship any new version, open the Hub's Actions Manager, and choose Replace on that extension. Pick the new ZIP, then reload your browser, and test again.
+**4:04**  To ship any new version, open the Hub's Manage tab, and choose Replace on that extension. Pick the new ZIP, then reload your browser, and test again.
 
 ## [4:18] Troubleshoot and ship
 

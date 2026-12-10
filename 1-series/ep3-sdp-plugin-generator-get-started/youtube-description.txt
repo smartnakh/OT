@@ -3,7 +3,7 @@ Set up the SDP Plugin Generator, a free, pre-release Claude Skill from OpenText,
 
 WHAT YOU NEED
 - Core SDP 26.1 or later, and a sandbox workspace
-- Claude with Skills: Claude.ai Team or Enterprise with Skills enabled, Claude Code, or the Claude API
+- Claude with Skills: any Claude plan with code execution on, Claude Code, or the Claude API
 - A space administrator to upload the result (you, or a colleague)
 
 STEP BY STEP
