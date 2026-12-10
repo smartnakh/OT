@@ -6,12 +6,13 @@ import csv, json, collections, pathlib
 
 HERE = pathlib.Path(__file__).parent
 FIELDS = ["id", "batch", "reviewer", "date", "source", "film", "also_applies_to",
-          "timecode", "severity", "kind", "aspect", "title", "said", "problem",
+          "timecode", "severity", "triage", "triage_reason", "kind", "aspect", "title", "said", "problem",
           "fix", "raw_quote", "rating", "status", "notes"]
 FILMS = ["ep1", "ep2", "ep3", "ep4", "series", "tutorial", "webinar",
          "learning-film", "skill-film", "all"]
 SEVERITIES = ["must_fix", "should_fix", "polish", "praise", "general"]
 KINDS = ["problem", "suggestion", "positive", "opinion", "summary"]
+TRIAGES = ["", "breaker", "relevant", "not_relevant"]
 STATUSES = ["open", "planned", "done", "wont_fix"]
 
 rows = json.loads((HERE / "feedback.json").read_text(encoding="utf-8"))
@@ -23,6 +24,7 @@ for r in rows:
     assert r["film"] in FILMS, f"{r['id']}: unknown film {r['film']}"
     assert r["severity"] in SEVERITIES, f"{r['id']}: unknown severity"
     assert r["kind"] in KINDS, f"{r['id']}: unknown kind"
+    assert r["triage"] in TRIAGES, f"{r['id']}: unknown triage"
     assert r["status"] in STATUSES, f"{r['id']}: unknown status"
 
 # utf-8-sig so Excel opens accents and quotes correctly
@@ -50,5 +52,13 @@ for film in FILMS:
                  and r["kind"] in ("problem", "suggestion"))
     lines.append(f"| {film} | " + " | ".join(str(count[(film, s)]) for s in SEVERITIES)
                  + f" | {open_n} |")
+tri = collections.Counter((r["film"], r["triage"]) for r in rows)
+lines += ["", "## Triage (actionable items)", "", "| Film | breaker | relevant | not_relevant |", "|---|---|---|---|"]
+for film in FILMS:
+    if any(r["film"] == film and r["triage"] for r in rows):
+        lines.append(f"| {film} | " + " | ".join(str(tri[(film, t)]) for t in TRIAGES[1:]) + " |")
+lines += ["", "## Breakers", ""]
+lines += [f"- **{r['id']}** · {r['film']} {r['timecode']} · {r['title']}: {r['triage_reason']}"
+          for r in rows if r["triage"] == "breaker"]
 (HERE / "summary.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 print(f"{len(rows)} items -> feedback.csv, summary.md")

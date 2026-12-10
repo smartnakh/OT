@@ -20,6 +20,8 @@ All the feedback received on the films, one row per remark.
 | `also_applies_to` | Other films with the same issue, separated by `; ` |
 | `timecode` | Time in the published MP4, if any |
 | `severity` | `must_fix`, `should_fix`, `polish`, `praise`, `general` |
+| `triage` | `breaker` (fix before publishing: wrong, misleading or leaks data), `relevant` (worth fixing), `not_relevant` (skip); blank for praise and summaries |
+| `triage_reason` | Why, for breakers and not-relevant items |
 | `kind` | `problem`, `suggestion`, `positive`, `opinion`, `summary` |
 | `aspect` | Topic, e.g. `screen_vs_voice`, `visual`, `narration`, `accuracy`, `pacing`, `format`, `message` |
 | `title` | One-line summary |
