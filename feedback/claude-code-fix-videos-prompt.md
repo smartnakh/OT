@@ -24,6 +24,15 @@ They are in `screenshots/` (also zipped as `screenshots-and-images.zip` in the r
 - The `D/` folder was removed on purpose; `C/` is now the **Release Overview** panel (the new hero shot for Ep1), not Child Stories.
 - Existing example images can also be used, but **only** from these folders: `external_action_widget/images/` and `external_panel_template/images/`.
 
+**Quality check and re-shoots.** I provide these screenshots, and you use them by default. Before using each one, open it and check its quality: sharp, nothing cut off or overlapping, no personal or internal data, realistic data, nothing broken on screen, and it matches the narration it goes with. **If a screenshot isn't good enough, you may retake it yourself with the Claude browser extension (Claude in Chrome)**, in my Chrome, where I'm already signed in to Core SDP. Rules for re-shoots:
+- First list the shots you want to retake and why, and tell me before you start.
+- Work only in the sandbox space and workspace the existing screenshots use. Don't touch any other space.
+- Use the demo data tagged `demo-shots`. No `sa@nga`, no developer names, no `localhost` URL, no test strings.
+- Same framing as the set: 1920×1080 window at 100% zoom, English UI, light theme, the page only (no browser chrome). Same file name as the shot you replace, plus `-v2` (keep the original).
+- Never click Delete, Replace, Save or Install on a real object to stage a shot. Open the dialog, capture it, then Cancel. Ask me before anything that changes data or settings.
+- Never re-shoot from or reproduce the forbidden examples below.
+- Add each new file to `screenshots/SCREENSHOTS.md` with what it shows and why it was retaken.
+
 **Hard rule. NEVER use any image from `feature_work_items`, `external_panel_wsjf` or `external-details` (including `external-details/images/`), anywhere, for any purpose.** They don't look good. In the zip, the `images\` files lost their example folder names, so never take an example image from the zip: take it from its folder on disk, so you know where it comes from.
 
 ## 2. The four work packages
@@ -41,6 +50,7 @@ Before asking, find out by yourself:
 - **How the films were produced**: look for the slide/scene sources, the TTS tool and voice settings, the render or montage pipeline (scripts, project files, ffmpeg commands), in this repo and next to it. If they aren't here, ask me where they are. Don't try to rebuild a pipeline from the MP4s without asking.
 - Which tools are installed (ffmpeg, a TTS CLI or API key name — never print the key's value — node, python, etc.).
 - For each in-scope row: which work package it belongs to, and whether a screenshot or source file is available for it.
+- Which screenshots fail the quality check and should be retaken with Claude in Chrome, and whether the extension is available.
 
 Then ask me **all** your questions in one message, including at least these open points:
 1. **Version**: the new screenshots are from Core SDP **26.4**, while some existing captures are 27.1. Do we keep 26.4 everywhere (and re-shoot the 27.1 captures that remain), or leave the mix?
