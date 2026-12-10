@@ -1,4 +1,4 @@
-Extend Core SDP: a four-part series on extending OpenText Core Software Delivery Platform with your own features. Four short, standalone episodes, about five minutes each:
+Extend Core SDP: a four-part series on extending OpenText Core Software Delivery Platform with your own features. Four short, standalone episodes, about six minutes each:
 1. What are Core SDP extensions? · How they work, and the four types you can build
 2. Install extensions with the Extensibility Hub · Get the Hub, install examples, manage everything
 3. SDP Plugin Generator: get started · Set up the Claude Skill in three steps

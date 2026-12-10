@@ -295,8 +295,8 @@
     "fix": "Open on a styled plugin, such as the Child Stories sidebar from Ep4.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": ""
+    "status": "done",
+    "notes": "Ep1 0:00–0:12: opening now shows Gil's Release Overview sidebar (C1). 3:27–3:37: Work Items shot replaced by Gil's capture (B2)."
   },
   {
     "id": "FB-014",
@@ -319,7 +319,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
   },
   {
     "id": "FB-015",
@@ -342,7 +342,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
   },
   {
     "id": "FB-016",
@@ -364,8 +364,8 @@
     "fix": "Re-capture on a clean demo tenant, or blur those lines.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": ""
+    "status": "done",
+    "notes": "Ep1 3:47–3:55: user_login, email and the localhost URL are blurred."
   },
   {
     "id": "FB-017",
@@ -387,8 +387,8 @@
     "fix": "Merge it into the previous line.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": ""
+    "status": "done",
+    "notes": "Ep1 captions: “Platform.” merged into the previous cue."
   },
   {
     "id": "FB-018",
@@ -410,8 +410,8 @@
     "fix": "Use one.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": ""
+    "status": "done",
+    "notes": "Playlist description now says “about six minutes each”, like the voice."
   },
   {
     "id": "FB-019",
@@ -434,7 +434,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
   },
   {
     "id": "FB-020",
@@ -594,8 +594,8 @@
     "fix": "Re-record with the Hub’s ZIP selected, and move the callout off the buttons.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": ""
+    "status": "done",
+    "notes": "Ep2 2:29–2:35: Gil's A1 capture (extensibility-hub.zip selected, OK and Cancel visible)."
   },
   {
     "id": "FB-027",
@@ -617,8 +617,8 @@
     "fix": "Show the status change to installed, or the new row in Actions Manager.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": ""
+    "status": "done",
+    "notes": "Ep2 3:35–3:39: Gil's A2 capture, Work Items shows Installed."
   },
   {
     "id": "FB-028",
@@ -640,8 +640,8 @@
     "fix": "Click the gear, then show its menu: Management › External action editor.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": ""
+    "status": "done",
+    "notes": "Ep2 1:57–2:05: the Settings gear menu (A3) replaces the left-hand list."
   },
   {
     "id": "FB-029",
@@ -663,8 +663,8 @@
     "fix": "Start with the panel closed, then show Manage sidebar tabs, the switch, and Apply.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": ""
+    "status": "done",
+    "notes": "Ep2 3:40–3:44: detail page with the sidebar closed (F1, cropped without the open menu), before Manage sidebar tabs."
   },
   {
     "id": "FB-030",
@@ -687,7 +687,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
   },
   {
     "id": "FB-031",
@@ -710,7 +710,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
   },
   {
     "id": "FB-032",
@@ -732,8 +732,8 @@
     "fix": "Show a toolbar button here.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": ""
+    "status": "done",
+    "notes": "Ep2 4:01–4:07: the toolbar ⋯ menu with external actions (F2)."
   },
   {
     "id": "FB-033",
@@ -917,7 +917,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
   },
   {
     "id": "FB-041",
@@ -940,7 +940,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
   },
   {
     "id": "FB-042",
@@ -963,7 +963,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
   },
   {
     "id": "FB-043",
@@ -986,7 +986,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
   },
   {
     "id": "FB-044",
@@ -1009,7 +1009,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
   },
   {
     "id": "FB-045",
@@ -1032,7 +1032,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
   },
   {
     "id": "FB-046",
@@ -1055,7 +1055,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
   },
   {
     "id": "FB-047",
@@ -1077,8 +1077,8 @@
     "fix": "Cut it to about 5 seconds, or point to Ep4.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": ""
+    "status": "done",
+    "notes": "Ep3 silent end shortened by 8 s: end card now 7 s (5:03–5:10). Up-next card and resources slide kept (about 7 s more)."
   },
   {
     "id": "FB-048",
@@ -1238,8 +1238,8 @@
     "fix": "Swap the two shots.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": ""
+    "status": "done",
+    "notes": "Ep4 2:11–2:27: shots swapped: clean report with “zero errors”, failed build with “If the builder finds a problem”."
   },
   {
     "id": "FB-055",
@@ -1261,8 +1261,8 @@
     "fix": "Click Replace on the Work Items row.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": ""
+    "status": "done",
+    "notes": "Ep4 4:08–4:11: Replace dialog on the Work Items row (B1)."
   },
   {
     "id": "FB-056",
@@ -1285,7 +1285,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "The sent message is in an animated chat mock that scrolls; needs the slide source."
   },
   {
     "id": "FB-057",
@@ -1307,8 +1307,8 @@
     "fix": "Click the gear, then Management › External action editor. One fixed mock can serve Ep2, Ep4 and the tutorial.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": ""
+    "status": "done",
+    "notes": "Ep4 2:31–2:35: Settings gear menu (A3)."
   },
   {
     "id": "FB-058",
@@ -1331,7 +1331,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "Needs a retake: B2 doesn't show the release of each item."
   },
   {
     "id": "FB-059",
@@ -1354,7 +1354,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
   },
   {
     "id": "FB-060",
@@ -1377,7 +1377,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
   },
   {
     "id": "FB-061",
@@ -1423,7 +1423,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
   },
   {
     "id": "FB-063",
@@ -1584,7 +1584,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
   },
   {
     "id": "FB-070",
@@ -1606,8 +1606,8 @@
     "fix": "Re-capture once, and use it in both Ep2 and the tutorial.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": ""
+    "status": "done",
+    "notes": "Tutorial 15:31–15:33: Gil's A1 capture."
   },
   {
     "id": "FB-071",
@@ -1629,8 +1629,8 @@
     "fix": "Show the status change to installed (same re-capture as Ep2).",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": ""
+    "status": "done",
+    "notes": "Tutorial 16:15–16:20: Gil's A2 capture."
   },
   {
     "id": "FB-072",
@@ -1652,8 +1652,8 @@
     "fix": "Swap the two shots, as in Ep4.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": ""
+    "status": "done",
+    "notes": "Tutorial 25:48–26:05: shots swapped, as in Ep4."
   },
   {
     "id": "FB-073",
@@ -1699,7 +1699,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
   },
   {
     "id": "FB-075",
@@ -1721,8 +1721,8 @@
     "fix": "Click the gear, then Management › External action editor.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": ""
+    "status": "done",
+    "notes": "Tutorial 11:39–11:49 and 12:53–12:56: Settings gear menu (A3)."
   },
   {
     "id": "FB-076",
@@ -1745,7 +1745,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
   },
   {
     "id": "FB-077",
@@ -1768,7 +1768,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "No screenshot yet (entry removal)."
   },
   {
     "id": "FB-078",
@@ -1791,7 +1791,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
   },
   {
     "id": "FB-079",
@@ -1814,7 +1814,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "No screenshot yet (plan of record with live schema)."
   },
   {
     "id": "FB-080",
@@ -1837,7 +1837,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "No screenshot yet (severity widget next to the defect list)."
   },
   {
     "id": "FB-081",
@@ -1860,7 +1860,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "No screenshot yet (editor before upload)."
   },
   {
     "id": "FB-082",
@@ -1883,7 +1883,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "No screenshot yet (close button visible)."
   },
   {
     "id": "FB-083",
@@ -1906,7 +1906,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
   },
   {
     "id": "FB-084",
@@ -1952,7 +1952,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
   },
   {
     "id": "FB-086",
@@ -2020,8 +2020,8 @@
     "fix": "Use a nicer sidebar widget as the example, or have the AI rework this one.",
     "raw_quote": "Just one little note: Why this “ugly” sidebar example? … I'd use a “nicer” sidebar widget as an example here. Or have the AI rework this example. As it is, it just isn't attractive and looks out of place.",
     "rating": "",
-    "status": "open",
-    "notes": ""
+    "status": "done",
+    "notes": "Same as FB-013: the opening sidebar is now the Release Overview panel (C1)."
   },
   {
     "id": "FB-089",
@@ -2044,7 +2044,7 @@
     "raw_quote": "I basically agree with you. However, I wonder if there isn’t some way to make the message on this slide a bit more “neutral.” It’s easy to get the impression that “we” have an endless backlog, so the customer might as well just build everything themselves—then we (OpenText) wouldn’t need to develop anything further. Perhaps we should emphasize a bit more that the customer can create things on their own (as already mentioned in the previous slide) that are so unique that we wouldn’t include them in an out-of-the-box product.",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
   },
   {
     "id": "FB-090",
@@ -2067,7 +2067,7 @@
     "raw_quote": "Not urgent but would be nicer to allign the icons on this slide",
     "rating": "",
     "status": "open",
-    "notes": "Slide seen in Ep2 (it points to Episode 3); check the other episodes’ end slides too."
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
   },
   {
     "id": "FB-091",
@@ -2113,7 +2113,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
   },
   {
     "id": "FB-093",
@@ -2136,7 +2136,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
   },
   {
     "id": "FB-094",
@@ -2159,7 +2159,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
   },
   {
     "id": "FB-095",
@@ -2228,7 +2228,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
   },
   {
     "id": "FB-098",
@@ -2251,7 +2251,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
   },
   {
     "id": "FB-099",
@@ -2297,7 +2297,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
   },
   {
     "id": "FB-101",
@@ -2319,8 +2319,8 @@
     "fix": "Stop the video at 5:50.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": ""
+    "status": "done",
+    "notes": "Ep1 end card trimmed to 7 s (YouTube end screen 5:48–5:55), then the bumper. Film is now 5:58."
   },
   {
     "id": "FB-102",
@@ -2412,7 +2412,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
   },
   {
     "id": "FB-106",
@@ -2435,7 +2435,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
   },
   {
     "id": "FB-107",
@@ -2458,7 +2458,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "Needs a retake: F3 shows the WSJF install, not Work Items."
   },
   {
     "id": "FB-108",
@@ -2481,7 +2481,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
   },
   {
     "id": "FB-109",
@@ -2503,8 +2503,8 @@
     "fix": "Cut it.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": ""
+    "status": "done",
+    "notes": "Ep2 end card trimmed to 7 s (5:48–5:55). Film is now 5:58."
   },
   {
     "id": "FB-110",
@@ -2550,7 +2550,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
   },
   {
     "id": "FB-112",
@@ -2573,7 +2573,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
   },
   {
     "id": "FB-113",
@@ -2619,7 +2619,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
   },
   {
     "id": "FB-115",
@@ -2642,7 +2642,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
   },
   {
     "id": "FB-116",
@@ -2664,8 +2664,8 @@
     "fix": "",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": ""
+    "status": "done",
+    "notes": "Same as FB-047. Film is now 5:13."
   },
   {
     "id": "FB-117",
@@ -2688,7 +2688,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
   },
   {
     "id": "FB-118",
@@ -2711,7 +2711,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
   },
   {
     "id": "FB-119",
@@ -2780,7 +2780,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
   },
   {
     "id": "FB-122",
@@ -2803,7 +2803,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
   },
   {
     "id": "FB-123",
@@ -2826,7 +2826,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
   },
   {
     "id": "FB-124",
@@ -2849,7 +2849,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
   },
   {
     "id": "FB-125",
@@ -2872,7 +2872,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
   },
   {
     "id": "FB-126",
@@ -2895,7 +2895,7 @@
     "raw_quote": "",
     "rating": "",
     "status": "open",
-    "notes": ""
+    "notes": "Open: needs the production sources (slides and/or TTS voice), which are not in the repo."
   },
   {
     "id": "FB-127",
@@ -2940,7 +2940,7 @@
     "fix": "",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": ""
+    "status": "done",
+    "notes": "Ep4 end card trimmed to 7 s (5:17–5:24). Film is now 5:27."
   }
 ]

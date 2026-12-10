@@ -11,4 +11,4 @@ SETTINGS
 Category: Science & Technology · Language: English · Captions: upload captions.vtt (English) · Thumbnail: thumbnail.jpg · Altered or synthetic content: yes (synthetic voice-over)
 
 END SCREEN
-From 5:17 to the end (end card 5:17–5:32, then the 2.5 s OpenText bumper). Place a video element over the left slot (the full tutorial) and the playlist over the right slot (the whole series).
+From 5:17 to the end (end card 5:17–5:24, then the 2.5 s OpenText bumper). Place a video element over the left slot (the full tutorial) and the playlist over the right slot (the whole series).

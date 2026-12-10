@@ -20,10 +20,10 @@ Each episode stands on its own.
 
 | # | Folder | Episode | Length |
 |---|--------|---------|--------|
-| 1 | [`ep1-what-are-core-sdp-extensions`](1-series/ep1-what-are-core-sdp-extensions/) | What are Core SDP extensions? | 6:06 |
-| 2 | [`ep2-install-with-the-extensibility-hub`](1-series/ep2-install-with-the-extensibility-hub/) | Install extensions with the Extensibility Hub | 6:04 |
-| 3 | [`ep3-sdp-plugin-generator-get-started`](1-series/ep3-sdp-plugin-generator-get-started/) | SDP Plugin Generator: get started | 5:21 |
-| 4 | [`ep4-build-and-improve-with-claude`](1-series/ep4-build-and-improve-with-claude/) | Build and improve extensions with Claude | 5:35 |
+| 1 | [`ep1-what-are-core-sdp-extensions`](1-series/ep1-what-are-core-sdp-extensions/) | What are Core SDP extensions? | 5:58 |
+| 2 | [`ep2-install-with-the-extensibility-hub`](1-series/ep2-install-with-the-extensibility-hub/) | Install extensions with the Extensibility Hub | 5:58 |
+| 3 | [`ep3-sdp-plugin-generator-get-started`](1-series/ep3-sdp-plugin-generator-get-started/) | SDP Plugin Generator: get started | 5:13 |
+| 4 | [`ep4-build-and-improve-with-claude`](1-series/ep4-build-and-improve-with-claude/) | Build and improve extensions with Claude | 5:27 |
 
 The playlist description is in [`1-series/playlist-description.txt`](1-series/playlist-description.txt).
 
