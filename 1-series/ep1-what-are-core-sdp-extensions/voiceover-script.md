@@ -14,9 +14,9 @@ Voice-over script (synthetic narrator). Duration 6:03.
 
 **0:39**  Every team has its own process, and its own wish list. A readiness check that follows your definition of done. A panel with exactly the fields your auditors look at. An export in the format your finance team expects.
 
-**0:55**  A roadmap that serves thousands of customers may never get to needs this specific. Extensions close that gap: you add your own features on top of Core SDP, without changing the product, and without waiting for a release.
+**0:55**  Some needs are so specific to your team that they will never be part of an out-of-the-box product. Extensions close that gap: you add your own features on top of Core SDP, without changing the product, and without waiting for a release.
 
-**1:12**  And they work within your security model. Extensions sit right where people work, and run with each user's own session and permissions: they can do everything that user can do, and never more. That's why every extension gets a review before it's installed. And they're yours: you decide what they do, who reviews them, and where they're installed.
+**1:12**  And they work within your security model. Extensions sit right where people work, and run with each user's own session and permissions: they can do everything that user can do, and never more. That's why every extension gets a review before it's installed. And they're yours: you decide what they do, who reviews them, and where they're enabled.
 
 ## [1:36] How extensions work
 
@@ -28,7 +28,7 @@ Voice-over script (synthetic narrator). Duration 6:03.
 
 **2:32**  Change one setting, and you get another type. Mode widget makes a dashboard tile. No mode, and a dialog size, makes a toolbar button. No mode and no dialog opens a new tab.
 
-**2:46**  The page and its manifest travel together in a ZIP file, called a bundle. Core SDP hosts it for you, so there's no server to deploy.
+**2:46**  The page and its manifest travel together in a zip file, called a bundle. Core SDP hosts it for you, so there's no server to deploy.
 
 **2:58**  One more point. Only a space administrator can upload extensions. Each one is imported once, at the level of the shared space, and the administrator then activates it for all workspaces, or only for the ones they choose. That's why every first upload belongs in a sandbox.
 
@@ -52,6 +52,6 @@ Voice-over script (synthetic narrator). Duration 6:03.
 
 ## [5:10] Recap and next episode
 
-**5:10**  Let's recap. One framework, External Actions. Four types: sidebars, buttons, widgets and new-tab tools. Each one is a web page and a manifest, in a bundle that Core SDP hosts for you.
+**5:10**  To recap: one framework, External Actions. Four types: sidebars, buttons, widgets and new-tab tools. Each one is a web page and a manifest, in a bundle that Core SDP hosts for you.
 
 **5:26**  In episode two, you'll install the Extensibility Hub, and from there, install and manage ready-made extensions in a few clicks. Then, in episodes three and four, you'll build your own with Claude, just by describing them. All the links are in the description.

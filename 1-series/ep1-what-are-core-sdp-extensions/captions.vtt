@@ -59,9 +59,9 @@ An export in the format your
 finance team expects.
 
 13
-00:00:55.817 --> 00:01:00.937
-A roadmap that serves thousands of customers may
-never get to needs this specific.
+00:00:55.817 --> 00:01:00.949
+Some needs are so specific to your team that they
+will never be part of an out-of-the-box product.
 
 14
 00:01:00.977 --> 00:01:05.467
@@ -97,292 +97,287 @@ That's why every extension
 gets a review before it's installed.
 
 21
-00:01:26.494 --> 00:01:30.025
-And they're yours: you
-decide what they do, who reviews them,
+00:01:26.494 --> 00:01:31.100
+And they're yours: you decide what they do,
+who reviews them, and where they're enabled.
 
 22
-00:01:30.065 --> 00:01:31.954
-and where they're installed.
-
-23
 00:01:36.404 --> 00:01:40.194
 All extensions use one
 framework, called External Actions.
 
-24
+23
 00:01:40.234 --> 00:01:45.146
 When a user opens a panel or clicks
 a button, Core SDP loads your web page,
 
-25
+24
 00:01:45.186 --> 00:01:49.834
 and passes the context in its address: the
 shared space, the workspace,
 
-26
+25
 00:01:49.874 --> 00:01:52.633
 the item type, and the selected items.
 
-27
+26
 00:01:53.483 --> 00:01:58.766
 Your page then calls the Core SDP REST API,
 with the user's own session,
 
-28
+27
 00:01:58.806 --> 00:02:00.466
 to read or update data.
 
-29
+28
 00:02:00.506 --> 00:02:04.680
 And it can ask Core SDP to refresh
 the item, or the list,
 
-30
+29
 00:02:04.720 --> 00:02:07.557
 so users see the change right away.
 
-31
+30
 00:02:09.807 --> 00:02:14.506
 Where an extension appears is
 described in one small file, the manifest.
 
-32
+31
 00:02:14.546 --> 00:02:15.690
 Here's a real one.
 
-33
+32
 00:02:15.730 --> 00:02:17.862
 Name, title and icon identify it.
 
-34
+33
 00:02:17.902 --> 00:02:22.338
 Entity type and views say which items it
 applies to: here, features,
 
-35
+34
 00:02:22.378 --> 00:02:24.312
 in the list and details views.
 
-36
+35
 00:02:24.352 --> 00:02:27.735
 The mode block makes
 it a side panel in the backlog.
 
-37
+36
 00:02:27.775 --> 00:02:31.710
 And the URL says which
 page to open, with which context.
 
-38
+37
 00:02:32.560 --> 00:02:35.576
 Change one setting, and you
 get another type.
 
-39
+38
 00:02:35.616 --> 00:02:37.953
 Mode widget makes a dashboard tile.
 
-40
+39
 00:02:37.993 --> 00:02:41.417
 No mode, and a dialog
 size, makes a toolbar button.
 
-41
+40
 00:02:41.457 --> 00:02:44.287
 No mode and no dialog opens a new tab.
 
-42
-00:02:46.537 --> 00:02:51.514
-The page and its manifest travel together
-in a ZIP file, called a bundle.
+41
+00:02:46.537 --> 00:02:50.704
+The page and its manifest travel
+together in a zip file, called a bundle.
 
-43
+42
 00:02:51.554 --> 00:02:55.790
 Core SDP hosts it for
 you, so there's no server to deploy.
 
-44
+43
 00:02:58.040 --> 00:03:02.160
 One more point. Only a space
 administrator can upload extensions.
 
-45
+44
 00:03:02.200 --> 00:03:06.000
 Each one is imported once,
 at the level of the shared space,
 
-46
+45
 00:03:06.040 --> 00:03:09.776
 and the administrator
 then activates it for all workspaces,
 
-47
+46
 00:03:09.816 --> 00:03:11.888
 or only for the ones they choose.
 
-48
+47
 00:03:11.928 --> 00:03:15.442
 That's why every first upload
 belongs in a sandbox.
 
-49
+48
 00:03:19.892 --> 00:03:25.006
 Now, the four types, with real
 examples from the public examples repository.
 
-50
+49
 00:03:27.256 --> 00:03:30.816
 Sidebar plugins add
 a panel beside the selected item.
 
-51
+50
 00:03:30.856 --> 00:03:34.440
 Release Overview charts
 a release's defects and test results.
 
-52
+51
 00:03:36.018 --> 00:03:39.900
 The Defect SLA and Age Tracker
 shows how old each defect is,
 
-53
+52
 00:03:39.940 --> 00:03:44.110
 and flags every SLA breach,
 right beside the defect list.
 
-54
+53
 00:03:45.337 --> 00:03:49.000
 And the release timeline puts sprints,
 milestones and scope counts in the same panel:
 
-55
+54
 00:03:49.040 --> 00:03:52.210
 a rich model
 when you start your own.
 
-56
+55
 00:03:56.072 --> 00:04:00.635
 External Action buttons sit
 in the toolbar of a list or a details page,
 
-57
+56
 00:04:00.675 --> 00:04:05.563
 and act on one item or on the whole
 selection: a readiness check, an export,
 
-58
+57
 00:04:05.603 --> 00:04:06.471
 a bulk update.
 
-59
+58
 00:04:06.511 --> 00:04:10.944
 When a button writes data,
 it shows a preview, asks for confirmation,
 
-60
+59
 00:04:10.984 --> 00:04:12.855
 and reports what changed.
 
-61
+60
 00:04:15.105 --> 00:04:18.163
 Dashboard widgets
 give the team a shared overview.
 
-62
+61
 00:04:18.203 --> 00:04:20.766
 This one analyzes the backlog by priority,
 
-63
+62
 00:04:20.806 --> 00:04:23.678
 and each row drills down to
 the matching items.
 
-64
+63
 00:04:23.718 --> 00:04:27.686
 The dashboard owner picks the data in
 the widget's settings.
 
-65
+64
 00:04:29.936 --> 00:04:34.402
 And new-tab plugins are complete web
 pages in their own browser tab:
 
-66
+65
 00:04:34.442 --> 00:04:38.933
 ideal for boards, importers, or views
 across several workspaces.
 
-67
+66
 00:04:41.183 --> 00:04:43.746
 Across a company, it looks like this.
 
-68
+67
 00:04:43.786 --> 00:04:47.475
 A QA lead asks for
 related defects beside each story.
 
-69
+68
 00:04:47.515 --> 00:04:49.866
 A PMO asks for a portfolio export.
 
-70
+69
 00:04:49.906 --> 00:04:52.962
 A release manager asks for a
 readiness gate.
 
-71
+70
 00:04:53.002 --> 00:04:56.558
 Different needs,
 each met by its own extension.
 
-72
+71
 00:04:58.808 --> 00:05:01.369
 Where to start? With a read-only sidebar.
 
-73
+72
 00:05:01.409 --> 00:05:06.253
 It's low risk, useful from day
 one, and it teaches your team the whole cycle:
 
-74
+73
 00:05:06.293 --> 00:05:08.637
 request, review, upload and test.
 
-75
-00:05:10.887 --> 00:05:13.992
-Let's recap. One
-framework, External Actions.
+74
+00:05:10.887 --> 00:05:13.554
+To recap: one framework, External Actions.
 
-76
+75
 00:05:14.032 --> 00:05:17.976
 Four types: sidebars,
 buttons, widgets and new-tab tools.
 
-77
+76
 00:05:18.016 --> 00:05:23.788
 Each one is a web page and a manifest, in a
 bundle that Core SDP hosts for you.
 
-78
+77
 00:05:26.337 --> 00:05:30.413
 In episode two, you'll install
 the Extensibility Hub, and from there,
 
-79
+78
 00:05:30.453 --> 00:05:33.813
 install and manage ready-made
 extensions in a few clicks.
 
-80
+79
 00:05:33.853 --> 00:05:37.869
 Then, in episodes three and
 four, you'll build your own with Claude,
 
-81
+80
 00:05:37.909 --> 00:05:39.301
 just by describing them.
 
-82
+81
 00:05:39.341 --> 00:05:41.798
 All the links are in the description.

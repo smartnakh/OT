@@ -558,8 +558,8 @@ WEBVTT
 00:13:49.260 --> 00:13:53.044
 <v Host>Part seven: packaging, installing, and governing extensions.
 
-00:13:55.044 --> 00:13:57.467
-<v Host>Every extension is a small ZIP file.
+00:13:55.044 --> 00:13:57.214
+<v Host>Every extension is a small zip file.
 
 00:13:57.507 --> 00:14:01.299
 <v Host>The manifest says where it appears, and for which items.
@@ -780,8 +780,8 @@ WEBVTT
 00:19:21.774 --> 00:19:26.630
 <v Host>Claude answers with a Plan of Record, and builds nothing until you say go.
 
-00:19:26.881 --> 00:19:27.817
-<v Host>You get a ZIP.
+00:19:26.881 --> 00:19:27.727
+<v Host>You get a zip.
 
 00:19:27.857 --> 00:19:31.262
 <v Host>Test it, review it, and upload it to Core SDP.
@@ -1059,8 +1059,8 @@ WEBVTT
 00:25:50.733 --> 00:25:58.290
 <v Product specialist>In Claude dot AI, on any plan with code execution on, in Claude Code, or through the Claude API.
 
-00:25:58.338 --> 00:26:04.933
-<v Product specialist>You download the kit from the Marketplace as a ZIP file, and add it to Claude as a skill.
+00:25:58.338 --> 00:26:03.921
+<v Product specialist>You download the kit from the Marketplace as a zip file, and add it to Claude as a skill.
 
 00:26:04.973 --> 00:26:10.839
 <v Product specialist>Then, in each new conversation, type /core-sdp-plugin before you ask.
@@ -1215,8 +1215,8 @@ WEBVTT
 00:29:57.029 --> 00:29:57.874
 <v Product specialist>Absolutely.
 
-00:29:57.914 --> 00:30:03.507
-<v Product specialist>It's your code: plain HTML, JavaScript and CSS, in a ZIP you can open.
+00:29:57.914 --> 00:30:03.349
+<v Product specialist>It's your code: plain HTML, JavaScript and CSS, in a zip you can open.
 
 00:30:03.547 --> 00:30:08.658
 <v Product specialist>Generated code is a starting point, not a certified deliverable.
@@ -1278,8 +1278,8 @@ WEBVTT
 00:31:31.751 --> 00:31:35.039
 <v Host>To sum up: one framework, four places to extend.
 
-00:31:35.079 --> 00:31:41.903
-<v Host>Extensions run with each user's permissions, install as a ZIP, and can be generated just by asking.
+00:31:35.079 --> 00:31:41.329
+<v Host>Extensions run with each user's permissions, install as a zip, and can be generated just by asking.
 
 00:31:41.943 --> 00:31:45.818
 <v Host>Always review them, and test them in a sandbox first.

@@ -36,7 +36,7 @@ Single narrator (synthetic voice). Timestamps match the final video (34:50).
 
 **3:41**  Here are the three variants side by side. For a widget, the mode name is widget. For a toolbar button, there's no mode, and the dialog is small, medium or large. For a new-tab tool, there's no mode and no dialog. Everything else stays the same: name, title, icon, entity types, views and URL.
 
-**4:03**  The page and its manifest travel together in a ZIP file, called a bundle. Core SDP hosts it for you, so there's no server to deploy. One bundle can even hold several actions that share the same files.
+**4:03**  The page and its manifest travel together in a zip file, called a bundle. Core SDP hosts it for you, so there's no server to deploy. One bundle can even hold several actions that share the same files.
 
 **4:17**  Inside the bundle, you'll usually find an index.html page, its scripts and styles, and the manifest file, called action-configuration.json. Generated bundles also carry a small version file, with the build number.
 
@@ -88,11 +88,11 @@ Single narrator (synthetic voice). Timestamps match the final video (34:50).
 
 **10:20**  Open the External Actions examples repository on GitHub. The link is in the description.
 
-**10:28**  Click the green Code button, then Download ZIP. Unzip the file on your computer.
+**10:28**  Click the green Code button, then Download zip. Unzip the file on your computer.
 
 **10:35**  You'll find one folder per example: feature_work_items, external_panel_wsjf, external-details, external_panel_template, and external_action_widget.
 
-**10:46**  In each example, the dist folder contains the bundle, ready to upload. The sidebar examples also include a JSON file with the action definition. The widget's ZIP already includes its definition.
+**10:46**  In each example, the dist folder contains the bundle, ready to upload. The sidebar examples also include a JSON file with the action definition. The widget's zip already includes its definition.
 
 **11:03**  Please note: these examples are provided by OpenText as pre-release software, and they are not officially supported. By downloading them, you agree to the Marketplace Terms of Service, and to the OpenText EULA, and or the Cloud General Terms and Conditions, as applicable.
 
@@ -110,9 +110,9 @@ Single narrator (synthetic voice). Timestamps match the final video (34:50).
 
 **12:18**  Core SDP confirms that the actions were updated, and asks you to reload. Reload your browser: new and updated actions only appear after a reload.
 
-**12:31**  For a sidebar example, the repository adds one step. Upload the example's ZIP from its dist folder in the same way. Then add the contents of its JSON file as the action's definition in the editor, and click Save. Then reload your browser.
+**12:31**  For a sidebar example, the repository adds one step. Upload the example's zip from its dist folder in the same way. Then add the contents of its JSON file as the action's definition in the editor, and click Save. Then reload your browser.
 
-**12:50**  So, the whole upload in one breath: Settings, Management, External action editor. Upload Bundle. Upload New Action. Choose the ZIP. OK. Reload. That's the routine you'll use for every new extension, including the ones you build yourself.
+**12:50**  So, the whole upload in one breath: Settings, Management, External action editor. Upload Bundle. Upload New Action. Choose the zip. OK. Reload. That's the routine you'll use for every new extension, including the ones you build yourself.
 
 ## [13:15] Step 3: Turn it on and use it
 
@@ -140,7 +140,7 @@ Single narrator (synthetic voice). Timestamps match the final video (34:50).
 
 **15:16**  Download the Extensibility Hub bundle from the same examples repository.
 
-**15:22**  Upload it exactly like the widget: Settings, Management, External action editor. Upload Bundle. Set the purpose to Upload New Action. Choose the Hub's ZIP file, click OK, and reload your browser.
+**15:22**  Upload it exactly like the widget: Settings, Management, External action editor. Upload Bundle. Set the purpose to Upload New Action. Choose the Hub's zip file, click OK, and reload your browser.
 
 **15:38**  To open the Hub, go to Settings, then Spaces, then the API Access tab. In the toolbar, click the Extensibility Hub button.
 
@@ -154,7 +154,7 @@ Single narrator (synthetic voice). Timestamps match the final video (34:50).
 
 **16:37**  Step five: update and remove extensions.
 
-**16:41**  To ship a new version, use the Hub: in the Manage tab, choose Replace on your extension. Or, in the External action editor, click Upload Bundle, set the purpose to Update Existing Action, and select your own action, never Common. Choose the new ZIP, click OK, and reload. The existing entry is updated, without a duplicate.
+**16:41**  To ship a new version, use the Hub: in the Manage tab, choose Replace on your extension. Or, in the External action editor, click Upload Bundle, set the purpose to Update Existing Action, and select your own action, never Common. Choose the new zip, click OK, and reload. The existing entry is updated, without a duplicate.
 
 **17:05**  To remove an extension, delete it in the Hub's Manage tab. In the External action editor, you can also remove its entry and click Save. The editor lists the bundles it will delete: check that they are only the ones you expect, then confirm.
 
@@ -190,11 +190,11 @@ Single narrator (synthetic voice). Timestamps match the final video (34:50).
 
 **20:16**  Step six: install the skill in Claude.
 
-**20:19**  Open the OpenText AppDelivery Marketplace, and search for SDP Plugin Generator. The link is in the description. Read the description, the minimum requirements and the notice. Then click Download. You can also download a specific version from the Releases list. You get a small ZIP file: keep it as it is.
+**20:19**  Open the OpenText AppDelivery Marketplace, and search for SDP Plugin Generator. The link is in the description. Read the description, the minimum requirements and the notice. Then click Download. You can also download a specific version from the Releases list. You get a small zip file: upload it as it is.
 
-**20:42**  In Claude, open Settings, then Capabilities, and make sure Code execution and file creation is on. In the newer settings layout, it's called Create and edit files.
+**20:42**  In Claude, open Settings, then Capabilities, and make sure Create and edit files is on. In older layouts, it's called Code execution and file creation.
 
-**20:54**  Then go to Customize, then Skills. Click the plus button, then Create skill, then Upload a skill. Select the ZIP file you downloaded.
+**20:54**  Then open Plugins, click Add, then Upload plugin. In older layouts, it's Customize, Skills, then Upload a skill. Select the zip file you downloaded.
 
 **21:04**  The skill appears in your list. Make sure its toggle is on.
 
@@ -210,7 +210,7 @@ Single narrator (synthetic voice). Timestamps match the final video (34:50).
 
 **22:17**  Sign in to your sandbox workspace, in Chrome or Edge, and open any workspace view, like the backlog.
 
-**22:24**  Press F12, and open the Console tab. The first time you paste in the console, Chrome asks you to type allow pasting, and press Enter.
+**22:24**  Press F12, or Option Command J on a Mac, and open the Console tab. The first time you paste, Chrome asks you to type allow pasting, and press Enter.
 
 **22:34**  Paste the script, and press Enter. It prints its progress, and takes one to three minutes. Then a file named core-sdp-schema, followed by your space and workspace ids, downloads automatically.
 
@@ -218,7 +218,7 @@ Single narrator (synthetic voice). Timestamps match the final video (34:50).
 
 **23:02**  Attach that file to your Claude conversation. Before sharing it with anyone else, the kit's sanitize script can remove the host name, user details and custom field names.
 
-**23:13**  If you use Claude in Chrome, Claude can also run the script for you, in your signed-in sandbox tab, once you've confirmed it's a sandbox. And without a schema, the skill still works, in a clearly labeled demo mode.
+**23:13**  If you use Claude in Chrome, Claude's browser extension, it can also run the script for you, in your signed-in sandbox tab, once you've confirmed it's a sandbox. And without a schema, the skill still works, in a clearly labeled demo mode.
 
 ## [23:33] Step 8: Ask, review the plan, say go
 
@@ -236,15 +236,15 @@ Single narrator (synthetic voice). Timestamps match the final video (34:50).
 
 **25:22**  If something isn't in your schema, the plan says so, and suggests an alternative instead of inventing it. Change anything you like. When the plan is right, say go.
 
-**25:34**  Claude generates the code, and runs the builder. The builder checks the package, and reports errors and warnings. You get a ZIP file, ready to upload, and a short note on how to install and test it.
+**25:34**  Claude generates the code, and runs the builder. The builder checks the package, and reports errors and warnings. You get a zip file, ready to upload, and a short note on how to install and test it.
 
-**25:47**  Look at the validation report. It shows the schema the build was checked against, then the errors and warnings, here zero and zero, then a self-check of the ZIP itself. If the builder finds a problem, Claude fixes it and builds again, before you ever see the file.
+**25:47**  Look at the validation report. It shows the schema the build was checked against, then the errors and warnings, here zero and zero, then a self-check of the zip itself. If the builder finds a problem, Claude fixes it and builds again, before you ever see the file.
 
 ## [26:11] Step 9: Upload, test and iterate
 
 **26:11**  Step nine: upload, test and improve.
 
-**26:15**  Upload the ZIP exactly as in step two: External action editor, Upload Bundle, Upload New Action, choose the file, OK, and reload. Claude can also do the upload and the test for you through Claude in Chrome, in your sandbox.
+**26:15**  Upload the zip exactly as in step two: External action editor, Upload Bundle, Upload New Action, choose the file, OK, and reload. Claude can also do the upload and the test for you through Claude in Chrome, in your sandbox.
 
 **26:33**  Here's the result: the Child Stories sidebar. At the top, the feature, and how many stories are done. Below, filter chips by phase. Then the stories, where each id opens the item.
 
@@ -268,7 +268,7 @@ Single narrator (synthetic voice). Timestamps match the final video (34:50).
 
 **28:34**  The plan confirms a widget mode in the manifest, the defect fields it reads, from your schema, and two settings for the Data tab. It writes nothing. We say go, and the builder reports zero errors and zero warnings.
 
-**28:50**  We upload the ZIP with Upload New Action, and reload. On the dashboard, we add the widget from the gallery, open its menu, choose Configure, and set the Data tab: severity, and no deferred defects.
+**28:50**  We upload the zip with Upload New Action, and reload. On the dashboard, we add the widget from the gallery, open its menu, choose Configure, and set the Data tab: severity, and no deferred defects.
 
 **29:05**  Finally, we compare the counts with the same filter in the defects list. They match, so the widget is ready for review.
 
@@ -296,7 +296,7 @@ Single narrator (synthetic voice). Timestamps match the final video (34:50).
 
 **31:31**  Will users see a new extension right away? After a browser refresh. Buttons appear where their manifest says, widgets in the widget gallery, and sidebars once each user turns them on.
 
-**31:45**  Can we change the generated code ourselves? Absolutely. It's plain HTML, JavaScript and CSS in a ZIP. It's your code: review it, adapt it, and own it.
+**31:45**  Can we change the generated code ourselves? Absolutely. It's plain HTML, JavaScript and CSS in a zip. It's your code: review it, adapt it, and own it.
 
 **31:58**  Can an extension call services outside Core SDP? It can, but make it a deliberate, reviewed choice. The builder warns whenever a plugin calls an outside address, so your reviewer can decide.
 

@@ -12,7 +12,7 @@ Voice-over script (synthetic narrator). Duration 5:32.
 
 ## [0:42] Step 1: Ask
 
-**0:42**  Step one: ask. Start a new conversation in Claude, and type /core-sdp-plugin. Pick the SDP Plugin Generator skill in the list. Do this at the start of every new conversation: it tells Claude to use the generator.
+**0:42**  Step one: ask. Start a new conversation in Claude, and type /core-sdp-plugin. That's the SDP Plugin Generator skill: pick it in the list. Do this at the start of every new conversation: it tells Claude to use the generator.
 
 **0:58**  Then attach your schema file, and describe what you need. A good request says five things. Who it's for. Where it appears: which item type, list or details view. What it shows or does. Whether it only reads, or also writes. And, for a button, the dialog size.
 
@@ -20,31 +20,31 @@ Voice-over script (synthetic narrator). Duration 5:32.
 
 ## [1:32] Step 2: Review the plan, say go
 
-**1:32**  Claude answers with a plan of record. It's your control point. It names the schema it was checked against: here, the kit's sample schema, because this demo has no real workspace. It previews the manifest, lists every REST call and every field it reads or writes, and flags risks, like a permission the user will need.
+**1:32**  Claude answers with a plan of record. It's your control point. It names the schema it was checked against: here, the sample schema from the kit, because this demo has no real workspace. It previews the manifest, lists every REST call and every field it reads or writes, and flags risks, like a permission the user will need.
 
 **1:54**  If something isn't in your schema, the plan says so, and suggests an alternative instead of inventing it. Change anything you like. When the plan is right, just say go.
 
 ## [2:08] Step 3: Build
 
-**2:08**  Claude writes the code, and runs the builder, which checks the package. You get a ZIP file, and a validation report: here, zero errors and zero warnings. If the builder finds a problem, Claude fixes it, and builds again, before you ever see the file.
+**2:08**  Claude writes the code, and runs the builder, which checks the package. You get a zip file, and a validation report: here, zero errors and zero warnings. If the builder finds a problem, Claude fixes it, and builds again, before you ever see the file.
 
 ## [2:28] Step 4: Upload and test
 
-**2:28**  Step four: upload. As a space administrator, open Settings, Management, External action editor. Click Upload Bundle, set the purpose to Upload New Action, choose the ZIP, and click OK. Then reload your browser.
+**2:28**  Step four: upload. As a space administrator, open Settings, Management, External action editor. Click Upload Bundle, set the purpose to Upload New Action, choose the zip, and click OK. Then reload your browser.
 
 **2:45**  Turn it on: open a feature, click Manage sidebar tabs, switch on Child Stories, and click Apply. Here's the result: the feature, how many stories are done, filter chips by phase, and the stories, where each id opens the item.
 
-**3:02**  Now test it like your users will: an item with no data, switching between items, and the same numbers as the same query in Core SDP.
+**3:02**  Now test it with a few user scenarios: open an item with no data, switch between items, and compare the numbers with the same query in Core SDP.
 
 ## [3:15] Step 5: Improve any extension
 
 **3:15**  To improve it, ask for a change, the way you'd ask a colleague. Add the owner of each story. Highlight the blocked items. Claude updates the plan, waits for your go, and rebuilds it, with a higher build number.
 
-**3:30**  The same works for any extension: one from the examples repository, or one a colleague built. In the Hub's Manage tab, choose Download, to get its ZIP. Start a new Claude conversation with /core-sdp-plugin, attach the ZIP and your schema, and describe the change, or the bug. For example: add the release of each item to the Work Items panel.
+**3:30**  The same works for any extension: one from the examples repository, or one a colleague built. In the Hub's Manage tab, choose Download, to get its zip. Start a new Claude conversation with /core-sdp-plugin, attach the zip and your schema, and describe the change, or the bug. For example: add the release of each item to the Work Items panel.
 
 **3:54**  Claude reads the existing code, shows a plan of exactly what will change, and waits for your go. Then it builds the new version.
 
-**4:04**  To ship any new version, open the Hub's Manage tab, and choose Replace on that extension. Pick the new ZIP, then reload your browser, and test again.
+**4:04**  To ship any new version, open the Hub's Manage tab, and choose Replace on that extension. Pick the new zip, then reload your browser, and test again.
 
 ## [4:18] Troubleshoot and ship
 
@@ -56,4 +56,4 @@ Voice-over script (synthetic narrator). Duration 5:32.
 
 **4:45**  That's the series. Extensions add the features your teams ask for. The Extensibility Hub installs and manages them. And with the SDP Plugin Generator, you build them by describing what you need, with a quick review before they ship.
 
-**5:02**  All the links are in the description. Pick one feature your team has been asking for, and just ask. Thanks for watching, and happy building.
+**5:02**  All the links are in the description. Pick one feature your team has been asking for, and make it happen. Thanks for watching, and happy building.

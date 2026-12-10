@@ -8,9 +8,9 @@ WHAT YOU NEED
 
 STEP BY STEP
 1. Download: OpenText AppDelivery Marketplace → SDP Plugin Generator → read the description, requirements and notice → Download. Keep the ZIP as it is.
-2. Add it to Claude: Settings → Capabilities → turn on "Code execution and file creation" → Customize → Skills → + → Create skill → Upload a skill → select the ZIP → make sure the toggle is on. Team/Enterprise: an owner may need to allow skills. Claude Code / API: add the skill folder to your environment.
+2. Add it to Claude: Settings → Capabilities → turn on "Create and edit files" → Plugins → Add → Upload plugin → select the zip, uploaded as it is → make sure the toggle is on. Team/Enterprise: an owner may need to allow skills. Claude Code / API: add the skill folder to your environment.
    Use it: in every new conversation, type /core-sdp-plugin first and pick the skill in the list.
-3. Capture your workspace schema (recommended): in the kit, open scripts/core-sdp-introspect.js.txt → select all, copy → sign in to your sandbox workspace in Chrome or Edge → F12 → Console (type "allow pasting" the first time) → paste → Enter → after 1-3 minutes a core-sdp-schema JSON file downloads. Read-only, same origin. Without it, the skill runs in a labeled demo mode.
+3. Capture your workspace schema (recommended): in an unzipped copy of the kit, open scripts/core-sdp-introspect.js.txt → select all, copy → sign in to your sandbox workspace in Chrome or Edge → F12 (Mac: Option+Command+J) → Console (type "allow pasting" the first time) → paste → Enter → after 1-3 minutes a core-sdp-schema JSON file downloads. Read-only, same origin. Without it, the skill runs in a labeled demo mode.
 Before production, a technical colleague reviews and tests what Claude built, like any code you deploy.
 
 CHAPTERS

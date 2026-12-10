@@ -18,8 +18,8 @@ Here's how it works. Add the skill to Claude. Then, once, run a read-only script
 00:00:46.931 --> 00:00:57.122
 Now, in a new conversation, type /core-sdp-plugin, and ask for what you need. Claude answers with a Plan of Record, and builds nothing until you say go.
 
-00:00:57.323 --> 00:01:01.754
-You get a ZIP. Test it, review it, and upload it to Core SDP.
+00:00:57.323 --> 00:01:01.182
+You get a zip. Test it, review it, and upload it to Core SDP.
 
 00:01:03.504 --> 00:01:13.055
 Let's try it. In a new conversation, we type /core-sdp-plugin, and pick the skill in the list. Do this at the start of every new conversation.

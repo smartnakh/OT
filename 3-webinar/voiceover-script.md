@@ -180,7 +180,7 @@ Recorded webinar, 32:55. Two synthetic voices: **Host** and **Product specialist
 
 **Host** `13:49` — Part seven: packaging, installing, and governing extensions.
 
-**Host** `13:55` — Every extension is a small ZIP file. The manifest says where it appears, and for which items. The HTML, JavaScript and style files are the page itself. And a version file records the build number.
+**Host** `13:55` — Every extension is a small zip file. The manifest says where it appears, and for which items. The HTML, JavaScript and style files are the page itself. And a version file records the build number.
 
 **Host** `14:10` — To install it, a space admin opens the External Actions editor, chooses Upload Bundle, and selects Upload New Action. Only a space admin uploads extensions. The extension is imported at the shared-space level, then activated for each workspace.
 
@@ -236,7 +236,7 @@ Recorded webinar, 32:55. Two synthetic voices: **Host** and **Product specialist
 
 **Host** `19:16` — Now, in a new conversation, type /core-sdp-plugin, and ask for what you need. Claude answers with a Plan of Record, and builds nothing until you say go.
 
-**Host** `19:26` — You get a ZIP. Test it, review it, and upload it to Core SDP.
+**Host** `19:26` — You get a zip. Test it, review it, and upload it to Core SDP.
 
 **Host** `19:33` — You mentioned a schema step earlier. What exactly does it capture?
 
@@ -294,7 +294,7 @@ Recorded webinar, 32:55. Two synthetic voices: **Host** and **Product specialist
 
 **Host** `25:30` — What do you need? Claude with Skills, a space admin to upload extensions, and one person to run the schema step and do a final code and security review. No programming is needed to ask for an extension. The skill is pre-release, provided as-is, with community support.
 
-**Product specialist** `25:49` — Where do you run it? In Claude dot AI, on any plan with code execution on, in Claude Code, or through the Claude API. You download the kit from the Marketplace as a ZIP file, and add it to Claude as a skill. Then, in each new conversation, type /core-sdp-plugin before you ask.
+**Product specialist** `25:49` — Where do you run it? In Claude dot AI, on any plan with code execution on, in Claude Code, or through the Claude API. You download the kit from the Marketplace as a zip file, and add it to Claude as a skill. Then, in each new conversation, type /core-sdp-plugin before you ask.
 
 ## Part 10 — Your questions  `26:12`
 
@@ -342,7 +342,7 @@ Recorded webinar, 32:55. Two synthetic voices: **Host** and **Product specialist
 
 **Host** `29:53` — Can we modify the generated code ourselves?
 
-**Product specialist** `29:57` — Absolutely. It's your code: plain HTML, JavaScript and CSS, in a ZIP you can open. Generated code is a starting point, not a certified deliverable. So review it, adapt it, and own it.
+**Product specialist** `29:57` — Absolutely. It's your code: plain HTML, JavaScript and CSS, in a zip you can open. Generated code is a starting point, not a certified deliverable. So review it, adapt it, and own it.
 
 **Host** `30:13` — Where do I get the skill?
 
@@ -364,7 +364,7 @@ Recorded webinar, 32:55. Two synthetic voices: **Host** and **Product specialist
 
 **Host** `31:27` — Before we close, let's recap the key points.
 
-**Host** `31:31` — To sum up: one framework, four places to extend. Extensions run with each user's permissions, install as a ZIP, and can be generated just by asking. Always review them, and test them in a sandbox first.
+**Host** `31:31` — To sum up: one framework, four places to extend. Extensions run with each user's permissions, install as a zip, and can be generated just by asking. Always review them, and test them in a sandbox first.
 
 **Host** `31:47` — New to extensions? Start with the examples on GitHub. Download the Extensibility Hub from the same repository, upload it as a new action, and refresh your browser.
 
