@@ -30,7 +30,7 @@ CHAPTERS
 
 STEP BY STEP
 1. Download the examples: open the GitHub repo below → Code → Download ZIP → unzip. Each example's dist folder has the ready-to-upload ZIP; sidebar examples also have a JSON definition.
-2. Upload: Settings → Management → External action editor → Upload Bundle → Accept the privacy notice if shown → Upload Purpose: "Upload New Action" (never Common) → choose the ZIP → OK → reload the browser. Sidebar examples: upload the dist ZIP, add the dist JSON as the action definition, Save, reload.
+2. Upload: Settings → Management → External action editor → Upload Bundle → Accept the privacy notice if shown → Upload Purpose: "Upload New Action" (never update an existing action) → choose the ZIP → OK → reload the browser. Sidebar examples: upload the dist ZIP, add the dist JSON as the action definition, Save, reload.
 3. Turn it on. Widget: open a dashboard → Add widget → Widget Gallery → My Organization → select your widget → Add to dashboard → widget menu (⋮) → Configure → Data tab: Item type, Filter by type, Configure Filter → Save. Sidebar: Backlog → Features → select a feature → Manage sidebar tabs (top-right icon) → switch it on → Apply (not ×). Button: the toolbar of the views in its manifest, or the details page's More menu.
 4. Extensibility Hub: get it from the same repo → upload with "Upload New Action" → reload → Settings → Spaces → API Access → Extensibility Hub. Manage tab: edit (and workspaces), replace, delete. Public: details, Install, workspaces, Install, accept terms.
 5. Update: Hub → Manage tab → Replace, or Upload Bundle → "Update Existing Action" → select your own action. Remove: Hub → Delete, or delete the entry in the editor → Save → check the bundles.

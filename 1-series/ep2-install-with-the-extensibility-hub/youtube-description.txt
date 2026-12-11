@@ -8,12 +8,12 @@ WHAT YOU NEED
 
 STEP BY STEP
 1. Get the Hub: download the Extensibility Hub ZIP from the examples repository (link below). Keep it zipped.
-2. Install it once: Settings → Management → External action editor → Download Actions (backup) → Upload Bundle → Accept the privacy notice if shown → Upload Purpose: Upload New Action (never keep Common) → choose the Hub ZIP → OK → reload the browser.
+2. Install it once: Settings → Management → External action editor → Download Actions (backup) → Upload Bundle → Accept the privacy notice if shown → Upload Purpose: Upload New Action (never update an existing action) → choose the Hub ZIP → OK → reload the browser.
 3. Open it: Settings → Spaces → select your space → API Access tab → Extensibility Hub (toolbar).
 4. Install an example: Download tab → details (i) on the example (here: Work Items) → Install → choose the workspaces (all, or selected ones) → Install → Accept the terms of use → reload the browser.
 5. Turn it on: sidebar: Backlog → Features → select a feature → Manage sidebar tabs (top right) → switch it on → Apply. Widget: dashboard → Add widget → My Organization. Button: the toolbar of the views in its manifest.
 6. Manage: Manage tab → Edit, Download (backup or change), Replace (a new bundle, no duplicate), Delete. Workspace scope: Edit → Workspaces (include) and Exclude workspaces; leave both empty for all workspaces.
-Tips: nothing changed? Reload. Sidebar missing? Manage sidebar tabs. Another extension broke after a manual upload? It targeted Common: restore your backup. Keep an owner per extension and clean up quarterly (up to 60 actions per shared space).
+Tips: nothing changed? Reload. Sidebar missing? Manage sidebar tabs. Another extension broke after a manual upload? The upload probably overwrote it: restore your backup. Keep an owner per extension and clean up quarterly (up to 60 actions per shared space).
 
 CHAPTERS
 0:00 Welcome

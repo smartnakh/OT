@@ -164,13 +164,9 @@ Set the Upload
 Purpose to Upload New Action.
 
 36
-00:02:21.142 --> 00:02:26.034
-Don't keep the suggested Common action: it's
-shared by every action in the space,
-
-37
-00:02:26.074 --> 00:02:27.724
-and you'd overwrite it.
+00:02:21.142 --> 00:02:24.302
+Never update an existing action here:
+you'd overwrite it.
 
 38
 00:02:28.975 --> 00:02:31.266
@@ -364,8 +360,8 @@ Another extension stopped working
 after a manual upload?
 
 79
-00:05:10.418 --> 00:05:13.859
-It probably targeted Common:
+00:05:10.418 --> 00:05:13.378
+The upload probably overwrote it:
 restore your backup.
 
 80

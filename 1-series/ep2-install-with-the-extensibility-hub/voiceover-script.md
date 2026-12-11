@@ -32,7 +32,7 @@ Voice-over script (synthetic narrator). Duration 6:01.
 
 **2:11**  Then click Upload Bundle. If a privacy notice appears, click Accept.
 
-**2:16**  Now, the most important click. Set the Upload Purpose to Upload New Action. Don't keep the suggested Common action: it's shared by every action in the space, and you'd overwrite it.
+**2:16**  Now, the most important click. Set the Upload Purpose to Upload New Action. Never update an existing action here: you'd overwrite it.
 
 **2:28**  Choose the Hub's zip file, and click OK. Core SDP confirms the update, and asks you to reload. Refresh your browser: new actions only appear after a refresh.
 
@@ -62,7 +62,7 @@ Voice-over script (synthetic narrator). Duration 6:01.
 
 ## [4:57] Tips and troubleshooting
 
-**4:57**  A few quick fixes. The install worked, but nothing changed? Reload your browser. You can't find a sidebar? Switch it on, in Manage sidebar tabs. Another extension stopped working after a manual upload? It probably targeted Common: restore your backup.
+**4:57**  A few quick fixes. The install worked, but nothing changed? Reload your browser. You can't find a sidebar? Switch it on, in Manage sidebar tabs. Another extension stopped working after a manual upload? The upload probably overwrote it: restore your backup.
 
 **5:14**  And keep the list tidy. Give every extension an owner, and once a quarter, remove the ones you no longer use. A shared space holds up to sixty External Actions.
 

@@ -104,7 +104,7 @@ Single narrator (synthetic voice). Timestamps match the final video (34:50).
 
 **11:49**  Click Upload Bundle. If a privacy notice appears, click Accept.
 
-**11:54**  Now, the most important click of this tutorial. Set the Upload Purpose to Upload New Action. The dialog may suggest updating the existing Common action. Don't keep that: Common is shared by every action in the space, and you'd overwrite it.
+**11:54**  Now, the most important click of this tutorial. Set the Upload Purpose to Upload New Action. The dialog may suggest updating an existing action. Don't keep that: you'd overwrite it.
 
 **12:11**  Choose the file external_action_widget.zip, from the widget's dist folder, and click OK.
 
@@ -154,7 +154,7 @@ Single narrator (synthetic voice). Timestamps match the final video (34:50).
 
 **16:39**  Step five: update and remove extensions.
 
-**16:43**  To ship a new version, use the Hub: in the Manage tab, choose Replace on your extension. Or, in the External action editor, click Upload Bundle, set the purpose to Update Existing Action, and select your own action, never Common. Choose the new zip, click OK, and reload. The existing entry is updated, without a duplicate.
+**16:43**  To ship a new version, use the Hub: in the Manage tab, choose Replace on your extension. Or, in the External action editor, click Upload Bundle, set the purpose to Update Existing Action, and select your own action, never another one. Choose the new zip, click OK, and reload. The existing entry is updated, without a duplicate.
 
 **17:07**  To remove an extension, delete it in the Hub's Manage tab. In the External action editor, you can also remove its entry and click Save. The editor lists the bundles it will delete: check that they are only the ones you expect, then confirm.
 
@@ -174,7 +174,7 @@ Single narrator (synthetic voice). Timestamps match the final video (34:50).
 
 **18:36**  The widget isn't in the gallery? Check that you uploaded it with Upload New Action, and reload. Then add it from the widget gallery of the dashboard.
 
-**18:46**  Another extension stopped working right after an upload? The upload probably targeted Common. Restore the backup you took before the upload, and upload again with Upload New Action.
+**18:46**  Another extension stopped working right after an upload? The upload probably overwrote it. Restore the backup you took before the upload, and upload again with Upload New Action.
 
 **18:58**  And a panel shows an error? Open the browser console and the network tab. A 403 error often means the plugin tried to write a field that's read-only, or that the user lacks a permission. The response's description tells you which.
 
@@ -256,7 +256,7 @@ Single narrator (synthetic voice). Timestamps match the final video (34:50).
 
 **27:25**  To improve it, ask for a change the way you'd ask a colleague. Add the owner of each story. Highlight the blocked items. Add an export button. Claude updates the plan, rebuilds, and the build number goes up. Then upload it with Update Existing Action, selecting your own action.
 
-**27:45**  If something fails after the upload, open the browser console and the network tab, and share what you see with Claude. The most common cause is a gap in the schema: re-run the schema step, and Claude fixes the part that failed.
+**27:45**  If something fails after the upload, take a screenshot, or copy the error message, and share it with Claude. The most common cause is a gap in the schema: re-run the schema step, and Claude fixes the part that failed.
 
 **28:00**  And when you're happy with a plugin in the sandbox, follow your usual review: a code and security review, an owner, and a short note for your users on where to find it. Then upload it to the shared space your teams use.
 

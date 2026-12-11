@@ -792,18 +792,14 @@ Set the Upload
 Purpose to Upload New Action.
 
 167
-00:12:00.219 --> 00:12:03.907
+00:12:00.219 --> 00:12:03.000
 The dialog may suggest
-updating the existing Common action.
+updating an existing action.
 
 168
-00:12:03.947 --> 00:12:07.888
-Don't keep that: Common
-is shared by every action in the space,
-
-169
-00:12:07.928 --> 00:12:09.631
-and you'd overwrite it.
+00:12:03.000 --> 00:12:05.369
+Don't keep that:
+you'd overwrite it.
 
 170
 00:12:11.181 --> 00:12:15.931
@@ -1092,9 +1088,9 @@ Or, in the External
 action editor, click Upload Bundle,
 
 231
-00:16:52.969 --> 00:16:58.485
-set the purpose to Update Existing
-Action, and select your own action, never Common.
+00:16:52.969 --> 00:16:58.299
+set the purpose to Update Existing Action,
+and select your own action, never another one.
 
 232
 00:16:58.525 --> 00:17:00.998
@@ -1227,8 +1223,8 @@ Another extension stopped working
 right after an upload?
 
 260
-00:18:49.482 --> 00:18:51.642
-The upload probably targeted Common.
+00:18:49.482 --> 00:18:51.252
+The upload probably overwrote it.
 
 261
 00:18:51.682 --> 00:18:54.454
@@ -1845,13 +1841,9 @@ Then upload it with Update Existing
 Action, selecting your own action.
 
 392
-00:27:45.401 --> 00:27:50.320
-If something fails after the upload,
-open the browser console and the network tab,
-
-393
-00:27:50.360 --> 00:27:52.437
-and share what you see with Claude.
+00:27:45.401 --> 00:27:51.241
+If something fails after the upload, take a screenshot,
+or copy the error message, and share it with Claude.
 
 394
 00:27:52.477 --> 00:27:56.610
