@@ -10,6 +10,6 @@ Core SDP, OpenText Core Software Delivery Platform, Core SDP extensibility, Core
 SETTINGS
 Category: Science & Technology
 Language and captions: English; upload the .vtt file under Subtitles
-Altered or synthetic content: the voice-over is synthetic. Answer per YouTube's current guidance (a synthetic narrator reading a script is usually not "realistic altered content", but check)
+Altered or synthetic content: yes (synthetic voice-over)
 Audience: not made for kids
 Chapters: automatic from the description (first timestamp 0:00)

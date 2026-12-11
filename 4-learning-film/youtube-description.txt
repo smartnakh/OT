@@ -6,8 +6,7 @@ CHAPTERS
 1:08 1 · Sidebar plugins
 1:39 2 · External Action buttons
 2:13 3 · Dashboard widgets
-2:38 New-tab plugins
-2:46 Which one should I use?
+2:38 New-tab plugins, and which one to use
 3:00 4 · Package and install
 3:47 5 · How to get started
 4:20 Install the Extensibility Hub

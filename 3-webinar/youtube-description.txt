@@ -11,9 +11,7 @@ CHAPTERS
 13:48 Part 7: Package, install and govern
 15:58 Part 8: Get started: examples and the Hub
 17:59 Part 9: Build your own: SDP Plugin Generator
-26:12 Part 10: Your questions
-31:26 Wrap-up
-26:18 FAQ: Do I need to be a developer?
+26:12 Part 10: Your questions. Do I need to be a developer?
 26:42 FAQ: Are the GitHub examples supported by OpenText?
 27:01 FAQ: Is the Claude Skill supported?
 27:21 FAQ: Does my data leave Core SDP with the schema script?
@@ -28,6 +26,7 @@ CHAPTERS
 30:31 FAQ: Can the skill build dashboard widgets?
 30:49 FAQ: Can an extension call outside services?
 31:05 FAQ: What if a plugin shows an error after upload?
+31:26 Wrap-up
 
 LINKS
 - SDP Plugin Generator (OpenText AppDelivery Marketplace): https://marketplace.opentext.com/appdelivery/content/sdp-plugin-generator-claude-skill

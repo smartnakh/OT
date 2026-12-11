@@ -1,10 +1,10 @@
-Extend OpenText Core Software Delivery Platform (Core SDP) with your own features: sidebar plugins, External Action buttons, dashboard widgets and new-tab tools. Then build your own with the SDP Plugin Generator, a free, pre-release Claude Skill: describe the feature in plain English, review the plan, say "go", upload the ZIP. Every procedure is shown click by click.
+Extend OpenText Core Software Delivery Platform (Core SDP) with your own features: sidebar plugins, External Action buttons, dashboard widgets and new-tab tools. Then build your own with the SDP Plugin Generator, a free, pre-release Claude Skill: describe the feature in plain English, review the plan, say "go", upload the ZIP.
 
 WHAT YOU NEED
 - Core SDP 26.1 or later
 - A space administrator account (to upload extensions)
 - A sandbox workspace for first tests
-- For the generator: any Claude plan with code execution on, Claude Code, or the Claude API
+- For the generator: a Claude plan with code execution, Claude Code, or the API
 
 CHAPTERS
 0:00 Introduction
@@ -32,9 +32,9 @@ STEP BY STEP
 1. Download the examples: open the GitHub repo below → Code → Download ZIP → unzip. Each example's dist folder has the ready-to-upload ZIP; sidebar examples also have a JSON definition.
 2. Upload: Settings → Management → External action editor → Upload Bundle → Accept the privacy notice if shown → Upload Purpose: "Upload New Action" (never update an existing action) → choose the ZIP → OK → reload the browser. Sidebar examples: upload the dist ZIP, add the dist JSON as the action definition, Save, reload.
 3. Turn it on. Widget: open a dashboard → Add widget → Widget Gallery → My Organization → select your widget → Add to dashboard → widget menu (⋮) → Configure → Data tab: Item type, Filter by type, Configure Filter → Save. Sidebar: Backlog → Features → select a feature → Manage sidebar tabs (top-right icon) → switch it on → Apply (not ×). Button: the toolbar of the views in its manifest, or the details page's More menu.
-4. Extensibility Hub: get it from the same repo → upload with "Upload New Action" → reload → Settings → Spaces → API Access → Extensibility Hub. Manage tab: edit (and workspaces), replace, delete. Public: details, Install, workspaces, Install, accept terms.
+4. Extensibility Hub: get it from the same repo → upload with "Upload New Action" → reload → Settings → Spaces → API Access → Extensibility Hub. Manage tab: edit (and workspaces), replace, delete. Download tab: details → Install → workspaces → Install → accept the terms.
 5. Update: Hub → Manage tab → Replace, or Upload Bundle → "Update Existing Action" → select your own action. Remove: Hub → Delete, or delete the entry in the editor → Save → check the bundles.
-6. Install the skill: Marketplace → SDP Plugin Generator → Download (ZIP). In Claude: Settings → Capabilities → "Create and edit files" on (older layouts: "Code execution and file creation") → Plugins → Add → Upload plugin (older layouts: Customize → Skills → + → Upload a skill) → select the zip, uploaded as it is → toggle on.
+6. Install the skill: Marketplace → SDP Plugin Generator → Download (ZIP). In Claude: Settings → Capabilities → "Create and edit files" on → Plugins → Add → Upload plugin → select the zip, uploaded as it is → toggle on.
 7. Schema: in an unzipped copy of the kit, open scripts/core-sdp-introspect.js.txt → copy all → sandbox workspace in Chrome or Edge → F12 (Mac: Option+Command+J) → Console (type "allow pasting" if asked) → paste → Enter → wait 1-3 min → attach the downloaded core-sdp-schema JSON to your chat.
 8. Ask: new conversation → type /core-sdp-plugin (every time) → attach the schema → who, where, what, read or write, dialog size → plan → "go" → ZIP.
 9. Upload as in step 2, test, then iterate with "Update Existing Action".
@@ -46,7 +46,6 @@ LINKS
 - Core SDP help, External actions: https://admhelp.microfocus.com/valueedge/en/latest/Online/Content/AdminGuide/custom-buttons.htm
 - Sidebar plugins: https://admhelp.microfocus.com/octane/en/26.3/Online/Content/AdminGuide/external-actions-sidebars.htm
 - Scripted widgets: https://admhelp.microfocus.com/octane/en/26.3/Online/Content/AdminGuide/external-actions-widgets.htm
-- Demo video: https://www.youtube.com/watch?v=Gzx0hQqxhJ8
 
 IMPORTANT
 NOTICE: 1) By downloading this content you agree to Marketplace Terms of Service and to Opentext EULA and/or Cloud General Terms and Conditions, as applicable. (https://www.opentext.com/agreements) 2) This plugin is provided solely as a pre-release software.
