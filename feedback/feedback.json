@@ -1330,8 +1330,8 @@
     "fix": "Show the updated panel, with the release of each item.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": "Needs a retake: B2 doesn't show the release of each item. Dec 11: still open, the new screenshot set has no capture for it."
+    "status": "done",
+    "notes": "Needs a retake: B2 doesn't show the release of each item. Dec 11: still open, the new screenshot set has no capture for it. Dec 11 round 7: Ep4 4:14-4:19 the Work Items panel now lists the Release of each item. GENERATED panel (no capture exists): drawn over the B2 frame, items and IDs unchanged."
   },
   {
     "id": "FB-059",
@@ -1698,8 +1698,8 @@
     "fix": "Use one numbering, e.g. “4 · Upload an extension”.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": "Open: left for Gil (renumbering the tutorial steps touches many slides and lines)."
+    "status": "done",
+    "notes": "Open: left for Gil (renumbering the tutorial steps touches many slides and lines). Dec 11 round 7 (Gil chose option 1): the agenda slide (0:15-0:47) keeps the concepts as bullets and numbers the hands-on items Step 1 to Step 9, matching the chapters and on-screen labels."
   },
   {
     "id": "FB-075",
@@ -1836,8 +1836,8 @@
     "fix": "Show the new widget next to the filtered defects list, with the same count.",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": "No screenshot yet (severity widget next to the defect list). Dec 11: still open, the new screenshot set has no capture for it."
+    "status": "done",
+    "notes": "No screenshot yet (severity widget next to the defect list). Dec 11: still open, the new screenshot set has no capture for it. Dec 11 round 7: 28:57-29:15 now shows the Open Defects by Severity widget with its Data tab (severity, no deferred), then the defects list next to the widget with the same total (45). GENERATED screens: widget mock reused from the film's own generated widget, defects list from gallery/defect_age_panel/2-open-list."
   },
   {
     "id": "FB-081",
@@ -1859,8 +1859,8 @@
     "fix": "",
     "raw_quote": "",
     "rating": "",
-    "status": "open",
-    "notes": "No screenshot yet (editor before upload). Dec 11: still open, the new screenshot set has no capture for it."
+    "status": "done",
+    "notes": "No screenshot yet (editor before upload). Dec 11: still open, the new screenshot set has no capture for it. Dec 11 round 7: before the upload (11:49-11:55 and the recap at 12:56-13:03) the editor shows only the existing 'sample' entry; the widget entry appears after OK. Leftover JSON under the dimmed dialog cleaned too."
   },
   {
     "id": "FB-082",
