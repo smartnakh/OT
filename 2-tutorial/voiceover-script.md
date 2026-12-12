@@ -176,7 +176,7 @@ Single narrator (synthetic voice). Timestamps match the final video (34:50).
 
 **18:46**  Another extension stopped working right after an upload? The upload probably overwrote it. Restore the backup you took before the upload, and upload again with Upload New Action.
 
-**18:58**  And a panel shows an error? Open the browser console and the network tab. A 403 error often means the plugin tried to write a field that's read-only, or that the user lacks a permission. The response's description tells you which.
+**18:58**  And a panel shows an error? Take a screenshot, or copy the error message, and share it with Claude. A 403 error often means a read-only field, or a missing permission. Re-run the schema step, and Claude fixes the part that failed.
 
 ## [19:20] Build your own: the SDP Plugin Generator
 

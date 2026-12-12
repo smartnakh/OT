@@ -801,1527 +801,1523 @@ updating an existing action.
 Don't keep that:
 you'd overwrite it.
 
-170
+169
 00:12:11.181 --> 00:12:15.931
 Choose the file external_action_widget.zip,
 from the widget's dist folder,
 
-171
+170
 00:12:15.971 --> 00:12:17.063
 and click OK.
 
-172
+171
 00:12:18.413 --> 00:12:23.301
 Core SDP confirms that the actions were
 updated, and asks you to reload.
 
-173
+172
 00:12:23.341 --> 00:12:28.519
 Reload your browser: new and
 updated actions only appear after a reload.
 
-174
+173
 00:12:31.269 --> 00:12:34.856
 For a sidebar example,
 the repository adds one step.
 
-175
+174
 00:12:34.896 --> 00:12:38.244
 Upload the example's zip from
 its dist folder in the same way.
 
-176
+175
 00:12:39.220 --> 00:12:44.759
 Then add the contents of its JSON
 file as the action's definition in the editor,
 
-177
+176
 00:12:46.799 --> 00:12:47.805
 and click Save.
 
-178
+177
 00:12:47.845 --> 00:12:49.839
 Then reload your browser.
 
-179
+178
 00:12:52.989 --> 00:12:58.576
 So, the whole upload in one breath: Settings,
 Management, External action editor.
 
-180
+179
 00:12:58.616 --> 00:13:02.724
 Upload Bundle. Upload New Action.
 Choose the zip. OK. Reload.
 
-181
+180
 00:13:02.854 --> 00:13:06.565
 That's the routine you'll use for
 every new extension,
 
-182
+181
 00:13:06.605 --> 00:13:09.495
 including the ones you build yourself.
 
-183
+182
 00:13:17.445 --> 00:13:20.319
 Step three: find
 your extension, and turn it on.
 
-184
+183
 00:13:21.269 --> 00:13:24.526
 Dashboard widgets are added from
 the widget gallery.
 
-185
+184
 00:13:24.566 --> 00:13:26.999
 Open a dashboard, and click Add widget.
 
-186
+185
 00:13:27.039 --> 00:13:32.325
 In the Widget Gallery, open My Organization:
 that's where your uploaded widgets are.
 
-187
+186
 00:13:32.365 --> 00:13:35.215
 Select yours, and click Add to dashboard.
 
-188
+187
 00:13:36.365 --> 00:13:41.289
 Then open the widget's menu, the
 three dots in its corner, and choose Configure.
 
-189
+188
 00:13:41.329 --> 00:13:42.468
 Go to the Data tab.
 
-190
+189
 00:13:42.508 --> 00:13:45.075
 Pick the item type and the filter by type;
 
-191
+190
 00:13:45.115 --> 00:13:48.860
 use Configure Filter if you need more
 conditions. Click Save.
 
-192
+191
 00:13:48.900 --> 00:13:52.935
 Then check the numbers
 against the same query in a list view.
 
-193
+192
 00:13:55.685 --> 00:13:58.853
 Sidebar plugins are
 off by default, for each user.
 
-194
+193
 00:13:58.893 --> 00:14:03.040
 Open an item of the right type:
 for example, a feature in the backlog.
 
-195
+194
 00:14:05.483 --> 00:14:10.630
 At the top right of the backlog, click the panel
 settings icon: Manage sidebar tabs.
 
-196
+195
 00:14:10.670 --> 00:14:13.039
 Switch your plugin on, and click Apply.
 
-197
+196
 00:14:13.079 --> 00:14:16.293
 Not the close button:
 that discards your change.
 
-198
+197
 00:14:17.443 --> 00:14:19.612
 The new tab appears in the right rail.
 
-199
+198
 00:14:19.652 --> 00:14:22.960
 Select another item, and the panel
 follows the selection.
 
-200
+199
 00:14:24.339 --> 00:14:26.663
 Try the other examples the same way.
 
-201
+200
 00:14:26.703 --> 00:14:32.970
 The Defect SLA and Age Tracker shows how old
 each defect is, and flags every SLA breach.
 
-202
+201
 00:14:34.080 --> 00:14:40.010
 And the release timeline shows sprints, milestones
 and scope counts, for the whole release, in one panel.
 
-203
+202
 00:14:45.131 --> 00:14:50.136
 External Action buttons appear in the toolbar of
 the views listed in their manifest.
 
-204
+203
 00:14:50.176 --> 00:14:53.138
 If you don't see one, open an
 item's details page,
 
-205
+204
 00:14:53.178 --> 00:14:55.770
 and look under the toolbar's more menu.
 
-206
+205
 00:14:56.720 --> 00:15:00.301
 When you roll out a sidebar, tell your
 users where to turn it on.
 
-207
+206
 00:15:00.341 --> 00:15:01.983
 Each person does it once.
 
-208
+207
 00:15:09.333 --> 00:15:11.945
 Step four: install the Extensibility Hub.
 
-209
+208
 00:15:11.985 --> 00:15:17.540
 The Hub is itself an extension, and
 it's the easiest way to manage all the others.
 
-210
+209
 00:15:18.491 --> 00:15:23.328
 Download the Extensibility Hub bundle from
 the same examples repository.
 
-211
+210
 00:15:24.277 --> 00:15:29.828
 Upload it exactly like the widget:
 Settings, Management, External action editor.
 
-212
+211
 00:15:29.868 --> 00:15:30.807
 Upload Bundle.
 
-213
+212
 00:15:30.847 --> 00:15:33.392
 Set the purpose to Upload New Action.
 
-214
+213
 00:15:33.432 --> 00:15:37.086
 Choose the Hub's zip file, click
 OK, and reload your browser.
 
-215
+214
 00:15:40.896 --> 00:15:45.484
 To open the Hub, go to Settings,
 then Spaces, then the API Access tab.
 
-216
+215
 00:15:45.524 --> 00:15:49.146
 In the toolbar, click
 the Extensibility Hub button.
 
-217
+216
 00:15:50.096 --> 00:15:54.030
 The Manage tab lists every extension
 installed in the shared space.
 
-218
+217
 00:15:54.769 --> 00:15:59.094
 From here, you can edit an extension and
 the workspaces it's active in,
 
-219
+218
 00:15:59.134 --> 00:16:02.335
 replace its bundle
 with a new one, or delete it.
 
-220
+219
 00:16:04.085 --> 00:16:07.480
 The Download tab lists
 the examples from the repository.
 
-221
+220
 00:16:07.564 --> 00:16:10.423
 Open an example's
 details, and click Install.
 
-222
+221
 00:16:10.463 --> 00:16:14.674
 Choose its workspaces, click
 Install, and accept the terms of use:
 
-223
+222
 00:16:14.714 --> 00:16:16.800
 the Hub adds the example for you.
 
-224
+223
 00:16:16.840 --> 00:16:20.698
 Then reload your browser, and turn
 it on as we just saw.
 
-225
+224
 00:16:23.248 --> 00:16:27.920
 A good routine: install an example
 from the Download tab in your sandbox, try it,
 
-226
+225
 00:16:27.991 --> 00:16:32.565
 read its source, and decide what your own
 version should do differently.
 
-227
+226
 00:16:39.815 --> 00:16:42.561
 Step five: update and remove extensions.
 
-228
+227
 00:16:43.511 --> 00:16:46.670
 To ship a new version,
 use the Hub: in the Manage tab,
 
-229
+228
 00:16:47.149 --> 00:16:49.291
 choose Replace on your extension.
 
-230
+229
 00:16:49.331 --> 00:16:52.929
 Or, in the External
 action editor, click Upload Bundle,
 
-231
+230
 00:16:52.969 --> 00:16:58.299
 set the purpose to Update Existing Action,
 and select your own action, never another one.
 
-232
+231
 00:16:58.525 --> 00:17:00.998
 Choose the new zip, click OK, and reload.
 
-233
+232
 00:17:01.237 --> 00:17:04.860
 The existing entry
 is updated, without a duplicate.
 
-234
+233
 00:17:07.609 --> 00:17:11.000
 To remove an extension,
 delete it in the Hub's Manage tab.
 
-235
+234
 00:17:11.563 --> 00:17:16.293
 In the External action editor,
 you can also remove its entry and click Save.
 
-236
+235
 00:17:16.333 --> 00:17:19.055
 The editor lists the bundles
 it will delete:
 
-237
+236
 00:17:19.095 --> 00:17:23.048
 check that they are only
 the ones you expect, then confirm.
 
-238
+237
 00:17:25.599 --> 00:17:30.240
 And after any change, test it the way your
 users will: open the panel,
 
-239
+238
 00:17:30.280 --> 00:17:34.721
 dialog or tab, compare the
 numbers with the same query in Core SDP,
 
-240
+239
 00:17:34.761 --> 00:17:37.753
 and check the browser console for errors.
 
-241
+240
 00:17:38.603 --> 00:17:40.507
 Over time, keep the list tidy.
 
-242
+241
 00:17:40.547 --> 00:17:42.900
 Once a quarter, open the Hub's Manage tab,
 
-243
+242
 00:17:42.944 --> 00:17:46.532
 check that every extension still
 has an owner and users,
 
-244
+243
 00:17:46.572 --> 00:17:49.349
 and remove the ones you no longer need.
 
-245
+244
 00:17:56.499 --> 00:18:00.540
 Before we build our own, here
 are the problems people run into most often,
 
-246
+245
 00:18:00.580 --> 00:18:01.933
 and how to fix them.
 
-247
+246
 00:18:02.783 --> 00:18:06.404
 The upload worked, but
 nothing changed? Reload your browser.
 
-248
+247
 00:18:06.444 --> 00:18:09.134
 Actions only take effect after a reload.
 
-249
+248
 00:18:09.984 --> 00:18:12.946
 You can't find a sidebar? It's
 off by default.
 
-250
+249
 00:18:12.986 --> 00:18:17.579
 Open an item of the right type,
 open Manage sidebar tabs, switch it on,
 
-251
+250
 00:18:17.619 --> 00:18:18.623
 and click Apply.
 
-252
+251
 00:18:18.663 --> 00:18:23.546
 If it isn't listed, check the entity types
 and modules in its manifest.
 
-253
+252
 00:18:24.396 --> 00:18:25.837
 You can't find a button?
 
-254
+253
 00:18:25.877 --> 00:18:29.354
 A button only appears
 for the item types in its manifest.
 
-255
+254
 00:18:29.394 --> 00:18:33.841
 Try the item's details page,
 and look under the toolbar's more menu.
 
-256
+255
 00:18:36.191 --> 00:18:38.060
 The widget isn't in the gallery?
 
-257
+256
 00:18:38.100 --> 00:18:41.758
 Check that you uploaded
 it with Upload New Action, and reload.
 
-258
+257
 00:18:41.798 --> 00:18:45.209
 Then add it from the
 widget gallery of the dashboard.
 
-259
+258
 00:18:46.059 --> 00:18:49.442
 Another extension stopped working
 right after an upload?
 
-260
+259
 00:18:49.482 --> 00:18:51.252
 The upload probably overwrote it.
 
-261
+260
 00:18:51.682 --> 00:18:54.454
 Restore the backup
 you took before the upload,
 
-262
+261
 00:18:54.494 --> 00:18:57.189
 and upload again with Upload New Action.
 
-263
-00:18:58.039 --> 00:18:59.786
+262
+00:18:58.070 --> 00:18:59.300
 And a panel shows an error?
 
+263
+00:18:59.700 --> 00:19:03.530
+Take a screenshot, or copy the error message,
+and share it with Claude.
+
 264
-00:18:59.826 --> 00:19:02.763
-Open the browser console and
-the network tab.
+00:19:04.150 --> 00:19:08.980
+A 403 error often means a read-only field,
+or a missing permission.
 
 265
-00:19:02.803 --> 00:19:07.726
-A 403 error often means the plugin tried to
-write a field that's read-only,
+00:19:09.560 --> 00:19:13.060
+Re-run the schema step,
+and Claude fixes the part that failed.
 
 266
-00:19:07.766 --> 00:19:10.108
-or that the user lacks a permission.
-
-267
-00:19:10.148 --> 00:19:13.244
-The response's
-description tells you which.
-
-268
 00:19:20.393 --> 00:19:21.934
 Now let's build your own.
 
-269
+267
 00:19:21.974 --> 00:19:26.678
 The SDP Plugin Generator is a
 free, pre-release Claude Skill from OpenText.
 
-270
+268
 00:19:26.718 --> 00:19:30.917
 You describe the feature in
 plain English, Claude shows you a plan,
 
-271
+269
 00:19:30.957 --> 00:19:35.128
 waits for your go, and builds a bundle
 that's ready to upload.
 
-272
+270
 00:19:37.379 --> 00:19:41.925
 The kit contains more than a
 hundred proven patterns from real plugins,
 
-273
+271
 00:19:41.965 --> 00:19:46.510
 a design system and the Core
 SDP icon list, so everything looks native,
 
-274
+272
 00:19:46.550 --> 00:19:49.804
 a builder that validates and
 packages every bundle,
 
-275
+273
 00:19:49.844 --> 00:19:54.098
 and scripts for your workspace schema,
 backups and sanitizing.
 
-276
+274
 00:19:56.348 --> 00:19:59.249
 It's provided as-is, with
 community support,
 
-277
+275
 00:19:59.289 --> 00:20:02.726
 and it's not covered by OpenText
 support agreements.
 
-278
+276
 00:20:02.766 --> 00:20:04.731
 Claude access is not included.
 
-279
+277
 00:20:04.771 --> 00:20:07.606
 Generated code is a starting
 point: review,
 
-280
+278
 00:20:07.646 --> 00:20:11.105
 test and security-validate it
 before production.
 
-281
+279
 00:20:18.455 --> 00:20:20.988
 Step six: install the skill in Claude.
 
-282
+280
 00:20:21.937 --> 00:20:27.093
 Open the OpenText AppDelivery Marketplace, and
 search for SDP Plugin Generator.
 
-283
+281
 00:20:27.133 --> 00:20:29.133
 The link is in the description.
 
-284
+282
 00:20:29.173 --> 00:20:34.592
 Read the description, the minimum
 requirements and the notice. Then click Download.
 
-285
+283
 00:20:34.632 --> 00:20:38.802
 You can also download a specific
 version from the Releases list.
 
-286
+284
 00:20:38.842 --> 00:20:41.466
 You get a small zip
 file: upload it as it is.
 
-287
+285
 00:20:44.671 --> 00:20:50.271
 In Claude, open Settings, then Capabilities,
 and make sure Create and edit files is on.
 
-288
+286
 00:20:50.311 --> 00:20:55.586
 In older layouts, it's called Code execution
 and file creation. Then open Plugins,
 
-289
+287
 00:20:55.626 --> 00:21:00.254
 click Add, then Upload plugin. In
 older layouts, it's Customize, Skills,
 
-290
+288
 00:21:00.294 --> 00:21:03.924
 then Upload a skill. Select
 the zip file you downloaded.
 
-291
+289
 00:21:06.449 --> 00:21:08.062
 The skill appears in your list.
 
-292
+290
 00:21:08.102 --> 00:21:09.792
 Make sure its toggle is on.
 
-293
+291
 00:21:12.143 --> 00:21:16.418
 On a Team or Enterprise plan, an owner may
 first need to allow skills,
 
-294
+292
 00:21:16.458 --> 00:21:19.438
 and code execution,
 in the organization settings.
 
-295
+293
 00:21:19.478 --> 00:21:23.506
 If you don't see the upload option, ask
 your Claude administrator.
 
-296
+294
 00:21:23.546 --> 00:21:27.988
 The Claude Help Center link
 in the description has the latest steps.
 
-297
+295
 00:21:28.837 --> 00:21:31.714
 In Claude Code, or through the Claude API,
 
-298
+296
 00:21:31.754 --> 00:21:35.742
 you add the same skill
 folder to your environment instead.
 
-299
+297
 00:21:35.782 --> 00:21:40.534
 Then, in each new conversation,
 type /core-sdp-plugin before you ask.
 
-300
+298
 00:21:40.574 --> 00:21:44.852
 Claude's first answer
 shows the disclaimer and the notice.
 
-301
+299
 00:21:51.903 --> 00:21:54.556
 Step seven: capture your workspace schema.
 
-302
+300
 00:21:54.596 --> 00:21:57.312
 This is what makes
 the results trustworthy:
 
-303
+301
 00:21:57.352 --> 00:22:02.249
 every plan is checked against your
 real entities, fields, phases and modules,
 
-304
+302
 00:22:02.289 --> 00:22:04.398
 including your custom fields.
 
-305
+303
 00:22:06.848 --> 00:22:10.950
 In the kit you downloaded, open
 the scripts folder,
 
-306
+304
 00:22:10.990 --> 00:22:18.063
 and open the file core-sdp-introspect.js.txt in a
 text editor. Select all, and copy.
 
-307
+305
 00:22:19.013 --> 00:22:23.974
 Sign in to your sandbox workspace,
 in Chrome or Edge, and open any workspace view,
 
-308
+306
 00:22:24.014 --> 00:22:25.300
 like the backlog.
 
-309
+307
 00:22:25.420 --> 00:22:29.535
 Press F12, or Option+Command+J on
 a Mac, and open the Console tab.
 
-310
+308
 00:22:29.575 --> 00:22:33.605
 The first time you paste, Chrome
 asks you to type allow pasting,
 
-311
+309
 00:22:33.798 --> 00:22:35.098
 and press Enter.
 
-312
+310
 00:22:36.248 --> 00:22:38.457
 Paste the script, and press Enter.
 
-313
+311
 00:22:38.497 --> 00:22:42.095
 It prints its progress, and takes
 one to three minutes.
 
-314
+312
 00:22:42.135 --> 00:22:47.122
 Then a file named core-sdp-schema, followed
 by your space and workspace ids,
 
-315
+313
 00:22:47.162 --> 00:22:48.999
 downloads automatically.
 
-316
+314
 00:22:51.549 --> 00:22:54.223
 The script is plain, readable JavaScript.
 
-317
+315
 00:22:54.263 --> 00:22:58.395
 It only reads, and it only
 talks to your own Core SDP instance.
 
-318
+316
 00:22:58.435 --> 00:23:03.319
 Check that the workspace in
 the file's header is the one you expected.
 
-319
+317
 00:23:04.169 --> 00:23:06.871
 Attach that file
 to your Claude conversation.
 
-320
+318
 00:23:06.911 --> 00:23:09.004
 Before sharing it with anyone else,
 
-321
+319
 00:23:09.044 --> 00:23:12.111
 the kit's sanitize
 script can remove the host name,
 
-322
+320
 00:23:12.151 --> 00:23:14.595
 user details and custom field names.
 
-323
+321
 00:23:14.745 --> 00:23:19.713
 If you use Claude in Chrome, Claude's browser
 extension, it can also run the script for you,
 
-324
+322
 00:23:19.753 --> 00:23:23.455
 in your signed-in sandbox tab, once
 you've confirmed it's a sandbox.
 
-325
+323
 00:23:23.574 --> 00:23:28.367
 And without a schema, the skill
 still works, in a clearly labeled demo mode.
 
-326
+324
 00:23:35.517 --> 00:23:37.710
 Step eight: ask for your plugin.
 
-327
+325
 00:23:37.750 --> 00:23:42.036
 Start a new conversation
 in Claude, and type /core-sdp-plugin.
 
-328
+326
 00:23:42.076 --> 00:23:45.385
 Pick the SDP Plugin Generator
 skill in the list.
 
-329
+327
 00:23:45.425 --> 00:23:48.664
 Do this at the start of every
 new conversation.
 
-330
+328
 00:23:48.704 --> 00:23:50.978
 Then attach your schema file.
 
-331
+329
 00:23:52.528 --> 00:23:55.521
 A good request says
 five things. Who it's for.
 
-332
+330
 00:23:55.561 --> 00:24:00.730
 Where it appears: which item type,
 list or details view. What it shows or does.
 
-333
+331
 00:24:00.770 --> 00:24:03.236
 Whether it only reads, or also writes.
 
-334
+332
 00:24:03.276 --> 00:24:05.834
 And, for a button, the dialog size.
 
-335
+333
 00:24:06.684 --> 00:24:08.754
 For example: for our QA leads,
 
-336
+334
 00:24:08.794 --> 00:24:13.186
 a button on the defects
 list that exports the selected defects,
 
-337
+335
 00:24:13.226 --> 00:24:16.843
 with their severity,
 owner and phase, to a CSV file.
 
-338
+336
 00:24:16.883 --> 00:24:19.243
 Read only, in a medium dialog.
 
-339
+337
 00:24:21.493 --> 00:24:25.416
 Here, we ask for a sidebar on
 features that lists their child stories,
 
-340
+338
 00:24:25.456 --> 00:24:27.631
 with their phase and story points.
 
-341
+339
 00:24:29.881 --> 00:24:32.168
 Claude answers with a plan of record.
 
-342
+340
 00:24:32.208 --> 00:24:34.998
 Take a moment on
 it: it's your control point.
 
-343
+341
 00:24:35.038 --> 00:24:37.702
 It names the schema it was
 checked against.
 
-344
+342
 00:24:37.742 --> 00:24:39.274
 It previews the manifest.
 
-345
+343
 00:24:39.314 --> 00:24:43.110
 It lists every REST call, and every
 field it reads or writes.
 
-346
+344
 00:24:43.150 --> 00:24:46.984
 And it flags risks, like
 a permission the user will need.
 
-347
+345
 00:24:47.835 --> 00:24:49.709
 Let's read this plan together.
 
-348
+346
 00:24:49.749 --> 00:24:54.684
 At the top, the schema source: here, the live
 schema of the sandbox workspace,
 
-349
+347
 00:24:54.724 --> 00:24:56.598
 with the date it was captured.
 
-350
+348
 00:24:56.638 --> 00:25:01.637
 Then the plugin type, a sidebar,
 and the manifest preview: entity type feature,
 
-351
+349
 00:25:01.677 --> 00:25:05.719
 list and details views, side
 panel mode, in the backlog modules.
 
-352
+350
 00:25:05.759 --> 00:25:09.164
 Then the REST calls:
 one query that reads the feature,
 
-353
+351
 00:25:09.204 --> 00:25:13.820
 and one that reads its child
 stories, with the exact fields: name, phase,
 
-354
+352
 00:25:13.860 --> 00:25:16.563
 story points and
 owner. Nothing is written.
 
-355
+353
 00:25:16.603 --> 00:25:21.956
 And finally, the phases the filter
 chips will use, taken from your own workflow.
 
-356
+354
 00:25:24.206 --> 00:25:27.231
 If something isn't
 in your schema, the plan says so,
 
-357
+355
 00:25:27.271 --> 00:25:30.295
 and suggests an alternative
 instead of inventing it.
 
-358
+356
 00:25:30.335 --> 00:25:31.768
 Change anything you like.
 
-359
+357
 00:25:31.808 --> 00:25:33.885
 When the plan is right, say go.
 
-360
+358
 00:25:36.135 --> 00:25:39.115
 Claude generates
 the code, and runs the builder.
 
-361
+359
 00:25:39.155 --> 00:25:43.141
 The builder checks the package, and
 reports errors and warnings.
 
-362
+360
 00:25:43.181 --> 00:25:48.031
 You get a zip file, ready to upload, and a
 short note on how to install and test it.
 
-363
+361
 00:25:49.566 --> 00:25:51.402
 Look at the validation report.
 
-364
+362
 00:25:51.442 --> 00:25:56.404
 It shows the schema the build was
 checked against, then the errors and warnings,
 
-365
+363
 00:25:56.444 --> 00:25:59.704
 here zero and zero, then a
 self-check of the zip itself.
 
-366
+364
 00:25:59.945 --> 00:26:03.969
 If the builder finds a problem, Claude
 fixes it and builds again,
 
-367
+365
 00:26:04.009 --> 00:26:06.072
 before you ever see the file.
 
-368
+366
 00:26:13.322 --> 00:26:16.132
 Step nine: upload, test and improve.
 
-369
+367
 00:26:17.082 --> 00:26:22.067
 Upload the zip exactly as in step two:
 External action editor, Upload Bundle,
 
-370
+368
 00:26:22.406 --> 00:26:25.892
 Upload New Action,
 choose the file, OK, and reload.
 
-371
+369
 00:26:25.932 --> 00:26:31.146
 Claude can also do the upload and
 the test for you through Claude in Chrome,
 
-372
+370
 00:26:31.186 --> 00:26:32.543
 in your sandbox.
 
-373
+371
 00:26:35.093 --> 00:26:37.982
 Here's the result: the Child
 Stories sidebar.
 
-374
+372
 00:26:38.022 --> 00:26:41.562
 At the top, the feature, and how
 many stories are done.
 
-375
+373
 00:26:41.602 --> 00:26:43.450
 Below, filter chips by phase.
 
-376
+374
 00:26:43.490 --> 00:26:46.799
 Then the stories,
 where each id opens the item.
 
-377
+375
 00:26:47.649 --> 00:26:51.853
 In the title bar, the version button shows
 exactly which build you're running,
 
-378
+376
 00:26:51.893 --> 00:26:54.918
 and the other button opens the
 plugin in a new tab.
 
-379
+377
 00:26:57.167 --> 00:26:58.869
 The same works for widgets.
 
-380
+378
 00:26:58.909 --> 00:27:02.223
 This defects widget,
 generated from a short request,
 
-381
+379
 00:27:02.263 --> 00:27:04.932
 groups defects by severity or by priority,
 
-382
+380
 00:27:04.972 --> 00:27:08.254
 and its settings
 are saved with each dashboard.
 
-383
+381
 00:27:09.105 --> 00:27:13.250
 Open the widget's menu, choose
 Configure, and go to the Data tab.
 
-384
+382
 00:27:13.290 --> 00:27:17.500
 It has two settings: group
 the defects by severity or by priority,
 
-385
+383
 00:27:17.540 --> 00:27:20.075
 and whether to include deferred defects.
 
-386
+384
 00:27:20.115 --> 00:27:23.520
 Each team can tune its own copy
 of the dashboard.
 
-387
+385
 00:27:25.770 --> 00:27:29.606
 To improve it, ask for a
 change the way you'd ask a colleague.
 
-388
+386
 00:27:29.646 --> 00:27:31.357
 Add the owner of each story.
 
-389
+387
 00:27:31.397 --> 00:27:34.483
 Highlight the blocked items. Add
 an export button.
 
-390
+388
 00:27:34.523 --> 00:27:38.484
 Claude updates the plan,
 rebuilds, and the build number goes up.
 
-391
+389
 00:27:38.524 --> 00:27:43.151
 Then upload it with Update Existing
 Action, selecting your own action.
 
-392
+390
 00:27:45.401 --> 00:27:51.241
 If something fails after the upload, take a screenshot,
 or copy the error message, and share it with Claude.
 
-394
+391
 00:27:52.477 --> 00:27:56.610
 The most common cause is a
 gap in the schema: re-run the schema step,
 
-395
+392
 00:27:56.650 --> 00:27:59.198
 and Claude fixes the part that failed.
 
-396
+393
 00:28:00.047 --> 00:28:04.456
 And when you're happy with a plugin in the
 sandbox, follow your usual review:
 
-397
+394
 00:28:04.496 --> 00:28:06.594
 a code and security review, an owner,
 
-398
+395
 00:28:06.634 --> 00:28:09.598
 and a short note for
 your users on where to find it.
 
-399
+396
 00:28:09.638 --> 00:28:12.777
 Then upload it to
 the shared space your teams use.
 
-400
+397
 00:28:19.927 --> 00:28:23.996
 Let's run the whole cycle once more, this
 time for a dashboard widget.
 
-401
+398
 00:28:24.746 --> 00:28:29.810
 The request: for our QA team,
 a dashboard widget that counts open defects,
 
-402
+399
 00:28:29.850 --> 00:28:35.259
 grouped by severity or by priority, with an
 option to include deferred defects.
 
-403
+400
 00:28:35.299 --> 00:28:36.239
 Read only.
 
-404
+401
 00:28:36.989 --> 00:28:41.737
 The plan confirms a widget mode
 in the manifest, the defect fields it reads,
 
-405
+402
 00:28:41.777 --> 00:28:46.209
 from your schema, and two settings for the
 Data tab. It writes nothing.
 
-406
+403
 00:28:46.249 --> 00:28:50.594
 We say go, and the builder reports zero
 errors and zero warnings.
 
-407
+404
 00:28:52.943 --> 00:28:55.849
 We upload the zip with Upload
 New Action, and reload.
 
-408
+405
 00:28:56.445 --> 00:29:00.899
 On the dashboard, we add the widget from
 the gallery, open its menu,
 
-409
+406
 00:29:00.939 --> 00:29:06.078
 choose Configure, and set the
 Data tab: severity, and no deferred defects.
 
-410
+407
 00:29:07.629 --> 00:29:11.793
 Finally, we compare the counts
 with the same filter in the defects list.
 
-411
+408
 00:29:11.833 --> 00:29:14.770
 They match, so the widget is
 ready for review.
 
-412
+409
 00:29:21.919 --> 00:29:25.346
 Every generated plugin comes with
 the same baseline.
 
-413
+410
 00:29:25.386 --> 00:29:30.479
 A title bar with its name, its
 version, and a button to open it in a new tab.
 
-414
+411
 00:29:30.519 --> 00:29:33.612
 A build number that increases
 with every build.
 
-415
+412
 00:29:33.652 --> 00:29:36.569
 And a light theme that matches Core SDP.
 
-416
+413
 00:29:37.419 --> 00:29:41.728
 On the security side, the
 builder blocks inline event handlers,
 
-417
+414
 00:29:41.768 --> 00:29:45.318
 unsafe messages between windows,
 and unescaped HTML.
 
-418
+415
 00:29:45.358 --> 00:29:49.667
 The plugin checks that it's talking to
 its own Core SDP origin.
 
-419
+416
 00:29:49.707 --> 00:29:54.928
 And every control has an accessible name,
 with a visible keyboard focus.
 
-420
+417
 00:29:57.178 --> 00:30:01.161
 Before production, test
 like your users: an item with no data,
 
-421
+418
 00:30:01.201 --> 00:30:06.092
 switching between items, and, for
 plugins that write, throw-away items only.
 
-422
+419
 00:30:06.132 --> 00:30:10.894
 Try an item whose name contains
 HTML, to make sure it shows as plain text.
 
-423
+420
 00:30:10.934 --> 00:30:14.623
 And have the code reviewed, like
 any code you deploy.
 
-424
+421
 00:30:17.173 --> 00:30:20.175
 Let's finish with
 the questions we hear most often.
 
-425
+422
 00:30:22.125 --> 00:30:23.774
 Do I need to be a developer?
 
-426
+423
 00:30:23.814 --> 00:30:25.462
 To ask for an extension, no.
 
-427
+424
 00:30:25.502 --> 00:30:29.141
 But you need one technical person to
 capture the schema once,
 
-428
+425
 00:30:29.181 --> 00:30:33.170
 and to review the code,
 including security, before production.
 
-429
+426
 00:30:34.919 --> 00:30:37.356
 Are the examples and the skill supported?
 
-430
+427
 00:30:37.396 --> 00:30:41.948
 The examples are not officially
 supported, and they're pre-release software.
 
-431
+428
 00:30:41.988 --> 00:30:46.358
 The skill is free and pre-release, provided
 as-is with community support,
 
-432
+429
 00:30:46.398 --> 00:30:49.910
 and it isn't covered
 by an OpenText support agreement.
 
-433
+430
 00:30:51.661 --> 00:30:55.152
 Does my data leave Core SDP when I
 run the schema script?
 
-434
+431
 00:30:55.192 --> 00:30:59.179
 The script runs in your browser and
 only calls your own instance.
 
-435
+432
 00:30:59.219 --> 00:31:02.648
 You decide whether to
 share the schema file with Claude,
 
-436
+433
 00:31:02.688 --> 00:31:04.796
 and you can sanitize it first.
 
-437
+434
 00:31:06.546 --> 00:31:08.352
 Can an extension change data?
 
-438
+435
 00:31:08.392 --> 00:31:11.345
 Sidebars and buttons
 can, through the REST API,
 
-439
+436
 00:31:11.385 --> 00:31:15.037
 always with the user's
 own permissions. Widgets read data.
 
-440
+437
 00:31:15.077 --> 00:31:18.956
 And the plan lists exactly what
 will be read and written.
 
-441
+438
 00:31:20.706 --> 00:31:22.494
 What about Core SDP upgrades?
 
-442
+439
 00:31:22.534 --> 00:31:27.790
 Retest your extensions in your sandbox after an
 upgrade, and re-run the schema step.
 
-443
+440
 00:31:27.830 --> 00:31:32.177
 The skill warns you when
 your schema is more than sixty days old.
 
-444
+441
 00:31:33.927 --> 00:31:36.525
 Will users see a new extension right away?
 
-445
+442
 00:31:36.565 --> 00:31:38.033
 After a browser refresh.
 
-446
+443
 00:31:38.073 --> 00:31:42.555
 Buttons appear where their manifest says,
 widgets in the widget gallery,
 
-447
+444
 00:31:42.595 --> 00:31:45.484
 and sidebars once each user turns them on.
 
-448
+445
 00:31:47.234 --> 00:31:51.348
 Can we change the generated code
 ourselves? Absolutely.
 
-449
+446
 00:31:51.468 --> 00:31:54.724
 It's plain HTML, JavaScript
 and CSS in a zip.
 
-450
+447
 00:31:54.787 --> 00:31:58.663
 It's your code: review it,
 adapt it, and own it.
 
-451
+448
 00:32:00.413 --> 00:32:03.565
 Can an extension
 call services outside Core SDP?
 
-452
+449
 00:32:03.605 --> 00:32:06.891
 It can, but make it
 a deliberate, reviewed choice.
 
-453
+450
 00:32:06.931 --> 00:32:10.948
 The builder warns whenever a plugin
 calls an outside address,
 
-454
+451
 00:32:10.988 --> 00:32:13.100
 so your reviewer can decide.
 
-455
+452
 00:32:14.850 --> 00:32:18.506
 Which Core SDP
 versions does the kit support?
 
-456
+453
 00:32:18.546 --> 00:32:20.477
 Core SDP 26.1 and later.
 
-457
+454
 00:32:20.517 --> 00:32:27.665
 It was verified live on version 26.4,
 where plugins were built, uploaded and tested.
 
-458
+455
 00:32:29.415 --> 00:32:31.125
 Who can install extensions?
 
-459
+456
 00:32:31.165 --> 00:32:32.875
 Only a space administrator,
 
-460
+457
 00:32:32.915 --> 00:32:36.569
 with the External action editor or
 the Extensibility Hub.
 
-461
+458
 00:32:36.609 --> 00:32:40.911
 The administrator then activates each
 extension for all workspaces,
 
-462
+459
 00:32:40.951 --> 00:32:43.340
 or only for the ones they choose.
 
-463
+460
 00:32:45.090 --> 00:32:47.764
 Can the skill
 build dashboard widgets? Yes.
 
-464
+461
 00:32:47.804 --> 00:32:51.805
 The current kit builds sidebars,
 toolbar buttons, new-tab tools,
 
-465
+462
 00:32:51.845 --> 00:32:56.135
 and scripted dashboard widgets, like
 the defects widget you saw.
 
-466
+463
 00:32:57.885 --> 00:33:00.515
 Can we use the examples as templates? Yes.
 
-467
+464
 00:33:00.555 --> 00:33:04.584
 The external panel template example is
 an empty plugin skeleton,
 
-468
+465
 00:33:04.624 --> 00:33:07.735
 and every example comes with
 its source code.
 
-469
+466
 00:33:09.485 --> 00:33:12.041
 Is the Extensibility Hub required? No.
 
-470
+467
 00:33:12.081 --> 00:33:14.979
 The External action editor
 does everything.
 
-471
+468
 00:33:15.019 --> 00:33:20.188
 The Hub just makes installing,
 replacing and removing extensions easier.
 
-472
+469
 00:33:21.938 --> 00:33:23.178
 Where do I get help?
 
-473
+470
 00:33:23.218 --> 00:33:27.530
 For Core SDP itself, the online help and
 your usual support channel.
 
-474
+471
 00:33:27.570 --> 00:33:29.962
 For the skill, the OpenText Community.
 
-475
+472
 00:33:30.002 --> 00:33:32.748
 And for Claude, the Claude Help Center.
 
-476
+473
 00:33:34.498 --> 00:33:41.224
 Let's recap. One framework, External Actions, gives
 you four ways to extend Core SDP: sidebars,
 
-477
+474
 00:33:41.264 --> 00:33:44.007
 buttons, widgets and new-tab tools.
 
-478
+475
 00:33:46.257 --> 00:33:47.784
 Here's your checklist.
 
-479
+476
 00:33:47.824 --> 00:33:49.707
 One: download the examples.
 
-480
+477
 00:33:49.747 --> 00:33:53.054
 Two: upload with
 Upload New Action, and reload.
 
-481
+478
 00:33:53.094 --> 00:33:55.119
 Three: turn the extension on.
 
-482
+479
 00:33:55.159 --> 00:33:57.683
 Four: install the Extensibility Hub.
 
-483
+480
 00:33:57.723 --> 00:34:00.105
 Five: update and remove with care.
 
-484
+481
 00:34:00.145 --> 00:34:02.455
 Six: install the skill in Claude.
 
-485
+482
 00:34:02.495 --> 00:34:04.378
 Seven: capture your schema.
 
-486
+483
 00:34:04.418 --> 00:34:07.226
 Eight: ask, review the plan, and say go.
 
-487
+484
 00:34:07.266 --> 00:34:10.080
 And nine: upload, test, and iterate.
 
-488
+485
 00:34:12.450 --> 00:34:15.258
 In short: one framework,
 four places to extend.
 
-489
+486
 00:34:15.400 --> 00:34:17.861
 Extensions run with each
 user's own permissions.
 
-490
+487
 00:34:18.000 --> 00:34:20.212
 Each is a zip, installed
 in the editor.
 
-491
+488
 00:34:20.500 --> 00:34:22.924
 And you can generate them,
 just by asking.
 
-492
+489
 00:34:23.500 --> 00:34:26.188
 Always review, and test
 in a sandbox first.
 
-493
+490
 00:34:29.586 --> 00:34:33.477
 All the links are in the
 description: the examples repository,
 
-494
+491
 00:34:33.517 --> 00:34:38.041
 the SDP Plugin Generator on the
 Marketplace, and the Claude Help Center.
 
-495
+492
 00:34:38.081 --> 00:34:42.733
 Start small: pick one feature
 your team has been asking for, and just ask.
 
-496
+493
 00:34:42.773 --> 00:34:45.559
 Thanks for watching, and happy building.
