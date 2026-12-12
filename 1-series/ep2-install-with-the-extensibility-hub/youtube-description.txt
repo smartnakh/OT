@@ -1,5 +1,5 @@
 Episode 2 of 4 · Extend Core SDP
-Install ready-made extensions for OpenText Core Software Delivery Platform (Core SDP) with the Extensibility Hub, then install, turn on and manage every extension from one screen. You don't need episode 1.
+Install ready-made extensions for OpenText Core Software Delivery Platform (Core SDP) with the Extensibility Hub, then turn them on and manage every extension from one screen. You don't need episode 1.
 
 WHAT YOU NEED
 - Core SDP 26.1 or later

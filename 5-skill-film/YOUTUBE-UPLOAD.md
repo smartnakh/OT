@@ -8,7 +8,7 @@ Everything needed to publish this film on the Octane Academy channel. Copy each 
 | Video | `SDP-Plugin-Generator-Skill-Film.mp4` (3:55, MP4 H.264 + AAC, ready for YouTube) |
 | Thumbnail | `thumbnail.jpg` (1280x720) |
 | Subtitles | `captions.vtt` (English) |
-| Description | `youtube-description.txt` (paste the whole file, 2064 bytes of 5,000) |
+| Description | `youtube-description.txt` (paste the whole file, 2152 bytes of 5,000) |
 
 ## 2. Details
 **Title** (72 of 100 characters)
@@ -29,9 +29,9 @@ Describe a feature in plain English, check the plan, get a ZIP for Core SDP: the
 
 **Audience**: No, it's not made for kids.
 
-**Tags** (Show more > Tags, 223 of 500 characters)
+**Tags** (Show more > Tags, 202 of 500 characters)
 ```
-Core SDP, OpenText, OpenText Core Software Delivery Platform, Core SDP extensibility, External Actions, sidebar plugin, dashboard widget, Extensibility Hub, SDP Plugin Generator, Claude Skill, Claude Skills, Core SDP plugin
+Core SDP, OpenText, OpenText Core Software Delivery Platform, SDP Plugin Generator, Claude Skill, Claude Skills, Claude, AI plugin generator, no-code, Core SDP plugin, Core SDP sidebar, dashboard widget
 ```
 
 **Other "Show more" fields**

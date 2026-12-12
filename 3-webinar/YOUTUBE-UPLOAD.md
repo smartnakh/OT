@@ -8,7 +8,7 @@ Everything needed to publish this film on the Octane Academy channel. Copy each 
 | Video | `Core-SDP-Extensibility-Webinar.mp4` (32:58, MP4 H.264 + AAC, ready for YouTube) |
 | Thumbnail | `thumbnail.jpg` (1280x720) |
 | Subtitles | `captions.vtt` (English) |
-| Description | `youtube-description.txt` (paste the whole file, 2786 bytes of 5,000) |
+| Description | `youtube-description.txt` (paste the whole file, 2874 bytes of 5,000) |
 
 ## 2. Details
 **Title** (83 of 100 characters)

@@ -28,7 +28,7 @@ Tuesdays at 16:00 Israel time. Upload everything first as **Private**, set the s
 | Tue 9 Feb 2027 | Skill film |
 | Tue 16 Feb 2027 | Webinar |
 
-End screens point to the next film: add them once that film is uploaded (a scheduled video can be picked as an end-screen element).
+End screens and cards point to other films. Add a video element only once that film is public: each `YOUTUBE-UPLOAD.md` gives the date. Until then, use the playlist and subscribe elements.
 
 ## Playlists
 **Extend Core SDP** (Ep. 1 to Ep. 4, in order)

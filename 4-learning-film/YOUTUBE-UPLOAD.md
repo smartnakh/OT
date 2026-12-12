@@ -8,7 +8,7 @@ Everything needed to publish this film on the Octane Academy channel. Copy each 
 | Video | `Core-SDP-Extensibility-Learning-Film.mp4` (6:43, MP4 H.264 + AAC, ready for YouTube) |
 | Thumbnail | `thumbnail.jpg` (1280x720) |
 | Subtitles | `captions.vtt` (English) |
-| Description | `youtube-description.txt` (paste the whole file, 2089 bytes of 5,000) |
+| Description | `youtube-description.txt` (paste the whole file, 2177 bytes of 5,000) |
 
 ## 2. Details
 **Title** (72 of 100 characters)
@@ -29,9 +29,9 @@ A 7-minute lesson: the four ways to extend Core SDP, how extensions are installe
 
 **Audience**: No, it's not made for kids.
 
-**Tags** (Show more > Tags, 223 of 500 characters)
+**Tags** (Show more > Tags, 234 of 500 characters)
 ```
-Core SDP, OpenText, OpenText Core Software Delivery Platform, Core SDP extensibility, External Actions, sidebar plugin, dashboard widget, Extensibility Hub, SDP Plugin Generator, Claude Skill, Claude Skills, Core SDP plugin
+Core SDP, OpenText, OpenText Core Software Delivery Platform, Core SDP extensibility, External Actions, sidebar plugin, External Action button, dashboard widget, scripted widget, new-tab plugin, Extensibility Hub, SDP Plugin Generator
 ```
 
 **Other "Show more" fields**
@@ -46,7 +46,7 @@ Core SDP, OpenText, OpenText Core Software Delivery Platform, Core SDP extensibi
 ## 3. Video elements
 **Subtitles**: Add language > English > Upload file > With timing > `captions.vtt`.
 
-**End screen**: from 6:32 to the end (6:43), over the closing card and the OpenText bumper. Elements: video: Ep. 1 (left slot), playlist Core SDP Extensibility (right slot), subscribe button.
+**End screen**: from 6:32 to the end (6:43), over the closing card and the OpenText bumper. Elements: video: Ep. 1 (left slot), playlist Core SDP Extensibility (right slot), subscribe button. Add the Ep. 1 video element on Tue 5 Jan 2027, when it is public; until then, use the playlist and subscribe elements only.
 
 **Cards**: none needed.
 

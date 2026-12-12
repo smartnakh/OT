@@ -20,6 +20,7 @@ LINKS
 - SDP Plugin Generator (OpenText AppDelivery Marketplace): https://marketplace.opentext.com/appdelivery/content/sdp-plugin-generator-claude-skill
 - Examples and Extensibility Hub (GitHub): https://github.com/MicroFocus/octane-external-actions-examples
 - Use skills in Claude (Claude Help Center): https://support.claude.com/en/articles/12512180-use-skills-in-claude
+- Step-by-step demo, SDP Academy (YouTube): https://www.youtube.com/watch?v=Gzx0hQqxhJ8
 - Core SDP help, External actions: https://admhelp.microfocus.com/valueedge/en/latest/Online/Content/AdminGuide/custom-buttons.htm
 
 IMPORTANT

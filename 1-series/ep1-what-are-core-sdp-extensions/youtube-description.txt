@@ -28,6 +28,7 @@ LINKS
 - Scripted widgets: https://admhelp.microfocus.com/octane/en/26.3/Online/Content/AdminGuide/external-actions-widgets.htm
 
 IMPORTANT
+NOTICE: 1) By downloading this content you agree to Marketplace Terms of Service and to Opentext EULA and/or Cloud General Terms and Conditions, as applicable. (https://www.opentext.com/agreements) 2) This plugin is provided solely as a pre-release software.
 The examples are pre-release and not officially supported. Sample data; synthetic voice-over.
 
 #CoreSDP #OpenText #Extensibility #DevOps

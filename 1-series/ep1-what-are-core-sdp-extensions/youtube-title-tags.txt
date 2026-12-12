@@ -1,14 +1,14 @@
 TITLE (96 chars)
 What are Core SDP extensions? Sidebars, buttons, widgets, new-tab tools | Extend Core SDP, Ep. 1
 
-TAGS
+TAGS (193 chars)
 Core SDP, OpenText, OpenText Core Software Delivery Platform, Extend Core SDP, External Actions, Core SDP extensions, sidebar plugin, dashboard widget, External Action button, Core SDP REST API
 
 PLAYLIST
-Extend Core SDP (episode 1 of 4)
+Extend Core SDP (episode 1 of 4) · Core SDP Extensibility
 
 SETTINGS
-Category: Science & Technology · Language: English · Captions: upload captions.vtt (English) · Thumbnail: thumbnail.jpg · Altered or synthetic content: yes (synthetic voice-over)
+Category: Science & Technology · Language: English · Audience: not made for kids · Captions: upload captions.vtt (English) · Thumbnail: thumbnail.jpg · Altered or synthetic content: yes (synthetic voice-over) · Chapters: from the description (first timestamp 0:00)
 
-END SCREEN
+END SCREEN AND CARDS
 See YOUTUBE-UPLOAD.md (times checked against the final video).

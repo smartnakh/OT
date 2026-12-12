@@ -1,6 +1,6 @@
 # Extend Core SDP, episode 4 of 4: Build and improve extensions with Claude
 
-Voice-over script (synthetic narrator). Duration 5:30.
+Voice-over script (synthetic narrator). Duration 5:29.
 
 ## [0:00] Welcome
 

@@ -8,7 +8,7 @@ Everything needed to publish this film on the Octane Academy channel. Copy each 
 | Video | `Core-SDP-Extensibility-Tutorial.mp4` (34:55, MP4 H.264 + AAC, ready for YouTube) |
 | Thumbnail | `thumbnail.jpg` (1280x720) |
 | Subtitles | `captions.vtt` (English) |
-| Description | `youtube-description.txt` (paste the whole file, 4926 bytes of 5,000) |
+| Description | `youtube-description.txt` (paste the whole file, 4988 bytes of 5,000) |
 
 ## 2. Details
 **Title** (98 of 100 characters)
@@ -46,7 +46,7 @@ Core SDP, OpenText Core Software Delivery Platform, Core SDP extensibility, Core
 ## 3. Video elements
 **Subtitles**: Add language > English > Upload file > With timing > `captions.vtt`.
 
-**End screen**: from 34:48 to the end (34:55), over the closing card and the OpenText bumper. Elements: video: the webinar (left slot), playlist Core SDP Extensibility (right slot), subscribe button.
+**End screen**: from 34:48 to the end (34:55), over the closing card and the OpenText bumper. Elements: video: the webinar (left slot), playlist Core SDP Extensibility (right slot), subscribe button. Add the webinar video element on Tue 16 Feb 2027, when it is public; until then, use the playlist and subscribe elements only.
 
 **Cards**: at 10:12, video card to "Ep. 2" (Install with the Extensibility Hub); at 19:14, video card to "Ep. 3" (SDP Plugin Generator: get started)
 

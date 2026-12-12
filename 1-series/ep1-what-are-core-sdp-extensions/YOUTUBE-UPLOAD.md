@@ -8,7 +8,7 @@ Everything needed to publish this film on the Octane Academy channel. Copy each 
 | Video | `Extend-Core-SDP-Ep1-What-are-Core-SDP-extensions.mp4` (6:01, MP4 H.264 + AAC, ready for YouTube) |
 | Thumbnail | `thumbnail.jpg` (1280x720) |
 | Subtitles | `captions.vtt` (English) |
-| Description | `youtube-description.txt` (paste the whole file, 1942 bytes of 5,000) |
+| Description | `youtube-description.txt` (paste the whole file, 2201 bytes of 5,000) |
 
 ## 2. Details
 **Title** (96 of 100 characters)
@@ -46,9 +46,9 @@ Core SDP, OpenText, OpenText Core Software Delivery Platform, Extend Core SDP, E
 ## 3. Video elements
 **Subtitles**: Add language > English > Upload file > With timing > `captions.vtt`.
 
-**End screen**: from 5:52 to the end (6:01), over the closing card and the OpenText bumper. Elements: video: Ep. 2 (left slot), playlist Extend Core SDP (right slot), subscribe button.
+**End screen**: from 5:52 to the end (6:01), over the closing card and the OpenText bumper. Elements: video: Ep. 2 (left slot), playlist Extend Core SDP (right slot), subscribe button. Add the Ep. 2 video element on Tue 12 Jan 2027, when it is public; until then, use the playlist and subscribe elements only.
 
-**Cards**: at 1:33, video card to "Full tutorial" (Core SDP Extensibility, step by step)
+**Cards**: at 1:33, video card to "Full tutorial" (Core SDP Extensibility, step by step). Add it on Tue 2 Feb 2027, when the tutorial is public.
 
 ## 4. Visibility
 Schedule: **Tue 5 Jan 2027, 16:00 (Israel time)**, proposed, adjust to your plan. Before publishing, check the video plays to the end and the subtitles are in sync.

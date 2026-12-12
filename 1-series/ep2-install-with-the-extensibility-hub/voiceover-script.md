@@ -1,6 +1,6 @@
 # Extend Core SDP, episode 2 of 4: Install extensions with the Extensibility Hub
 
-Voice-over script (synthetic narrator). Duration 6:01.
+Voice-over script (synthetic narrator). Duration 5:58.
 
 ## [0:00] Welcome
 

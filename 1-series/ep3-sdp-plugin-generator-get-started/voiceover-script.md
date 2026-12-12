@@ -1,6 +1,6 @@
 # Extend Core SDP, episode 3 of 4: SDP Plugin Generator: get started
 
-Voice-over script (synthetic narrator). Duration 4:35.
+Voice-over script (synthetic narrator). Duration 4:34.
 
 ## [0:00] Welcome
 
