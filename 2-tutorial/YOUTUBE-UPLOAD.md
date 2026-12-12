@@ -1,6 +1,6 @@
 # YouTube upload sheet: Core SDP Extensibility, step by step: install the examples, then build your own plugin with Claude
 
-Everything needed to publish this film on the Octane Academy channel. Copy each field into YouTube Studio (Create > Upload videos).
+Everything needed to publish this film on the SDP Academy channel. Copy each field into YouTube Studio (Create > Upload videos).
 
 ## 1. Files (in this folder)
 | What | File |

@@ -1,4 +1,4 @@
-# Publishing the films on YouTube (Octane Academy)
+# Publishing the films on YouTube (SDP Academy)
 
 Each film folder holds everything needed to publish it, next to the video:
 `YOUTUBE-UPLOAD.md` (the upload sheet, field by field), `youtube-description.txt`, `youtube-title-tags.txt`, `thumbnail.jpg` and `captions.vtt`.
@@ -49,6 +49,6 @@ Everything about extending OpenText Core Software Delivery Platform (Core SDP): 
 - [ ] Playlists created and the films added in order.
 
 ## Wording rules for any text you add
-- Say "Core SDP" or "OpenText Core Software Delivery Platform". Don't use Octane, ValueEdge or Micro Focus in your own text (links and the channel name are fine).
+- Say "Core SDP" or "OpenText Core Software Delivery Platform". Don't use Octane, ValueEdge or Micro Focus in your own text (links are fine).
 - The films are for customers: no mention of presales.
 - Keep the official notice at the end of every description.

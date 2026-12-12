@@ -1,6 +1,6 @@
 # YouTube upload sheet: What are Core SDP extensions? Sidebars, buttons, widgets, new-tab tools | Extend Core SDP, Ep. 1
 
-Everything needed to publish this film on the Octane Academy channel. Copy each field into YouTube Studio (Create > Upload videos).
+Everything needed to publish this film on the SDP Academy channel. Copy each field into YouTube Studio (Create > Upload videos).
 
 ## 1. Files (in this folder)
 | What | File |
