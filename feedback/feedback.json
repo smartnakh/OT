@@ -3011,5 +3011,28 @@
     "rating": "",
     "status": "done",
     "notes": "Dec 11 round 6: 'Extensions for every part of Core SDP' cards now show real captures (Ep3 0:22, skill film 0:25, webinar 18:33); Ep1 4:00 real External Action menu (F2); Ep2 4:00 real Widget Gallery; learning film 1:26 Release Overview sidebar, 2:32 real dashboard with chart widgets, 4:40 real API Access toolbar; same dashboard and toolbar in the webinar (10:49, 16:56). Leftover old Hub tabs (Actions Manager / Public) removed: learning film 4:46, tutorial 16:40, webinar FAQ 29:38 ('Manage tab'), and ghost frames in Ep2 and Ep4 transitions."
+  },
+  {
+    "id": "FB-132",
+    "batch": 7,
+    "reviewer": "Gil",
+    "date": "2026-12-20",
+    "source": "Project thread: new Download tab capture (03-download-tab.png)",
+    "film": "all",
+    "also_applies_to": "ep2, tutorial, webinar, learning-film, skill-film",
+    "timecode": "",
+    "severity": "should_fix",
+    "triage": "relevant",
+    "triage_reason": "",
+    "kind": "suggestion",
+    "aspect": "accuracy",
+    "title": "Always show the current Download tab: 11 examples from the repository",
+    "said": "",
+    "problem": "The Hub's Download tab still showed the old list (5 examples), and some transitions still flashed the old Hub (Actions Manager / Public tabs).",
+    "fix": "Replace every Download tab screen with Gil's capture of the current list (11 examples, Hub installed); Ep2 slide 'Five ready-made examples' becomes 'Ready-made examples' with a note on the 11 examples.",
+    "raw_quote": "Le download, c'est la liste actuelle de tout ce qui est disponible maintenant dans le market, dans le GitHub repository, donc tu dois toujours utiliser ça à la place.",
+    "rating": "",
+    "status": "done",
+    "notes": "Dec 20: Ep2 0:00-0:03 (dimmed list behind the install dialog), 0:42-1:02 slide title + note, 1:33-1:43 control-center card, 2:56-3:38 Download tab (after install: Work Items row shown Installed, edited from the capture); tutorial 16:04-16:23; webinar 17:19-17:29 and 31:59-32:09; learning film 5:03-5:14; skill film 3:26-3:36. Transitions around them rebuilt as crossfades, which removes the old Actions Manager / Public frames (Ep2 1:33, 1:43, 2:58, 3:06; tutorial 16:22; webinar 17:18, 32:09; learning film 5:03; skill film 3:26). Learning film 5:14-5:16: the Hub window no longer lingers over the chapter 6 card. Audio untouched (copied)."
   }
 ]
