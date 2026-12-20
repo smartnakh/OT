@@ -81,7 +81,7 @@ Every extension is a small zip file. The manifest says where it appears,
 00:03:09.174 --> 00:03:11.148
 and for which items. The HTML,
 
-00:03:11.188 --> 00:03:17.364
+00:03:12.278 --> 00:03:18.454
 JavaScript and style files are the page itself. And a version file records the build number.
 
 00:03:19.545 --> 00:03:35.667
@@ -111,7 +111,7 @@ Now open the API Access settings. A new Extensibility Hub button appears in the 
 00:04:48.867 --> 00:05:01.200
 The Hub has two tabs. The Manage tab lists every extension that is installed: External Actions, sidebar panels and widgets. Filter them, then edit, replace, or delete any of them.
 
-00:05:03.406 --> 00:05:12.500
+00:05:02.930 --> 00:05:12.024
 In the Download tab, you see every example from the repository, with its type and status. Download any of them, or install it directly from the Hub.
 
 00:05:14.459 --> 00:05:19.509
@@ -123,7 +123,7 @@ The SDP Plugin Generator is a free Claude Skill, on the OpenText Marketplace.
 00:05:25.901 --> 00:05:28.925
 In a new conversation, type /core-sdp-plugin,
 
-00:05:28.965 --> 00:05:36.385
+00:05:29.515 --> 00:05:36.935
 then describe the extension in plain English. Claude shows you a plan, waits for your go, and builds the zip.
 
 00:05:37.109 --> 00:05:44.527
@@ -153,7 +153,7 @@ A dashboard widget.
 00:06:15.746 --> 00:06:18.959
 To sum up: one framework, four places to extend.
 
-00:06:18.999 --> 00:06:23.161
+00:06:20.289 --> 00:06:23.161
 Extensions run with each user's permissions, install as a zip,
 
 00:06:23.201 --> 00:06:29.301

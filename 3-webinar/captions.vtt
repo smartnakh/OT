@@ -12,7 +12,7 @@ WEBVTT
 00:00:22.268 --> 00:00:26.157
 <v Host>A few practical notes before we start. This session is recorded.
 
-00:00:26.197 --> 00:00:31.492
+00:00:26.827 --> 00:00:31.952
 <v Host>Captions are available, and the chapter list lets you jump to any part at any time.
 
 00:00:31.992 --> 00:00:37.952
@@ -51,10 +51,10 @@ WEBVTT
 00:01:23.527 --> 00:01:25.599
 <v Host>First, why extensibility matters.
 
-00:01:25.639 --> 00:01:32.255
+00:01:26.269 --> 00:01:32.825
 <v Host>Then the External Actions framework, and the four places where you can extend Core SDP: sidebar plugins,
 
-00:01:32.295 --> 00:01:36.079
+00:01:32.865 --> 00:01:36.539
 <v Host>toolbar buttons, dashboard widgets, and new-tab plugins.
 
 00:01:36.579 --> 00:01:40.596
@@ -72,7 +72,7 @@ WEBVTT
 00:01:52.661 --> 00:01:54.278
 <v Host>Part one: why extensibility.
 
-00:01:54.318 --> 00:01:57.064
+00:01:54.908 --> 00:01:57.654
 <v Host>Let's start with the problem we're solving.
 
 00:01:59.064 --> 00:02:02.229
@@ -102,10 +102,10 @@ WEBVTT
 00:02:30.780 --> 00:02:35.321
 <v Product specialist>Think of a readiness check that follows your own definition of done.
 
-00:02:35.361 --> 00:02:39.363
+00:02:35.361 --> 00:02:38.670
 <v Product specialist>A panel that shows exactly the fields your auditors look at.
 
-00:02:39.403 --> 00:02:42.934
+00:02:38.710 --> 00:02:42.241
 <v Product specialist>Or an export in the format your finance team expects.
 
 00:02:42.974 --> 00:02:46.340
@@ -165,7 +165,7 @@ WEBVTT
 00:03:50.518 --> 00:03:52.643
 <v Host>An extension is a small web page.
 
-00:03:52.683 --> 00:03:59.729
+00:03:53.053 --> 00:03:59.729
 <v Host>Core SDP hosts it, and shows it in the right place: beside an item, behind a toolbar button, on a dashboard,
 
 00:03:59.769 --> 00:04:01.150
@@ -174,13 +174,13 @@ WEBVTT
 00:04:01.400 --> 00:04:06.416
 <v Host>It runs inside Core SDP, with the signed-in user's own session and permissions.
 
-00:04:06.456 --> 00:04:10.688
+00:04:07.146 --> 00:04:11.378
 <v Host>So people only see and change what they are already allowed to.
 
-00:04:12.488 --> 00:04:17.164
+00:04:12.488 --> 00:04:16.510
 <v Product specialist>Let's look under the hood, because it's simpler than you might think.
 
-00:04:17.204 --> 00:04:24.443
+00:04:16.550 --> 00:04:23.789
 <v Product specialist>When a user opens a sidebar, or clicks a button, Core SDP loads your page from the bundle you uploaded.
 
 00:04:24.943 --> 00:04:31.509
@@ -210,7 +210,7 @@ WEBVTT
 00:05:12.187 --> 00:05:15.454
 <v Product specialist>The icon comes from the Core SDP icon set.
 
-00:05:15.494 --> 00:05:23.492
+00:05:16.404 --> 00:05:23.952
 <v Product specialist>Entity type and views say which items it applies to: here, features, in the list and details views.
 
 00:05:23.992 --> 00:05:27.680
@@ -228,7 +228,7 @@ WEBVTT
 00:05:43.420 --> 00:05:43.962
 <v Product specialist>Exactly.
 
-00:05:44.002 --> 00:05:48.257
+00:05:44.772 --> 00:05:48.257
 <v Product specialist>Change the mode to widget, and it becomes a dashboard tile.
 
 00:05:48.297 --> 00:05:53.424
@@ -252,7 +252,7 @@ WEBVTT
 00:06:18.236 --> 00:06:23.020
 <v Product specialist>The REST API, to read and update items, with the user's permissions.
 
-00:06:23.060 --> 00:06:26.284
+00:06:23.710 --> 00:06:26.284
 <v Product specialist>Core SDP's own stylesheet, so it looks native.
 
 00:06:26.324 --> 00:06:31.107
@@ -276,7 +276,7 @@ WEBVTT
 00:06:51.315 --> 00:06:56.320
 <v Product specialist>The page travels inside the bundle you upload, and Core SDP hosts it.
 
-00:06:56.360 --> 00:06:58.827
+00:06:56.810 --> 00:06:59.277
 <v Product specialist>There's nothing else to deploy.
 
 00:07:00.827 --> 00:07:02.481
@@ -318,16 +318,16 @@ WEBVTT
 00:08:02.075 --> 00:08:06.600
 <v Product specialist>And the release timeline puts sprints, milestones and scope counts in the same panel.
 
-00:08:06.640 --> 00:08:10.380
+00:08:08.090 --> 00:08:11.830
 <v Product specialist>It's a rich model when you start your own.
 
 00:08:13.981 --> 00:08:15.884
 <v Product specialist>A few tips for great sidebars.
 
-00:08:15.924 --> 00:08:21.323
+00:08:16.634 --> 00:08:22.013
 <v Product specialist>Keep each one focused on a single question, like: what's left to do on this feature?
 
-00:08:21.363 --> 00:08:26.245
+00:08:22.053 --> 00:08:26.245
 <v Product specialist>Make it follow the selection, so it updates as people move through the list.
 
 00:08:26.285 --> 00:08:30.629
@@ -336,10 +336,10 @@ WEBVTT
 00:08:31.129 --> 00:08:34.372
 <v Product specialist>Remember that each user turns the panel on once.
 
-00:08:34.412 --> 00:08:40.596
+00:08:34.412 --> 00:08:40.090
 <v Product specialist>So when you roll out a sidebar, tell your users where to find it: in the panel preferences,
 
-00:08:40.636 --> 00:08:42.614
+00:08:40.130 --> 00:08:42.108
 <v Product specialist>under Manage sidebar tabs.
 
 00:08:45.015 --> 00:08:47.182
@@ -357,7 +357,7 @@ WEBVTT
 00:09:02.534 --> 00:09:06.113
 <v Host>It can act on one item, or on every item the user selected.
 
-00:09:06.153 --> 00:09:11.075
+00:09:06.743 --> 00:09:11.665
 <v Host>Here, Aviator Studio checks whether the selected features are ready to build.
 
 00:09:12.675 --> 00:09:17.670
@@ -384,7 +384,7 @@ WEBVTT
 00:09:38.166 --> 00:09:40.659
 <v Product specialist>A bulk update across dozens of items.
 
-00:09:40.699 --> 00:09:45.350
+00:09:41.329 --> 00:09:45.980
 <v Product specialist>Or a first draft of release notes, from the stories in a release.
 
 00:09:47.150 --> 00:09:50.219
@@ -423,10 +423,10 @@ WEBVTT
 00:10:30.164 --> 00:10:32.160
 <v Host>A shared overview for the team.
 
-00:10:34.161 --> 00:10:37.328
+00:10:33.590 --> 00:10:36.757
 <v Host>A scripted widget is a tile on a Core SDP dashboard.
 
-00:10:37.368 --> 00:10:41.145
+00:10:38.058 --> 00:10:41.355
 <v Host>You add it from the widget gallery, like any other widget.
 
 00:10:41.395 --> 00:10:44.734
@@ -447,10 +447,10 @@ WEBVTT
 00:11:00.006 --> 00:11:07.482
 <v Product specialist>It analyzes the backlog by priority, and each row has a button that drills down to the matching items.
 
-00:11:07.982 --> 00:11:12.223
+00:11:07.982 --> 00:11:11.550
 <v Product specialist>Its Data tab lets the dashboard owner pick the item type,
 
-00:11:12.263 --> 00:11:18.307
+00:11:11.590 --> 00:11:17.634
 <v Product specialist>and build a filter with the same filter dialog people already know from Core SDP.
 
 00:11:18.347 --> 00:11:22.603
@@ -459,10 +459,10 @@ WEBVTT
 00:11:23.103 --> 00:11:25.499
 <v Product specialist>Widgets have a few rules of their own.
 
-00:11:25.539 --> 00:11:31.012
+00:11:25.539 --> 00:11:30.290
 <v Product specialist>They receive their settings from the dashboard, they're added from the widget gallery,
 
-00:11:31.052 --> 00:11:33.256
+00:11:30.330 --> 00:11:32.534
 <v Product specialist>and by default they only read data.
 
 00:11:33.296 --> 00:11:36.444
@@ -471,19 +471,19 @@ WEBVTT
 00:11:36.945 --> 00:11:43.468
 <v Product specialist>To test a widget, add it to a dashboard, open its menu, choose Configure, and go to the Data tab.
 
-00:11:43.508 --> 00:11:48.985
+00:11:44.318 --> 00:11:49.795
 <v Product specialist>Try each setting, and check the numbers against the same query in a list view.
 
 00:11:51.185 --> 00:11:57.683
 <v Product specialist>Some widget ideas we see often: open defects by severity, stories by phase for each team,
 
-00:11:57.723 --> 00:12:04.974
+00:11:58.593 --> 00:12:05.844
 <v Product specialist>features at risk in the current release, or the progress of a program across several workspaces.
 
 00:12:07.374 --> 00:12:11.243
 <v Host>Part six: full-page tools, and how to choose between all four.
 
-00:12:13.243 --> 00:12:19.758
+00:12:12.650 --> 00:12:19.165
 <v Host>And when you need the whole screen, a new-tab plugin opens a full page: a board, an importer, or an overview.
 
 00:12:21.358 --> 00:12:24.187
@@ -492,10 +492,10 @@ WEBVTT
 00:12:24.227 --> 00:12:30.642
 <v Product specialist>It isn't squeezed into a panel or a dialog, so it suits boards, importers, planning views,
 
-00:12:30.682 --> 00:12:33.869
+00:12:31.312 --> 00:12:34.339
 <v Product specialist>or anything that compares several workspaces.
 
-00:12:33.909 --> 00:12:39.990
+00:12:34.379 --> 00:12:40.450
 <v Product specialist>It still receives the context it needs, like the workspace and the selected items.
 
 00:12:40.490 --> 00:12:46.915
@@ -531,7 +531,7 @@ WEBVTT
 00:13:16.345 --> 00:13:17.461
 <v Product specialist>upload, and test.
 
-00:13:17.501 --> 00:13:23.751
+00:13:18.391 --> 00:13:24.641
 <v Product specialist>Then move on to widgets, and to buttons that write, once your review routine is in place.
 
 00:13:25.951 --> 00:13:27.590
@@ -561,13 +561,13 @@ WEBVTT
 00:13:55.044 --> 00:13:57.214
 <v Host>Every extension is a small zip file.
 
-00:13:57.507 --> 00:14:01.299
+00:13:58.057 --> 00:14:01.299
 <v Host>The manifest says where it appears, and for which items.
 
 00:14:01.339 --> 00:14:05.199
 <v Host>The HTML, JavaScript and style files are the page itself.
 
-00:14:05.239 --> 00:14:08.449
+00:14:06.169 --> 00:14:09.379
 <v Host>And a version file records the build number.
 
 00:14:10.249 --> 00:14:15.873
@@ -579,16 +579,16 @@ WEBVTT
 00:14:17.889 --> 00:14:20.351
 <v Host>Only a space admin uploads extensions.
 
-00:14:20.391 --> 00:14:26.321
+00:14:21.281 --> 00:14:26.531
 <v Host>The extension is imported at the shared-space level, then activated for each workspace.
 
 00:14:26.571 --> 00:14:29.518
 <v Host>Reload Core SDP, open an item, and try it.
 
-00:14:29.558 --> 00:14:32.433
+00:14:30.328 --> 00:14:33.203
 <v Host>Always test in a sandbox workspace first.
 
-00:14:32.473 --> 00:14:36.584
+00:14:33.283 --> 00:14:37.394
 <v Host>Extensions are trusted code, shared by the whole space.
 
 00:14:38.385 --> 00:14:45.433
@@ -618,7 +618,7 @@ WEBVTT
 00:15:19.695 --> 00:15:21.577
 <v Product specialist>Finally, keep the list tidy.
 
-00:15:21.617 --> 00:15:26.315
+00:15:22.107 --> 00:15:26.315
 <v Product specialist>The kit notes that a shared space holds up to sixty External Actions,
 
 00:15:26.355 --> 00:15:29.644
@@ -654,7 +654,7 @@ WEBVTT
 00:16:14.673 --> 00:16:17.094
 <v Host>with their source code and screenshots.
 
-00:16:17.134 --> 00:16:20.237
+00:16:17.564 --> 00:16:20.667
 <v Host>They show how far you can enrich the solution.
 
 00:16:20.937 --> 00:16:23.570
@@ -663,7 +663,7 @@ WEBVTT
 00:16:23.610 --> 00:16:27.398
 <v Host>They come with OpenText's official notice: by downloading them,
 
-00:16:27.438 --> 00:16:32.076
+00:16:27.948 --> 00:16:32.076
 <v Host>you agree to the Marketplace Terms of Service and the OpenText license terms,
 
 00:16:32.116 --> 00:16:35.110
@@ -684,7 +684,7 @@ WEBVTT
 00:16:55.703 --> 00:16:57.791
 <v Host>Now open the API Access settings.
 
-00:16:57.831 --> 00:17:01.514
+00:16:58.521 --> 00:17:02.204
 <v Host>A new Extensibility Hub button appears in the toolbar.
 
 00:17:04.514 --> 00:17:05.844
@@ -696,10 +696,10 @@ WEBVTT
 00:17:11.301 --> 00:17:13.023
 <v Host>sidebar panels and widgets.
 
-00:17:13.063 --> 00:17:16.853
+00:17:13.473 --> 00:17:17.263
 <v Host>Filter them, then edit, replace, or delete any of them.
 
-00:17:19.053 --> 00:17:24.330
+00:17:19.053 --> 00:17:24.325
 <v Host>In the Download tab, you see every example from the repository, with its type and status.
 
 00:17:24.365 --> 00:17:28.106
@@ -711,7 +711,7 @@ WEBVTT
 00:17:35.275 --> 00:17:42.490
 <v Product specialist>I suggest a simple routine: install an example from the Download tab, in your sandbox, try it, read its source,
 
-00:17:42.627 --> 00:17:46.911
+00:17:43.637 --> 00:17:47.371
 <v Product specialist>and then decide what your own version should do differently.
 
 00:17:47.411 --> 00:17:52.720
@@ -723,7 +723,7 @@ WEBVTT
 00:17:59.803 --> 00:18:03.208
 <v Host>Part nine: build your own, with the SDP Plugin Generator.
 
-00:18:03.248 --> 00:18:06.531
+00:18:03.998 --> 00:18:07.281
 <v Host>This is the part many of you have been waiting for.
 
 00:18:08.731 --> 00:18:10.578
@@ -738,7 +738,7 @@ WEBVTT
 00:18:23.106 --> 00:18:27.106
 <v Host>The SDP Plugin Generator changes that. It's a free Claude Skill.
 
-00:18:27.146 --> 00:18:31.071
+00:18:27.796 --> 00:18:31.721
 <v Host>Someone on your team asks, and Claude builds the extension.
 
 00:18:32.871 --> 00:18:36.710
@@ -777,7 +777,7 @@ WEBVTT
 00:19:16.489 --> 00:19:21.734
 <v Host>Now, in a new conversation, type /core-sdp-plugin, and ask for what you need.
 
-00:19:21.774 --> 00:19:26.630
+00:19:22.504 --> 00:19:26.841
 <v Host>Claude answers with a Plan of Record, and builds nothing until you say go.
 
 00:19:26.881 --> 00:19:27.727
@@ -810,10 +810,10 @@ WEBVTT
 00:20:02.775 --> 00:20:09.041
 <v Product specialist>You attach that file to the conversation, and from then on, every plan is checked against it.
 
-00:20:09.081 --> 00:20:14.533
+00:20:09.081 --> 00:20:13.950
 <v Product specialist>Before you share it with anyone else, a sanitize script can remove the host name,
 
-00:20:14.573 --> 00:20:16.974
+00:20:13.990 --> 00:20:16.391
 <v Product specialist>user details and custom field names.
 
 00:20:17.014 --> 00:20:22.367
@@ -825,7 +825,7 @@ WEBVTT
 00:20:25.390 --> 00:20:30.854
 <v Host>In a new conversation, we type /core-sdp-plugin, and pick the skill in the list.
 
-00:20:30.894 --> 00:20:34.068
+00:20:31.504 --> 00:20:34.678
 <v Host>Do this at the start of every new conversation.
 
 00:20:35.669 --> 00:20:41.992
@@ -843,10 +843,10 @@ WEBVTT
 00:20:54.508 --> 00:20:58.420
 <v Host>And it's in demo mode, because we used the kit's sample schema.
 
-00:21:00.020 --> 00:21:03.761
+00:21:00.020 --> 00:21:03.230
 <v Product specialist>Take a moment on the plan, because it's your control point.
 
-00:21:03.801 --> 00:21:08.183
+00:21:03.270 --> 00:21:07.652
 <v Product specialist>It names the schema it was checked against. It previews the manifest.
 
 00:21:08.223 --> 00:21:12.284
@@ -870,7 +870,7 @@ WEBVTT
 00:21:32.249 --> 00:21:32.771
 <v Host>We say go.
 
-00:21:32.811 --> 00:21:38.572
+00:21:33.661 --> 00:21:38.782
 <v Host>Claude writes the code, and runs the kit's builder, which checks the package before anything ships.
 
 00:21:38.822 --> 00:21:43.894
@@ -894,10 +894,10 @@ WEBVTT
 00:22:10.514 --> 00:22:12.383
 <v Product specialist>Below, filter chips by phase.
 
-00:22:12.423 --> 00:22:15.806
+00:22:12.993 --> 00:22:16.376
 <v Product specialist>Then the list itself, where each id opens the story.
 
-00:22:15.846 --> 00:22:21.707
+00:22:17.076 --> 00:22:22.937
 <v Product specialist>And in the title bar, the version button tells you exactly which build you're running.
 
 00:22:23.907 --> 00:22:27.141
@@ -921,16 +921,16 @@ WEBVTT
 00:22:49.476 --> 00:22:53.289
 <v Product specialist>unsafe messages between windows, and unescaped HTML.
 
-00:22:53.329 --> 00:22:57.956
+00:22:54.039 --> 00:22:58.666
 <v Product specialist>The plugin checks that it's talking to its own Core SDP origin.
 
-00:22:57.996 --> 00:23:03.826
+00:22:58.806 --> 00:23:04.636
 <v Product specialist>And every control has an accessible name, with a keyboard focus you can see.
 
-00:23:06.026 --> 00:23:09.349
+00:23:06.026 --> 00:23:08.830
 <v Product specialist>And you don't have to get it perfect the first time.
 
-00:23:09.389 --> 00:23:12.454
+00:23:08.870 --> 00:23:11.935
 <v Product specialist>Ask for a change, the way you'd ask a colleague.
 
 00:23:12.494 --> 00:23:14.265
@@ -942,7 +942,7 @@ WEBVTT
 00:23:16.116 --> 00:23:18.145
 <v Product specialist>Add a button to export the list.
 
-00:23:18.185 --> 00:23:22.525
+00:23:18.655 --> 00:23:22.995
 <v Product specialist>Claude updates the plan, rebuilds, and the build number goes up.
 
 00:23:24.925 --> 00:23:27.729
@@ -984,10 +984,10 @@ WEBVTT
 00:24:13.543 --> 00:24:15.459
 <v Product specialist>So, what makes a good request?
 
-00:24:15.499 --> 00:24:21.720
+00:24:15.499 --> 00:24:21.190
 <v Product specialist>Say who it's for, and where it should appear: which item type, and the list or the details view.
 
-00:24:21.760 --> 00:24:23.742
+00:24:21.230 --> 00:24:23.212
 <v Product specialist>Say what it should show, or do.
 
 00:24:23.782 --> 00:24:26.481
@@ -996,10 +996,10 @@ WEBVTT
 00:24:26.521 --> 00:24:29.786
 <v Product specialist>And for a button, how big the dialog should be.
 
-00:24:30.485 --> 00:24:37.334
+00:24:30.485 --> 00:24:36.510
 <v Product specialist>For example: for our QA leads, a button on the defects list that exports the selected defects,
 
-00:24:37.374 --> 00:24:41.145
+00:24:36.550 --> 00:24:40.321
 <v Product specialist>with their severity, owner and phase, to a CSV file.
 
 00:24:41.185 --> 00:24:43.344
@@ -1020,10 +1020,10 @@ WEBVTT
 00:25:00.413 --> 00:25:03.666
 <v Host>and get a plugin built for their own workspace.
 
-00:25:05.866 --> 00:25:09.104
+00:25:05.866 --> 00:25:08.490
 <v Product specialist>Here's what that looks like across a company.
 
-00:25:09.144 --> 00:25:12.964
+00:25:08.530 --> 00:25:12.350
 <v Product specialist>A QA lead asks for related defects beside each story.
 
 00:25:13.004 --> 00:25:15.440
@@ -1080,7 +1080,7 @@ WEBVTT
 00:26:25.029 --> 00:26:26.869
 <v Product specialist>To ask for an extension, no.
 
-00:26:26.909 --> 00:26:29.756
+00:26:27.399 --> 00:26:29.756
 <v Product specialist>Anyone who can describe the need can do it.
 
 00:26:29.796 --> 00:26:35.193
@@ -1119,7 +1119,7 @@ WEBVTT
 00:27:16.904 --> 00:27:20.642
 <v Product specialist>Claude licenses are separate, and aren't included.
 
-00:27:22.442 --> 00:27:27.314
+00:27:21.990 --> 00:27:26.862
 <v Host>Does any of my data leave my Core SDP instance when I run the schema script?
 
 00:27:27.914 --> 00:27:32.255
@@ -1140,13 +1140,13 @@ WEBVTT
 00:27:48.869 --> 00:27:50.112
 <v Product specialist>Both are possible.
 
-00:27:50.152 --> 00:27:57.170
+00:27:50.702 --> 00:27:57.720
 <v Product specialist>Sidebars and buttons can update items through the REST API, always with the user's own permissions.
 
-00:27:57.210 --> 00:27:59.594
+00:27:57.780 --> 00:28:00.164
 <v Product specialist>Widgets only read data by default.
 
-00:27:59.634 --> 00:28:06.178
+00:28:00.404 --> 00:28:06.948
 <v Product specialist>And the plan always tells you, line by line, what will be read, and what will be written.
 
 00:28:07.978 --> 00:28:10.738
@@ -1155,10 +1155,10 @@ WEBVTT
 00:28:11.338 --> 00:28:15.817
 <v Product specialist>Extensions use the External Actions framework and the REST API.
 
-00:28:15.857 --> 00:28:19.619
+00:28:16.287 --> 00:28:20.049
 <v Product specialist>Still, after an upgrade, retest them in your sandbox.
 
-00:28:19.659 --> 00:28:26.864
+00:28:20.709 --> 00:28:26.864
 <v Product specialist>Some rules can differ between server versions, so re-run the schema step to keep your plans accurate.
 
 00:28:26.904 --> 00:28:32.125
@@ -1170,7 +1170,7 @@ WEBVTT
 00:28:37.605 --> 00:28:41.801
 <v Product specialist>The current kit targets Core SDP 26.1 and later.
 
-00:28:41.841 --> 00:28:49.453
+00:28:42.431 --> 00:28:50.043
 <v Product specialist>It was verified live on version 26.4, where plugins were built, uploaded and tested.
 
 00:28:51.253 --> 00:28:53.032
@@ -1179,10 +1179,10 @@ WEBVTT
 00:28:53.631 --> 00:28:58.895
 <v Product specialist>A space admin, using the External Actions editor, or the Extensibility Hub.
 
-00:28:58.935 --> 00:29:05.047
+00:29:00.005 --> 00:29:06.077
 <v Product specialist>The extension is imported at the shared-space level, then activated for each workspace.
 
-00:29:05.087 --> 00:29:12.924
+00:29:06.117 --> 00:29:13.954
 <v Product specialist>And because it is available to the whole shared space, keep the space admin role to a small group of people.
 
 00:29:14.725 --> 00:29:17.784
@@ -1206,7 +1206,7 @@ WEBVTT
 00:29:40.584 --> 00:29:45.390
 <v Product specialist>In the External Actions editor, you can also remove its entry and save.
 
-00:29:45.430 --> 00:29:51.911
+00:29:46.220 --> 00:29:52.701
 <v Product specialist>The editor lists the bundles it will delete, so check that they're only the ones you expect.
 
 00:29:53.711 --> 00:29:56.428
@@ -1218,7 +1218,7 @@ WEBVTT
 00:29:57.914 --> 00:30:03.349
 <v Product specialist>It's your code: plain HTML, JavaScript and CSS, in a zip you can open.
 
-00:30:03.547 --> 00:30:08.658
+00:30:05.057 --> 00:30:08.658
 <v Product specialist>Generated code is a starting point, not a certified deliverable.
 
 00:30:08.698 --> 00:30:11.714
@@ -1233,7 +1233,7 @@ WEBVTT
 00:30:18.521 --> 00:30:20.890
 <v Product specialist>Search for SDP Plugin Generator.
 
-00:30:20.930 --> 00:30:25.859
+00:30:21.520 --> 00:30:25.859
 <v Product specialist>You'll find the download, the requirements, and the release notes.
 
 00:30:25.899 --> 00:30:31.218
@@ -1245,7 +1245,7 @@ WEBVTT
 00:30:35.887 --> 00:30:36.130
 <v Product specialist>Yes.
 
-00:30:36.170 --> 00:30:41.577
+00:30:36.720 --> 00:30:41.577
 <v Product specialist>The Marketplace page describes sidebars, toolbar buttons and full-page tools,
 
 00:30:41.617 --> 00:30:48.396
@@ -1278,7 +1278,7 @@ WEBVTT
 00:31:31.751 --> 00:31:35.039
 <v Host>To sum up: one framework, four places to extend.
 
-00:31:35.079 --> 00:31:41.329
+00:31:35.689 --> 00:31:41.903
 <v Host>Extensions run with each user's permissions, install as a zip, and can be generated just by asking.
 
 00:31:41.943 --> 00:31:45.818
@@ -1290,13 +1290,13 @@ WEBVTT
 00:31:48.780 --> 00:31:50.934
 <v Host>Start with the examples on GitHub.
 
-00:31:50.974 --> 00:31:58.207
+00:31:51.684 --> 00:31:58.767
 <v Host>Download the Extensibility Hub from the same repository, upload it as a new action, and refresh your browser.
 
-00:31:58.807 --> 00:32:05.350
+00:31:58.807 --> 00:32:05.110
 <v Host>In API Access, the Hub's Manage tab lets you edit, replace, or delete every installed extension.
 
-00:32:05.685 --> 00:32:08.960
+00:32:05.150 --> 00:32:08.425
 <v Host>And its Download tab installs the examples directly.
 
 00:32:09.690 --> 00:32:13.218
@@ -1311,7 +1311,7 @@ WEBVTT
 00:32:26.507 --> 00:32:30.007
 <v Product specialist>Thank you all for your time. My advice: start small.
 
-00:32:30.047 --> 00:32:34.160
+00:32:30.497 --> 00:32:34.160
 <v Product specialist>Pick one feature your team has been asking for, and just ask.
 
 00:32:34.200 --> 00:32:37.736
@@ -1323,5 +1323,5 @@ WEBVTT
 00:32:45.061 --> 00:32:46.984
 <v Host>Your process. Your features.
 
-00:32:47.024 --> 00:32:52.130
+00:32:47.494 --> 00:32:52.600
 <v Host>Find the SDP Plugin Generator on the OpenText AppDelivery Marketplace.
