@@ -29,7 +29,7 @@ ready-made extensions for Core SDP,
 in a few clicks.
 
 7
-00:00:19.457 --> 00:00:22.228
+00:00:20.227 --> 00:00:22.998
 You don't need to have seen episode one.
 
 8
@@ -42,7 +42,7 @@ need. Core SDP 26.1 or later.
 A space administrator account,
 
 10
-00:00:29.320 --> 00:00:33.418
+00:00:30.150 --> 00:00:33.418
 because only space administrators
 can upload extensions.
 
@@ -62,12 +62,12 @@ a work items sidebar, a WSJF panel,
 a dashboard widget, a plugin template,
 
 14
-00:00:52.945 --> 00:00:57.435
+00:00:54.215 --> 00:00:58.045
 and a reference plugin that
 shows everything a plugin receives.
 
 15
-00:00:57.475 --> 00:00:59.954
+00:00:58.085 --> 00:01:00.564
 The link is in the description.
 
 16
@@ -114,7 +114,7 @@ From one screen, it lists
 the examples, installs them for you,
 
 25
-00:01:37.550 --> 00:01:41.111
+00:01:38.120 --> 00:01:41.681
 and manages everything
 that's installed in your space.
 
@@ -142,7 +142,7 @@ Management, then External action editor.
 First, a backup.
 
 31
-00:02:06.369 --> 00:02:10.206
+00:02:06.879 --> 00:02:10.716
 Click Download Actions,
 to save the current list of actions.
 
@@ -173,7 +173,7 @@ you'd overwrite it.
 Choose the Hub's zip file, and click OK.
 
 39
-00:02:31.881 --> 00:02:35.691
+00:02:32.391 --> 00:02:35.691
 Core SDP confirms the update, and
 asks you to reload.
 
@@ -266,7 +266,7 @@ At the top right, click Manage sidebar tabs,
 switch Work Items on, and click Apply.
 
 59
-00:03:50.229 --> 00:03:53.481
+00:03:50.839 --> 00:03:54.091
 The panel appears, and follows
 your selection.
 
@@ -275,12 +275,12 @@ your selection.
 Other types are just as easy to find.
 
 61
-00:03:56.790 --> 00:04:01.149
+00:03:57.300 --> 00:04:01.659
 Widgets are in the dashboard's
 widget gallery, under My Organization.
 
 62
-00:04:01.189 --> 00:04:05.774
+00:04:01.979 --> 00:04:06.564
 And buttons appear in the toolbar of the
 views their manifest lists.
 
@@ -309,7 +309,7 @@ Download its zip, to back
 it up, or to change it.
 
 68
-00:04:28.439 --> 00:04:32.488
+00:04:29.609 --> 00:04:32.488
 Replace its bundle with a
 new one, without creating a duplicate.
 
@@ -323,7 +323,7 @@ Remember: you import an extension only
 one time, for the whole shared space.
 
 71
-00:04:40.498 --> 00:04:44.696
+00:04:40.498 --> 00:04:44.681
 The space administrator then decides
 where it's active. To do that, click Edit.
 
@@ -360,12 +360,12 @@ Another extension stopped working
 after a manual upload?
 
 79
-00:05:10.418 --> 00:05:13.378
+00:05:10.418 --> 00:05:13.130
 The upload probably overwrote it:
 restore your backup.
 
 80
-00:05:14.709 --> 00:05:16.103
+00:05:13.170 --> 00:05:14.564
 And keep the list tidy.
 
 81

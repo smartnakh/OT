@@ -22,7 +22,7 @@ your own Core SDP extension with Claude,
 step by step.
 
 6
-00:00:15.749 --> 00:00:18.947
+00:00:16.419 --> 00:00:18.947
 Then you'll improve
 extensions that already exist,
 
@@ -42,7 +42,7 @@ your workspace schema file, and a
 sandbox workspace.
 
 10
-00:00:33.458 --> 00:00:37.682
+00:00:34.128 --> 00:00:38.352
 Episode three shows how
 to set them up, in about five minutes.
 
@@ -52,7 +52,7 @@ Step one: ask. Start a new conversation in
 Claude, and type /core-sdp-plugin.
 
 12
-00:00:47.694 --> 00:00:51.081
+00:00:47.694 --> 00:00:51.060
 That's the SDP Plugin Generator
 skill: pick it in the list.
 
@@ -62,7 +62,7 @@ Do this at the start of every
 new conversation:
 
 14
-00:00:54.434 --> 00:00:57.309
+00:00:55.084 --> 00:00:57.959
 it tells Claude to use the generator.
 
 15
@@ -93,12 +93,12 @@ And, for a button, the dialog size.
 Here's ours: for our product owners,
 
 21
-00:01:18.739 --> 00:01:22.218
+00:01:18.739 --> 00:01:21.310
 a sidebar on features that lists
 their child stories,
 
 22
-00:01:22.258 --> 00:01:25.206
+00:01:21.350 --> 00:01:24.298
 with their phase
 and story points. Read only.
 
@@ -115,7 +115,7 @@ Claude answers with a plan of record.
 It's your control point.
 
 26
-00:01:36.279 --> 00:01:40.763
+00:01:36.279 --> 00:01:40.737
 It names the schema it was checked against:
 here, the sample schema from the kit,
 
@@ -152,12 +152,12 @@ Change anything you like.
 When the plan is right, just say go.
 
 34
-00:02:08.421 --> 00:02:12.796
+00:02:08.421 --> 00:02:12.290
 Claude writes the code, and
 runs the builder, which checks the package.
 
 35
-00:02:12.836 --> 00:02:17.820
+00:02:12.330 --> 00:02:17.314
 You get a zip file, and a validation
 report: here, zero errors and zero warnings.
 
@@ -175,7 +175,7 @@ before you ever see the file.
 Step four: upload.
 
 39
-00:02:29.956 --> 00:02:35.299
+00:02:30.466 --> 00:02:35.299
 As a space administrator, open
 Settings, Management, External action editor.
 
@@ -202,7 +202,7 @@ Manage sidebar tabs, switch on Child Stories,
 and click Apply.
 
 45
-00:02:51.544 --> 00:02:56.680
+00:02:52.174 --> 00:02:56.680
 Here's the result: the feature, how
 many stories are done, filter chips by phase,
 
@@ -235,7 +235,7 @@ Add the owner of each story.
 Highlight the blocked items.
 
 52
-00:03:25.420 --> 00:03:29.002
+00:03:26.010 --> 00:03:29.002
 Claude updates the plan,
 waits for your go, and rebuilds it,
 
@@ -244,12 +244,12 @@ waits for your go, and rebuilds it,
 with a higher build number.
 
 54
-00:03:33.172 --> 00:03:37.625
+00:03:33.172 --> 00:03:37.150
 The same works for any extension: one
 from the examples repository,
 
 55
-00:03:37.665 --> 00:03:39.301
+00:03:37.190 --> 00:03:38.826
 or one a colleague built.
 
 56
@@ -347,7 +347,7 @@ The Extensibility
 Hub installs and manages them.
 
 76
-00:04:55.369 --> 00:05:00.240
+00:04:55.999 --> 00:05:00.240
 And with the SDP Plugin Generator, you build
 them by describing what you need,
 
