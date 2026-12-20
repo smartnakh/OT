@@ -10,15 +10,19 @@ Voice-over script (synthetic narrator). Duration 6:01.
 
 **0:24**  This first one covers how extensions work, and the four types you can build. Already familiar with them? Jump to episode two, and install your first extension with the Extensibility Hub.
 
-## [0:39] Why extend Core SDP
+## [0:37] Why extend Core SDP
 
-**0:39**  Every team has its own process, and its own wish list. A readiness check that follows your definition of done. A panel with exactly the fields your auditors look at. An export in the format your finance team expects.
+**0:37**  Part one: why extend Core SDP.
 
-**0:55**  Some needs are so specific to your team that they will never be part of an out-of-the-box product. Extensions close that gap: you add your own features on top of Core SDP, without changing the product, and without waiting for a release.
+**0:40**  Every team has its own process, and its own wish list. A readiness check that follows your definition of done. A panel with exactly the fields your auditors look at. An export in the format your finance team expects.
+
+**0:56**  Some needs are so specific to your team that they will never be part of an out-of-the-box product. Extensions close that gap: you add your own features on top of Core SDP, without changing the product, and without waiting for a release.
 
 **1:12**  And they work within your security model. Extensions sit right where people work, and run with each user's own session and permissions: they can do everything that user can do, and never more. That's why every extension gets a review before it's installed. And they're yours: you decide what they do, who reviews them, and where they're enabled.
 
-## [1:36] How extensions work
+## [1:33] How extensions work
+
+**1:33**  Part two: how extensions work.
 
 **1:36**  All extensions use one framework, called External Actions. When a user opens a panel or clicks a button, Core SDP loads your web page, and passes the context in its address: the shared space, the workspace, the item type, and the selected items.
 
@@ -32,7 +36,9 @@ Voice-over script (synthetic narrator). Duration 6:01.
 
 **3:01**  One more point. Only a space administrator can upload extensions. Each one is imported once, at the level of the shared space, and the administrator then activates it for all workspaces, or only for the ones they choose. That's why every first upload belongs in a sandbox.
 
-## [3:22] The four extension types
+## [3:19] The four extension types
+
+**3:19**  Part three: the four extension types.
 
 **3:22**  Now, the four types, with real examples from the public examples repository.
 

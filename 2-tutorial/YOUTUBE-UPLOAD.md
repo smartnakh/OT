@@ -5,7 +5,7 @@ Everything needed to publish this film on the SDP Academy channel. Copy each fie
 ## 1. Files (in this folder)
 | What | File |
 |---|---|
-| Video | `Core-SDP-Extensibility-Tutorial.mp4` (34:55, MP4 H.264 + AAC, ready for YouTube) |
+| Video | `Core-SDP-Extensibility-Tutorial.mp4` (33:51, MP4 H.264 + AAC, ready for YouTube) |
 | Thumbnail | `thumbnail.jpg` (1280x720) |
 | Subtitles | `captions.vtt` (English) |
 | Description | `youtube-description.txt` (paste the whole file, 4988 bytes of 5,000) |
@@ -46,9 +46,9 @@ Core SDP, OpenText Core Software Delivery Platform, Core SDP extensibility, Core
 ## 3. Video elements
 **Subtitles**: Add language > English > Upload file > With timing > `captions.vtt`.
 
-**End screen**: from 34:48 to the end (34:55), over the closing card and the OpenText bumper. Elements: video: the webinar (left slot), playlist Core SDP Extensibility (right slot), subscribe button. Add the webinar video element on Tue 16 Feb 2027, when it is public; until then, use the playlist and subscribe elements only.
+**End screen**: from 33:44 to the end (33:51), over the closing card and the OpenText bumper. Elements: video: the webinar (left slot), playlist Core SDP Extensibility (right slot), subscribe button. Add the webinar video element on Tue 16 Feb 2027, when it is public; until then, use the playlist and subscribe elements only.
 
-**Cards**: at 10:12, video card to "Ep. 2" (Install with the Extensibility Hub); at 19:14, video card to "Ep. 3" (SDP Plugin Generator: get started)
+**Cards**: at 9:59, video card to "Ep. 2" (Install with the Extensibility Hub); at 18:37, video card to "Ep. 3" (SDP Plugin Generator: get started)
 
 ## 4. Visibility
 Schedule: **Tue 2 Feb 2027, 16:00 (Israel time)**, proposed, adjust to your plan. Before publishing, check the video plays to the end and the subtitles are in sync.

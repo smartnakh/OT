@@ -46,7 +46,7 @@ Core SDP, OpenText, OpenText Core Software Delivery Platform, Extend Core SDP, E
 ## 3. Video elements
 **Subtitles**: Add language > English > Upload file > With timing > `captions.vtt`.
 
-**End screen**: from 4:26 to the end (4:34), over the closing card and the OpenText bumper. Elements: video: Ep. 4 (left slot), playlist Extend Core SDP (right slot), subscribe button. Add the Ep. 4 video element on Tue 26 Jan 2027, when it is public; until then, use the playlist and subscribe elements only.
+**End screen**: from 4:25 to the end (4:34), over the closing card and the OpenText bumper. Elements: video: Ep. 4 (left slot), playlist Extend Core SDP (right slot), subscribe button. Add the Ep. 4 video element on Tue 26 Jan 2027, when it is public; until then, use the playlist and subscribe elements only.
 
 **Cards**: none needed.
 

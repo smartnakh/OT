@@ -18,10 +18,10 @@ CHAPTERS
 0:39 Step 1: Ask
 1:29 Step 2: Review the plan, say go
 2:05 Step 3: Build
-2:25 Step 4: Upload and test
-3:12 Step 5: Improve any extension
-4:18 Troubleshoot and ship
-4:48 Series wrap-up
+2:24 Step 4: Upload and test
+3:11 Step 5: Improve any extension
+4:15 Troubleshoot and ship
+4:45 Series wrap-up
 
 THE SERIES: EXTEND CORE SDP (four episodes, each one stands on its own)
 1. What are Core SDP extensions?

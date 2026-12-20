@@ -48,7 +48,7 @@ Core SDP, OpenText, OpenText Core Software Delivery Platform, Extend Core SDP, E
 
 **End screen**: from 5:52 to the end (6:01), over the closing card and the OpenText bumper. Elements: video: Ep. 2 (left slot), playlist Extend Core SDP (right slot), subscribe button. Add the Ep. 2 video element on Tue 12 Jan 2027, when it is public; until then, use the playlist and subscribe elements only.
 
-**Cards**: at 1:33, video card to "Full tutorial" (Core SDP Extensibility, step by step). Add it on Tue 2 Feb 2027, when the tutorial is public.
+**Cards**: at 1:32, video card to "Full tutorial" (Core SDP Extensibility, step by step). Add it on Tue 2 Feb 2027, when the tutorial is public.
 
 ## 4. Visibility
 Schedule: **Tue 5 Jan 2027, 16:00 (Israel time)**, proposed, adjust to your plan. Before publishing, check the video plays to the end and the subtitles are in sync.

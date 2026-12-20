@@ -5,7 +5,7 @@ Everything needed to publish this film on the SDP Academy channel. Copy each fie
 ## 1. Files (in this folder)
 | What | File |
 |---|---|
-| Video | `Extend-Core-SDP-Ep4-Build-and-improve-with-Claude.mp4` (5:29, MP4 H.264 + AAC, ready for YouTube) |
+| Video | `Extend-Core-SDP-Ep4-Build-and-improve-with-Claude.mp4` (5:27, MP4 H.264 + AAC, ready for YouTube) |
 | Thumbnail | `thumbnail.jpg` (1280x720) |
 | Subtitles | `captions.vtt` (English) |
 | Description | `youtube-description.txt` (paste the whole file, 3783 bytes of 5,000) |
@@ -46,7 +46,7 @@ Core SDP, OpenText, OpenText Core Software Delivery Platform, Extend Core SDP, E
 ## 3. Video elements
 **Subtitles**: Add language > English > Upload file > With timing > `captions.vtt`.
 
-**End screen**: from 5:21 to the end (5:29), over the closing card and the OpenText bumper. Elements: video: Core SDP Extensibility, step by step (left slot), playlist Extend Core SDP (right slot), subscribe button. Add the tutorial video element on Tue 2 Feb 2027, when it is public; until then, use the playlist and subscribe elements only.
+**End screen**: from 5:18 to the end (5:27), over the closing card and the OpenText bumper. Elements: video: Core SDP Extensibility, step by step (left slot), playlist Extend Core SDP (right slot), subscribe button. Add the tutorial video element on Tue 2 Feb 2027, when it is public; until then, use the playlist and subscribe elements only.
 
 **Cards**: none needed.
 

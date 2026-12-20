@@ -8,25 +8,25 @@ WHAT YOU NEED
 
 CHAPTERS
 0:00 Introduction
-1:11 Why extend Core SDP
-2:11 How extensions work
-5:47 The four extension types
-9:04 Before you install
-10:12 Step 1: Download the examples
-11:21 Step 2: Upload an extension
-13:11 Step 3: Turn it on and use it
-15:03 Step 4: The Extensibility Hub
-16:34 Step 5: Update and remove
-17:51 Troubleshooting
-19:14 Build your own: SDP Plugin Generator
-20:12 Step 6: Install the skill in Claude
-21:46 Step 7: Capture your workspace schema
-23:30 Step 8: Ask, review the plan, say go
-26:07 Step 9: Upload, test and iterate
-28:14 Example 2: a dashboard widget
-29:16 Built into every plugin
-30:16 Frequently asked questions
-33:33 Recap and resources
+1:10 Why extend Core SDP
+2:08 How extensions work
+5:41 The four extension types
+8:57 Before you install
+9:59 Step 1: Download the examples
+11:04 Step 2: Upload an extension
+12:50 Step 3: Turn it on and use it
+14:37 Step 4: The Extensibility Hub
+16:04 Step 5: Update and remove
+17:17 Troubleshooting
+18:37 Build your own: SDP Plugin Generator
+19:31 Step 6: Install the skill in Claude
+21:01 Step 7: Capture your workspace schema
+22:43 Step 8: Ask, review the plan, say go
+25:16 Step 9: Upload, test and iterate
+27:18 Example 2: a dashboard widget
+28:16 Built into every plugin
+29:12 Frequently asked questions
+32:29 Recap and resources
 
 STEP BY STEP
 1. Download the examples: open the GitHub repo below → Code → Download ZIP → unzip. Each example's dist folder has the ZIP to upload; sidebar examples also have a JSON definition.

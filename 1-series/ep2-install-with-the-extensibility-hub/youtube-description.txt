@@ -18,13 +18,13 @@ Tips: nothing changed? Reload. Sidebar missing? Manage sidebar tabs. Another ext
 CHAPTERS
 0:00 Welcome
 0:38 The examples repository
-1:26 Get the Extensibility Hub
+1:27 Get the Extensibility Hub
 1:52 Install the Hub, once
-2:42 Open the Hub
-3:03 Install an extension
-4:07 Manage your extensions
-4:54 Tips and troubleshooting
-5:26 Next episode
+2:40 Open the Hub
+3:00 Install an extension
+4:05 Manage your extensions
+4:53 Tips and troubleshooting
+5:25 Next episode
 
 THE SERIES: EXTEND CORE SDP (four episodes, each one stands on its own)
 1. What are Core SDP extensions?

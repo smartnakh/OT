@@ -52,347 +52,371 @@ And a sandbox workspace: a safe
 space to explore and test.
 
 12
-00:00:41.656 --> 00:00:47.584
+00:00:39.375 --> 00:00:41.864
+Part one: the examples repository.
+
+13
+00:00:42.906 --> 00:00:48.834
 OpenText publishes ready-made extensions in a
 public examples repository on GitHub:
 
-13
-00:00:47.624 --> 00:00:52.905
+14
+00:00:48.874 --> 00:00:54.155
 a work items sidebar, a WSJF panel,
 a dashboard widget, a plugin template,
 
-14
-00:00:54.215 --> 00:00:58.045
+15
+00:00:55.465 --> 00:00:59.295
 and a reference plugin that
 shows everything a plugin receives.
 
-15
-00:00:58.085 --> 00:01:00.564
+16
+00:00:59.335 --> 00:01:01.814
 The link is in the description.
 
-16
-00:01:02.304 --> 00:01:05.348
+17
+00:01:03.554 --> 00:01:06.598
 Please note: the examples are
 pre-release software,
 
-17
-00:01:05.388 --> 00:01:07.646
+18
+00:01:06.638 --> 00:01:08.896
 and they are not officially supported.
 
-18
-00:01:07.686 --> 00:01:11.698
+19
+00:01:08.936 --> 00:01:12.948
 By downloading them, you agree to the
 Marketplace Terms of Service,
 
-19
-00:01:11.738 --> 00:01:16.052
+20
+00:01:12.988 --> 00:01:17.302
 and to the OpenText EULA, and/or the Cloud
 General Terms and Conditions,
 
-20
-00:01:16.092 --> 00:01:17.189
+21
+00:01:17.342 --> 00:01:18.439
 as applicable.
 
-21
-00:01:19.139 --> 00:01:21.816
+22
+00:01:20.389 --> 00:01:23.066
 You could download and upload
 them one by one.
 
-22
-00:01:21.856 --> 00:01:25.000
+23
+00:01:23.106 --> 00:01:26.250
 But there's an easier way: the
 Extensibility Hub.
 
-23
-00:01:29.149 --> 00:01:33.708
+24
+00:01:30.399 --> 00:01:34.958
 The Extensibility Hub is itself
 an extension, and it's your control center.
 
-24
-00:01:33.748 --> 00:01:37.510
+25
+00:01:34.998 --> 00:01:38.760
 From one screen, it lists
 the examples, installs them for you,
 
-25
-00:01:38.120 --> 00:01:41.681
+26
+00:01:39.370 --> 00:01:42.931
 and manages everything
 that's installed in your space.
 
-26
-00:01:43.261 --> 00:01:46.830
+27
+00:01:44.511 --> 00:01:48.080
 Download the Hub's zip file
 from the examples repository.
 
-27
-00:01:47.562 --> 00:01:49.690
+28
+00:01:48.812 --> 00:01:50.940
 Keep the zip as it is: don't unzip it.
 
-28
-00:01:55.429 --> 00:01:59.233
+29
+00:01:52.417 --> 00:01:54.394
+Part three: install the Hub, once.
+
+30
+00:01:55.596 --> 00:01:59.400
 You install the Hub once, with the
 External action editor.
 
-29
-00:01:59.273 --> 00:02:04.362
+31
+00:01:59.440 --> 00:02:04.529
 In Core SDP, open Settings, then
 Management, then External action editor.
 
-30
-00:02:05.412 --> 00:02:06.329
+32
+00:02:05.579 --> 00:02:06.496
 First, a backup.
 
-31
-00:02:06.879 --> 00:02:10.716
+33
+00:02:07.046 --> 00:02:10.883
 Click Download Actions,
 to save the current list of actions.
 
-32
-00:02:11.156 --> 00:02:12.676
+34
+00:02:11.323 --> 00:02:12.843
 Then click Upload Bundle.
 
-33
-00:02:12.716 --> 00:02:15.587
+35
+00:02:12.883 --> 00:02:15.754
 If a privacy notice appears, click Accept.
 
-34
-00:02:16.637 --> 00:02:18.424
+36
+00:02:16.804 --> 00:02:18.591
 Now, the most important click.
 
-35
-00:02:18.464 --> 00:02:21.102
+37
+00:02:18.631 --> 00:02:21.269
 Set the Upload
 Purpose to Upload New Action.
 
-36
-00:02:21.142 --> 00:02:24.302
+38
+00:02:21.309 --> 00:02:24.469
 Never update an existing action here:
 you'd overwrite it.
 
-38
-00:02:28.975 --> 00:02:31.266
+39
+00:02:29.142 --> 00:02:31.433
 Choose the Hub's zip file, and click OK.
 
-39
-00:02:32.391 --> 00:02:35.691
+40
+00:02:32.558 --> 00:02:35.858
 Core SDP confirms the update, and
 asks you to reload.
 
-40
-00:02:35.731 --> 00:02:39.492
+41
+00:02:35.898 --> 00:02:39.659
 Refresh your browser: new actions
 only appear after a refresh.
 
-41
-00:02:45.289 --> 00:02:49.877
+42
+00:02:41.167 --> 00:02:42.781
+Part four: open the Hub.
+
+43
+00:02:43.997 --> 00:02:48.585
 To open the Hub, go to Settings,
 then Spaces, then the API Access tab.
 
-42
-00:02:49.917 --> 00:02:53.539
+44
+00:02:48.625 --> 00:02:52.247
 In the toolbar, click
 the Extensibility Hub button.
 
-43
-00:02:54.489 --> 00:02:55.785
+45
+00:02:53.197 --> 00:02:54.493
 The Hub has two tabs.
 
-44
-00:02:55.825 --> 00:02:57.990
+46
+00:02:54.533 --> 00:02:56.698
 Download, for the examples you can install.
 
-45
-00:02:58.434 --> 00:03:00.640
+47
+00:02:57.142 --> 00:02:59.348
 And Manage,
 for everything that's installed.
 
-46
-00:03:06.700 --> 00:03:07.980
+48
+00:03:01.542 --> 00:03:03.604
+Part five: install an extension.
+
+49
+00:03:04.742 --> 00:03:06.022
 Open the Download tab.
 
-47
-00:03:08.118 --> 00:03:12.076
+50
+00:03:06.160 --> 00:03:10.118
 It lists the examples from
 the repository, with their status.
 
-48
-00:03:12.116 --> 00:03:17.020
+51
+00:03:10.158 --> 00:03:15.062
 Each row lets you download the
 example, see its details, or install it.
 
-49
-00:03:17.969 --> 00:03:20.224
+52
+00:03:16.011 --> 00:03:18.266
 Let's install the Work Items sidebar.
 
-50
-00:03:20.264 --> 00:03:24.318
+53
+00:03:18.306 --> 00:03:22.360
 Click its details button to read what it
 does, then click Install.
 
-51
-00:03:24.358 --> 00:03:28.722
+54
+00:03:22.400 --> 00:03:26.764
 The install dialog shows what
 will be added, and where: all workspaces,
 
-52
-00:03:28.762 --> 00:03:30.459
+55
+00:03:26.804 --> 00:03:28.501
 or only the ones you select.
 
-53
-00:03:30.499 --> 00:03:33.126
+56
+00:03:28.541 --> 00:03:31.168
 Click Install,
 and accept the terms of use.
 
-54
-00:03:33.166 --> 00:03:35.856
+57
+00:03:31.208 --> 00:03:33.898
 The Hub uploads
 it for you, as a new action.
 
-55
-00:03:35.896 --> 00:03:37.696
+58
+00:03:33.938 --> 00:03:35.738
 Then reload your browser.
 
-56
-00:03:40.047 --> 00:03:42.813
+59
+00:03:38.089 --> 00:03:40.855
 Sidebars are off by default,
 for each user.
 
-57
-00:03:42.853 --> 00:03:44.772
+60
+00:03:40.895 --> 00:03:42.814
 Open a feature in the backlog.
 
-58
-00:03:44.812 --> 00:03:50.189
+61
+00:03:42.854 --> 00:03:48.231
 At the top right, click Manage sidebar tabs,
 switch Work Items on, and click Apply.
 
-59
-00:03:50.839 --> 00:03:54.091
+62
+00:03:48.881 --> 00:03:52.133
 The panel appears, and follows
 your selection.
 
-60
-00:03:54.431 --> 00:03:56.750
+63
+00:03:52.473 --> 00:03:54.792
 Other types are just as easy to find.
 
-61
-00:03:57.300 --> 00:04:01.659
+64
+00:03:55.342 --> 00:03:59.701
 Widgets are in the dashboard's
 widget gallery, under My Organization.
 
-62
-00:04:01.979 --> 00:04:06.564
+65
+00:04:00.021 --> 00:04:04.606
 And buttons appear in the toolbar of the
 views their manifest lists.
 
-63
-00:04:10.524 --> 00:04:11.900
+66
+00:04:06.208 --> 00:04:08.335
+Part six: manage your extensions.
+
+67
+00:04:09.524 --> 00:04:10.900
 Now open the Manage tab.
 
-64
-00:04:12.147 --> 00:04:16.653
+68
+00:04:11.147 --> 00:04:15.653
 It lists every extension installed in the
 shared space, with its type,
 
-65
-00:04:16.693 --> 00:04:21.099
+69
+00:04:15.693 --> 00:04:20.099
 the item types and views
 it applies to, and its workspace scope.
 
-66
-00:04:22.049 --> 00:04:25.268
+70
+00:04:21.049 --> 00:04:24.268
 Each extension has four actions.
 Edit its settings.
 
-67
-00:04:25.308 --> 00:04:27.881
+71
+00:04:24.308 --> 00:04:26.881
 Download its zip, to back
 it up, or to change it.
 
-68
-00:04:29.609 --> 00:04:32.488
+72
+00:04:28.609 --> 00:04:31.488
 Replace its bundle with a
 new one, without creating a duplicate.
 
-69
-00:04:32.528 --> 00:04:35.462
+73
+00:04:31.528 --> 00:04:34.462
 And Delete it, when you no longer need it.
 
-70
-00:04:35.612 --> 00:04:40.116
+74
+00:04:34.612 --> 00:04:39.116
 Remember: you import an extension only
 one time, for the whole shared space.
 
-71
-00:04:40.498 --> 00:04:44.681
+75
+00:04:39.498 --> 00:04:43.681
 The space administrator then decides
 where it's active. To do that, click Edit.
 
-72
-00:04:44.721 --> 00:04:49.471
+76
+00:04:43.721 --> 00:04:48.471
 Under Workspaces, include only
 the ones that should see it, or exclude some.
 
-73
-00:04:49.511 --> 00:04:53.038
+77
+00:04:48.511 --> 00:04:52.038
 Leave both empty, and it's active
 in all workspaces.
 
-74
-00:04:57.588 --> 00:04:58.720
+78
+00:04:53.625 --> 00:04:55.752
+Part seven: tips and troubleshooting.
+
+79
+00:04:56.755 --> 00:04:57.887
 A few quick fixes.
 
-75
-00:04:58.760 --> 00:05:02.693
+80
+00:04:57.927 --> 00:05:01.860
 The install worked, but
 nothing changed? Reload your browser.
 
-76
-00:05:02.733 --> 00:05:04.321
+81
+00:05:01.900 --> 00:05:03.488
 You can't find a sidebar?
 
-77
-00:05:04.361 --> 00:05:06.731
+82
+00:05:03.528 --> 00:05:05.898
 Switch it on, in Manage sidebar tabs.
 
-78
-00:05:06.771 --> 00:05:10.378
+83
+00:05:05.938 --> 00:05:09.545
 Another extension stopped working
 after a manual upload?
 
-79
-00:05:10.418 --> 00:05:13.130
+84
+00:05:09.585 --> 00:05:12.297
 The upload probably overwrote it:
 restore your backup.
 
-80
-00:05:13.170 --> 00:05:14.564
+85
+00:05:12.337 --> 00:05:13.731
 And keep the list tidy.
 
-81
-00:05:16.143 --> 00:05:19.222
+86
+00:05:15.310 --> 00:05:18.389
 Give every extension an owner,
 and once a quarter,
 
-82
-00:05:19.262 --> 00:05:21.343
+87
+00:05:18.429 --> 00:05:20.510
 remove the ones you no longer use.
 
-83
-00:05:21.383 --> 00:05:24.751
+88
+00:05:20.550 --> 00:05:23.918
 A shared space holds up to sixty
 External Actions.
 
-84
-00:05:27.301 --> 00:05:31.871
+89
+00:05:26.468 --> 00:05:31.038
 That's it: the Hub installed
 once, and every extension a few clicks away.
 
-85
-00:05:31.911 --> 00:05:35.471
+90
+00:05:31.078 --> 00:05:34.638
 In episode three, you'll set up the
 SDP Plugin Generator,
 
-86
-00:05:35.511 --> 00:05:40.308
+91
+00:05:34.678 --> 00:05:39.475
 to build extensions of your own, just by
 describing them. See you there.

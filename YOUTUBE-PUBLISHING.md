@@ -7,10 +7,10 @@ Each film folder holds everything needed to publish it, next to the video:
 |---|---|---|---|
 | 1 | Extend Core SDP: External Actions, sidebar plugins and dashboard widgets (learning film) | `4-learning-film` | 6:43 |
 | 2 | Ep. 1 · What are Core SDP extensions? | `1-series/ep1-what-are-core-sdp-extensions` | 6:01 |
-| 3 | Ep. 2 · Install with the Extensibility Hub | `1-series/ep2-install-with-the-extensibility-hub` | 5:58 |
+| 3 | Ep. 2 · Install with the Extensibility Hub | `1-series/ep2-install-with-the-extensibility-hub` | 5:57 |
 | 4 | Ep. 3 · SDP Plugin Generator: get started | `1-series/ep3-sdp-plugin-generator-get-started` | 4:34 |
-| 5 | Ep. 4 · Build and improve with Claude | `1-series/ep4-build-and-improve-with-claude` | 5:29 |
-| 6 | Core SDP Extensibility, step by step (full tutorial) | `2-tutorial` | 34:55 |
+| 5 | Ep. 4 · Build and improve with Claude | `1-series/ep4-build-and-improve-with-claude` | 5:27 |
+| 6 | Core SDP Extensibility, step by step (full tutorial) | `2-tutorial` | 33:51 |
 | 7 | SDP Plugin Generator: extend Core SDP just by asking (skill film) | `5-skill-film` | 3:55 |
 | 8 | Extend Core SDP, just by asking (webinar) | `3-webinar` | 32:58 |
 
