@@ -1,389 +1,389 @@
 WEBVTT
 
 1
-00:00:00.400 --> 00:00:03.211
+00:00:00.400 --> 00:00:02.822
 One request in Claude. One plan to check.
 
 2
-00:00:03.251 --> 00:00:05.853
+00:00:03.251 --> 00:00:05.615
 And this sidebar, running in Core SDP.
 
 3
-00:00:05.893 --> 00:00:08.159
+00:00:05.893 --> 00:00:07.483
 Let's build it, step by step.
 
 4
-00:00:10.309 --> 00:00:14.867
+00:00:10.309 --> 00:00:14.754
 In this episode, you'll create
 your own Core SDP extension with Claude,
 
 5
-00:00:14.907 --> 00:00:15.709
+00:00:14.754 --> 00:00:15.568
 step by step.
 
 6
-00:00:16.419 --> 00:00:18.947
+00:00:16.419 --> 00:00:19.260
 Then you'll improve
 extensions that already exist,
 
 7
-00:00:18.987 --> 00:00:23.316
+00:00:19.260 --> 00:00:22.840
 whether they come from the
 examples repository, or from Claude.
 
 8
-00:00:24.867 --> 00:00:30.084
+00:00:24.867 --> 00:00:29.900
 Before you start, you need three things: the SDP
 Plugin Generator skill in Claude,
 
 9
-00:00:30.124 --> 00:00:33.418
+00:00:29.900 --> 00:00:33.091
 your workspace schema file, and a
 sandbox workspace.
 
 10
-00:00:34.128 --> 00:00:38.352
+00:00:34.128 --> 00:00:37.494
 Episode three shows how
 to set them up, in about five minutes.
 
 11
-00:00:40.083 --> 00:00:41.378
+00:00:40.083 --> 00:00:41.234
 Step one: ask.
 
 12
-00:00:43.499 --> 00:00:47.821
+00:00:43.499 --> 00:00:47.543
 Start a new conversation in Claude, and
 type /core-sdp-plugin.
 
 13
-00:00:47.861 --> 00:00:51.227
+00:00:47.861 --> 00:00:51.205
 That's the SDP Plugin Generator
 skill: pick it in the list.
 
 14
-00:00:51.267 --> 00:00:54.561
+00:00:51.325 --> 00:00:53.694
 Do this at the start of every
 new conversation:
 
 15
-00:00:55.251 --> 00:00:58.126
+00:00:55.251 --> 00:00:57.109
 it tells Claude to use the generator.
 
 16
-00:00:59.026 --> 00:01:02.672
+00:00:59.026 --> 00:01:01.913
 Then attach your schema file, and
 describe what you need.
 
 17
-00:01:02.712 --> 00:01:05.647
+00:01:02.712 --> 00:01:05.147
 A good request says
 five things. Who it's for.
 
 18
-00:01:05.687 --> 00:01:10.756
+00:01:05.687 --> 00:01:10.216
 Where it appears: which item type,
 list or details view. What it shows or does.
 
 19
-00:01:10.796 --> 00:01:13.213
+00:01:10.796 --> 00:01:12.839
 Whether it only reads, or also writes.
 
 20
-00:01:13.253 --> 00:01:15.767
+00:01:13.253 --> 00:01:15.241
 And, for a button, the dialog size.
 
 21
-00:01:16.516 --> 00:01:18.866
+00:01:16.516 --> 00:01:18.642
 Here's ours: for our product owners,
 
 22
-00:01:18.906 --> 00:01:21.477
+00:01:18.642 --> 00:01:21.773
 a sidebar on features that lists
 their child stories,
 
 23
-00:01:21.517 --> 00:01:24.465
+00:01:21.773 --> 00:01:24.430
 with their phase
 and story points. Read only.
 
 24
-00:01:25.413 --> 00:01:27.987
+00:01:25.413 --> 00:01:27.771
 And no dialog size: it's a sidebar.
 
 25
-00:01:29.458 --> 00:01:31.585
+00:01:29.458 --> 00:01:31.429
 Step two: review the plan, say go.
 
 26
-00:01:32.613 --> 00:01:34.822
+00:01:32.613 --> 00:01:34.442
 Claude answers with a plan of record.
 
 27
-00:01:34.862 --> 00:01:36.281
+00:01:34.862 --> 00:01:36.139
 It's your control point.
 
 28
-00:01:36.321 --> 00:01:40.779
+00:01:36.321 --> 00:01:41.076
 It names the schema it was checked against:
 here, the sample schema from the kit,
 
 29
-00:01:40.819 --> 00:01:43.211
+00:01:41.076 --> 00:01:43.424
 because this demo has no real workspace.
 
 30
-00:01:43.251 --> 00:01:48.256
+00:01:43.544 --> 00:01:48.400
 It previews the manifest, lists every REST call
 and every field it reads or writes,
 
 31
-00:01:48.296 --> 00:01:51.828
+00:01:48.400 --> 00:01:51.559
 and flags risks, like a permission
 the user will need.
 
 32
-00:01:54.078 --> 00:01:57.090
+00:01:54.078 --> 00:01:56.851
 If something isn't
 in your schema, the plan says so,
 
 33
-00:01:57.130 --> 00:02:00.143
+00:01:56.851 --> 00:01:59.624
 and suggests an alternative
 instead of inventing it.
 
 34
-00:02:00.183 --> 00:02:01.610
+00:02:00.183 --> 00:02:01.409
 Change anything you like.
 
 35
-00:02:01.650 --> 00:02:04.013
+00:02:01.650 --> 00:02:03.375
 When the plan is right, just say go.
 
 36
-00:02:05.500 --> 00:02:06.837
+00:02:05.500 --> 00:02:06.647
 Step three: build.
 
 37
-00:02:07.838 --> 00:02:11.707
+00:02:07.838 --> 00:02:11.205
 Claude writes the code, and
 runs the builder, which checks the package.
 
 38
-00:02:11.747 --> 00:02:16.731
+00:02:11.747 --> 00:02:16.656
 You get a zip file, and a validation
 report: here, zero errors and zero warnings.
 
 39
-00:02:17.290 --> 00:02:21.355
+00:02:17.290 --> 00:02:20.809
 If the builder finds a problem, Claude
 fixes it, and builds again,
 
 40
-00:02:21.395 --> 00:02:23.448
+00:02:20.809 --> 00:02:22.356
 before you ever see the file.
 
 41
-00:02:28.098 --> 00:02:29.333
+00:02:28.098 --> 00:02:29.403
 Step four: upload.
 
 42
-00:02:29.883 --> 00:02:34.716
+00:02:29.883 --> 00:02:34.423
 As a space administrator, open
 Settings, Management, External action editor.
 
 43
-00:02:34.756 --> 00:02:38.750
+00:02:34.756 --> 00:02:38.557
 Click Upload Bundle, set the purpose
 to Upload New Action, choose the zip,
 
 44
-00:02:39.998 --> 00:02:40.879
+00:02:39.998 --> 00:02:40.890
 and click OK.
 
 45
-00:02:40.919 --> 00:02:42.940
+00:02:41.010 --> 00:02:42.362
 Then reload your browser.
 
 46
-00:02:44.890 --> 00:02:49.898
+00:02:44.890 --> 00:02:49.578
 Turn it on: open a feature, click
 Manage sidebar tabs, switch on Child Stories,
 
 47
-00:02:49.938 --> 00:02:50.921
+00:02:49.578 --> 00:02:50.528
 and click Apply.
 
 48
-00:02:51.591 --> 00:02:56.097
+00:02:51.591 --> 00:02:56.353
 Here's the result: the feature, how
 many stories are done, filter chips by phase,
 
 49
-00:02:56.137 --> 00:02:59.327
+00:02:56.353 --> 00:02:59.057
 and the stories, where each id
 opens the item.
 
 50
-00:03:01.577 --> 00:03:05.948
+00:03:01.577 --> 00:03:05.779
 Now test it with a few user
 scenarios: open an item with no data,
 
 51
-00:03:05.988 --> 00:03:11.282
+00:03:05.779 --> 00:03:10.822
 switch between items, and compare the
 numbers with the same query in Core SDP.
 
 52
-00:03:13.125 --> 00:03:15.316
+00:03:13.125 --> 00:03:15.158
 Step five: improve any extension.
 
 53
-00:03:16.318 --> 00:03:20.082
+00:03:16.318 --> 00:03:19.621
 To improve it, ask for a
 change, the way you'd ask a colleague.
 
 54
-00:03:20.122 --> 00:03:21.772
+00:03:20.122 --> 00:03:21.435
 Add the owner of each story.
 
 55
-00:03:21.812 --> 00:03:23.463
+00:03:21.812 --> 00:03:23.250
 Highlight the blocked items.
 
 56
-00:03:24.093 --> 00:03:27.085
+00:03:24.093 --> 00:03:27.177
 Claude updates the plan,
 waits for your go, and rebuilds it,
 
 57
-00:03:27.125 --> 00:03:29.005
+00:03:27.177 --> 00:03:28.565
 with a higher build number.
 
 58
-00:03:31.255 --> 00:03:35.233
+00:03:31.255 --> 00:03:35.373
 The same works for any extension: one
 from the examples repository,
 
 59
-00:03:35.273 --> 00:03:36.909
+00:03:35.373 --> 00:03:36.910
 or one a colleague built.
 
 60
-00:03:37.424 --> 00:03:40.652
+00:03:37.424 --> 00:03:40.456
 In the Hub's Manage tab, choose
 Download, to get its zip.
 
 61
-00:03:41.582 --> 00:03:45.163
+00:03:41.582 --> 00:03:44.859
 Start a new Claude conversation
 with /core-sdp-plugin,
 
 62
-00:03:45.203 --> 00:03:48.895
+00:03:44.859 --> 00:03:48.986
 attach the zip and your schema, and
 describe the change, or the bug.
 
 63
-00:03:49.763 --> 00:03:54.438
+00:03:49.763 --> 00:03:53.418
 For example: add the release
 of each item to the Work Items panel.
 
 64
-00:03:55.188 --> 00:03:59.499
+00:03:55.188 --> 00:03:59.238
 Claude reads the existing code,
 shows a plan of exactly what will change,
 
 65
-00:03:59.539 --> 00:04:00.810
+00:03:59.238 --> 00:04:00.459
 and waits for your go.
 
 66
-00:04:00.850 --> 00:04:02.947
+00:04:00.850 --> 00:04:02.144
 Then it builds the new version.
 
 67
-00:04:05.098 --> 00:04:08.003
+00:04:05.098 --> 00:04:07.936
 To ship any new version,
 open the Hub's Manage tab,
 
 68
-00:04:08.729 --> 00:04:11.088
+00:04:08.729 --> 00:04:10.500
 and choose Replace on that extension.
 
 69
-00:04:11.128 --> 00:04:14.318
+00:04:11.128 --> 00:04:14.239
 Pick the new zip, then reload
 your browser, and test again.
 
 70
-00:04:15.833 --> 00:04:17.683
+00:04:15.833 --> 00:04:17.529
 Step six: troubleshoot and ship.
 
 71
-00:04:18.679 --> 00:04:23.489
+00:04:18.679 --> 00:04:22.831
 If something fails, take a screenshot of what
 you see, or copy the error message,
 
 72
-00:04:23.529 --> 00:04:24.986
+00:04:22.831 --> 00:04:24.113
 and share it with Claude.
 
 73
-00:04:25.026 --> 00:04:28.758
+00:04:25.026 --> 00:04:28.495
 The most common cause is
 a gap in the schema: capture it again,
 
 74
-00:04:28.798 --> 00:04:31.324
+00:04:28.495 --> 00:04:30.587
 and Claude fixes the part that failed.
 
 75
-00:04:32.173 --> 00:04:36.111
+00:04:32.173 --> 00:04:35.344
 When you're happy with it
 in the sandbox, follow your usual review:
 
 76
-00:04:36.151 --> 00:04:40.268
+00:04:36.151 --> 00:04:40.202
 a code and security review,
 an owner, and a short note for your users.
 
 77
-00:04:40.308 --> 00:04:43.111
+00:04:40.322 --> 00:04:42.426
 Then upload it
 to the space your teams use.
 
 78
-00:04:45.461 --> 00:04:46.554
+00:04:45.461 --> 00:04:46.344
 That's the series.
 
 79
-00:04:46.594 --> 00:04:49.514
+00:04:46.594 --> 00:04:49.105
 Extensions add the
 features your teams ask for.
 
 80
-00:04:49.554 --> 00:04:52.537
+00:04:49.554 --> 00:04:52.379
 The Extensibility
 Hub installs and manages them.
 
 81
-00:04:53.207 --> 00:04:57.448
+00:04:53.207 --> 00:04:57.479
 And with the SDP Plugin Generator, you build
 them by describing what you need,
 
 82
-00:04:57.488 --> 00:05:00.068
+00:04:57.479 --> 00:04:59.505
 with a quick review before they ship.
 
 83
-00:05:02.219 --> 00:05:04.341
+00:05:02.219 --> 00:05:03.770
 All the links are in the description.
 
 84
-00:05:04.381 --> 00:05:07.896
+00:05:04.381 --> 00:05:07.817
 Pick one feature your team has been
 asking for, and make it happen.
 
 85
-00:05:07.946 --> 00:05:10.533
+00:05:07.946 --> 00:05:09.918
 Thanks for watching, and happy building.

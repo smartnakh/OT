@@ -1,278 +1,278 @@
 WEBVTT
 
 1
-00:00:00.400 --> 00:00:03.555
+00:00:00.400 --> 00:00:02.766
 Describe a feature in Claude.
 Check the plan.
 
 2
-00:00:03.595 --> 00:00:06.533
+00:00:03.595 --> 00:00:06.417
 Get a zip file, ready
 to upload to Core SDP.
 
 3
-00:00:07.469 --> 00:00:10.488
+00:00:07.469 --> 00:00:09.360
 It all starts with a five-minute setup.
 
 4
-00:00:11.259 --> 00:00:14.949
+00:00:11.259 --> 00:00:14.788
 In this episode, you'll set up the
 SDP Plugin Generator,
 
 5
-00:00:14.989 --> 00:00:19.036
+00:00:14.788 --> 00:00:18.379
 a free Claude Skill from OpenText,
 in about five minutes.
 
 6
-00:00:21.398 --> 00:00:22.614
+00:00:21.398 --> 00:00:22.472
 Here's how it works.
 
 7
-00:00:22.654 --> 00:00:27.766
+00:00:22.654 --> 00:00:27.288
 You ask for a feature: a sidebar,
 a button, a dashboard widget, or a new-tab tool.
 
 8
-00:00:27.806 --> 00:00:32.728
+00:00:27.806 --> 00:00:32.037
 Claude answers with a plan, in plain language:
 where it appears, what it reads,
 
 9
-00:00:32.768 --> 00:00:33.985
+00:00:32.037 --> 00:00:33.108
 and what it changes.
 
 10
-00:00:34.025 --> 00:00:36.411
+00:00:34.025 --> 00:00:35.946
 Nothing is built until you say go.
 
 11
-00:00:38.661 --> 00:00:43.066
+00:00:38.661 --> 00:00:42.041
 Then Claude writes the code,
 and a builder checks and packages it.
 
 12
-00:00:43.106 --> 00:00:47.912
+00:00:43.106 --> 00:00:47.712
 You get a zip file, ready to upload to
 Core SDP, like any other extension.
 
 13
-00:00:50.219 --> 00:00:53.890
+00:00:50.219 --> 00:00:53.746
 One thing stays the same as with any
 code: before production,
 
 14
-00:00:53.930 --> 00:00:57.418
+00:00:53.746 --> 00:00:57.100
 a technical colleague
 reviews and tests what Claude built.
 
 15
-00:00:57.458 --> 00:01:01.114
+00:00:57.458 --> 00:01:00.303
 The plan, and the readable code,
 make that review quick.
 
 16
-00:01:02.625 --> 00:01:04.090
+00:01:02.625 --> 00:01:03.943
 Part two: what you need.
 
 17
-00:01:05.081 --> 00:01:06.533
+00:01:05.081 --> 00:01:06.106
 Here's what you need.
 
 18
-00:01:06.573 --> 00:01:09.944
+00:01:06.573 --> 00:01:10.641
 Core SDP 26.1 or
 later, and a sandbox workspace.
 
 19
-00:01:09.984 --> 00:01:15.100
+00:01:10.761 --> 00:01:15.702
 Any Claude plan with code execution turned on,
 Claude Code, or the Claude API.
 
 20
-00:01:17.846 --> 00:01:23.922
+00:01:17.846 --> 00:01:22.285
 And, to upload the result, a space
 administrator: that may be you, or a colleague.
 
 21
-00:01:25.375 --> 00:01:27.118
+00:01:25.375 --> 00:01:26.932
 Step one: download the skill.
 
 22
-00:01:29.219 --> 00:01:34.672
+00:01:29.219 --> 00:01:34.272
 Open the OpenText AppDelivery Marketplace, and
 search for SDP Plugin Generator.
 
 23
-00:01:35.342 --> 00:01:37.747
+00:01:35.342 --> 00:01:36.838
 The link is in the description.
 
 24
-00:01:38.067 --> 00:01:41.639
+00:01:38.067 --> 00:01:40.917
 Read the description
 and the notice, then click Download.
 
 25
-00:01:41.679 --> 00:01:46.514
+00:01:41.679 --> 00:01:46.291
 You get a small zip file. Upload it as
 it is; to get the scripts, unzip a copy.
 
 26
-00:01:46.603 --> 00:01:51.646
+00:01:46.603 --> 00:01:51.059
 The skill is free, pre-release software,
 provided as-is, with community support.
 
 27
-00:01:52.576 --> 00:01:55.776
+00:01:52.576 --> 00:01:56.496
 By downloading it, you agree
 to the Marketplace Terms of Service,
 
 28
-00:01:55.816 --> 00:02:00.351
+00:01:56.496 --> 00:02:00.838
 and to the OpenText EULA, and/or the Cloud
 General Terms and Conditions,
 
 29
-00:02:00.391 --> 00:02:01.530
+00:02:00.838 --> 00:02:01.683
 as applicable.
 
 30
-00:02:03.000 --> 00:02:04.700
+00:02:03.000 --> 00:02:04.522
 Step two: add it to Claude.
 
 31
-00:02:06.941 --> 00:02:12.356
+00:02:06.941 --> 00:02:12.117
 In Claude, open Settings, then Capabilities,
 and make sure Create and edit files is on.
 
 32
-00:02:14.365 --> 00:02:18.756
+00:02:14.365 --> 00:02:18.539
 Then open Plugins, click Add, then
 Upload plugin, and select the zip file.
 
 33
-00:02:23.601 --> 00:02:25.463
+00:02:23.601 --> 00:02:24.997
 The skill appears in your list.
 
 34
-00:02:25.503 --> 00:02:27.119
+00:02:25.503 --> 00:02:26.805
 Make sure its toggle is on.
 
 35
-00:02:27.159 --> 00:02:31.107
+00:02:27.159 --> 00:02:30.852
 On a Team or Enterprise plan, if you
 don't see the upload option,
 
 36
-00:02:31.147 --> 00:02:34.219
+00:02:30.852 --> 00:02:33.465
 ask your Claude
 administrator to allow skills.
 
 37
-00:02:36.369 --> 00:02:38.954
+00:02:36.369 --> 00:02:38.821
 In Claude Code, or through the Claude API,
 
 38
-00:02:38.994 --> 00:02:42.870
+00:02:38.821 --> 00:02:42.208
 you add the same skill
 folder to your environment instead.
 
 39
-00:02:45.120 --> 00:02:49.724
+00:02:45.120 --> 00:02:49.629
 To use the skill, start a new
 conversation, and type /core-sdp-plugin.
 
 40
-00:02:50.794 --> 00:02:52.041
+00:02:50.794 --> 00:02:51.698
 Pick it in the list.
 
 41
-00:02:52.081 --> 00:02:54.979
+00:02:52.081 --> 00:02:54.464
 Do this at the start of every
 new conversation.
 
 42
-00:02:55.019 --> 00:02:59.449
+00:02:55.019 --> 00:02:58.323
 Claude's first answer then shows the
 disclaimer and the notice.
 
 43
-00:03:00.458 --> 00:03:03.524
+00:03:00.458 --> 00:03:03.388
 Step three, recommended: capture
 your workspace schema.
 
 44
-00:03:08.116 --> 00:03:10.032
+00:03:08.116 --> 00:03:09.862
 It's what makes the results trustworthy:
 
 45
-00:03:10.072 --> 00:03:14.226
+00:03:10.072 --> 00:03:14.020
 every plan is checked against your real
 entities, fields and phases,
 
 46
-00:03:14.266 --> 00:03:16.304
+00:03:14.020 --> 00:03:15.703
 including your custom fields.
 
 47
-00:03:18.754 --> 00:03:22.230
+00:03:18.754 --> 00:03:22.120
 In your unzipped copy of the
 kit, open the scripts folder,
 
 48
-00:03:22.270 --> 00:03:26.999
+00:03:22.120 --> 00:03:26.647
 and the introspect script, shown here,
 in a text editor. Select all, and copy.
 
 49
-00:03:27.172 --> 00:03:32.844
+00:03:27.172 --> 00:03:33.084
 Sign in to your sandbox, in Chrome or Edge.
 Press F12, or Option+Command+J on a Mac,
 
 50
-00:03:32.884 --> 00:03:37.917
+00:03:33.084 --> 00:03:38.292
 and open the Console. The first time,
 type allow pasting, and press Enter.
 
 51
-00:03:38.328 --> 00:03:40.300
+00:03:38.412 --> 00:03:40.105
 Paste the script, and press Enter.
 
 52
-00:03:40.340 --> 00:03:43.377
+00:03:40.340 --> 00:03:43.178
 After one to three
 minutes, a schema file downloads.
 
 53
-00:03:43.887 --> 00:03:47.688
+00:03:43.887 --> 00:03:46.625
 Keep it: you'll attach
 it to your conversations with Claude.
 
 54
-00:03:49.368 --> 00:03:53.832
+00:03:49.368 --> 00:03:53.490
 The script only reads, and it
 only talks to your own Core SDP instance.
 
 55
-00:03:53.872 --> 00:03:59.261
+00:03:53.872 --> 00:03:58.266
 And if you skip this step, the skill
 still works, in a clearly labeled demo mode.
 
 56
-00:04:01.610 --> 00:04:06.125
+00:04:01.610 --> 00:04:05.951
 That's it. Three steps: download the skill from
 the Marketplace, add it to Claude,
 
 57
-00:04:06.165 --> 00:04:07.748
+00:04:05.951 --> 00:04:07.222
 and capture your schema.
 
 58
-00:04:10.098 --> 00:04:13.652
+00:04:10.098 --> 00:04:14.005
 In episode four, you'll put
 it to work: create your first extension,
 
 59
-00:04:13.692 --> 00:04:17.262
+00:04:14.005 --> 00:04:17.165
 and improve existing ones, step by
 step. See you there.

@@ -1,395 +1,395 @@
 WEBVTT
 
 1
-00:00:00.400 --> 00:00:02.728
+00:00:00.400 --> 00:00:02.654
 This panel isn't built into Core SDP.
 
 2
-00:00:03.438 --> 00:00:08.070
+00:00:03.438 --> 00:00:07.552
 It's an extension: a feature
 added on top, without waiting for a release.
 
 3
-00:00:08.130 --> 00:00:11.644
+00:00:08.130 --> 00:00:10.573
 Here's how extensions work, and
 what you can build.
 
 4
-00:00:13.104 --> 00:00:18.618
+00:00:13.104 --> 00:00:18.061
 Welcome to this four-part series on extending
 OpenText Core Software Delivery Platform.
 
 5
-00:00:18.658 --> 00:00:22.783
+00:00:18.658 --> 00:00:21.935
 Each episode stands on
 its own, and takes about six minutes.
 
 6
-00:00:24.333 --> 00:00:28.857
+00:00:24.333 --> 00:00:28.338
 This first one covers how extensions work,
 and the four types you can build.
 
 7
-00:00:28.897 --> 00:00:30.479
+00:00:28.897 --> 00:00:30.179
 Already familiar with them?
 
 8
-00:00:30.519 --> 00:00:35.634
+00:00:30.519 --> 00:00:35.141
 Jump to episode two, and install
 your first extension with the Extensibility Hub.
 
 9
-00:00:37.083 --> 00:00:39.445
+00:00:37.083 --> 00:00:39.315
 Part one: why extend Core SDP.
 
 10
-00:00:40.401 --> 00:00:43.741
+00:00:40.401 --> 00:00:43.239
 Every team has its own
 process, and its own wish list.
 
 11
-00:00:43.781 --> 00:00:47.184
+00:00:43.781 --> 00:00:46.446
 A readiness check that
 follows your definition of done.
 
 12
-00:00:47.224 --> 00:00:50.564
+00:00:47.224 --> 00:00:50.033
 A panel with exactly
 the fields your auditors look at.
 
 13
-00:00:50.604 --> 00:00:53.984
+00:00:50.604 --> 00:00:53.423
 An export in the format your
 finance team expects.
 
 14
-00:00:56.234 --> 00:01:01.354
+00:00:56.234 --> 00:01:01.351
 Some needs are so specific to your team that they
 will never be part of an out-of-the-box product.
 
 15
-00:01:01.394 --> 00:01:05.884
+00:01:01.471 --> 00:01:05.741
 Extensions close that gap: you add your own
 features on top of Core SDP,
 
 16
-00:01:05.924 --> 00:01:10.201
+00:01:05.741 --> 00:01:09.536
 without changing the product,
 and without waiting for a release.
 
 17
-00:01:12.452 --> 00:01:14.812
+00:01:12.452 --> 00:01:14.235
 And they work within your security model.
 
 18
-00:01:14.852 --> 00:01:16.897
+00:01:14.852 --> 00:01:16.983
 Extensions sit right where people work,
 
 19
-00:01:17.194 --> 00:01:20.256
+00:01:16.983 --> 00:01:19.879
 and run with each user's own
 session and permissions:
 
 20
-00:01:20.296 --> 00:01:23.167
+00:01:20.296 --> 00:01:23.096
 they can do everything that user can do,
 and never more.
 
 21
-00:01:23.223 --> 00:01:26.871
+00:01:23.223 --> 00:01:26.689
 That's why every extension
 gets a review before it's installed.
 
 22
-00:01:26.911 --> 00:01:31.517
+00:01:26.911 --> 00:01:31.250
 And they're yours: you decide what they do,
 who reviews them, and where they're enabled.
 
 23
-00:01:33.000 --> 00:01:34.913
+00:01:33.000 --> 00:01:34.782
 Part two: how extensions work.
 
 24
-00:01:35.946 --> 00:01:39.736
+00:01:35.946 --> 00:01:39.243
 All extensions use one
 framework, called External Actions.
 
 25
-00:01:39.776 --> 00:01:44.688
+00:01:39.776 --> 00:01:44.385
 When a user opens a panel or clicks
 a button, Core SDP loads your web page,
 
 26
-00:01:44.728 --> 00:01:49.376
+00:01:44.385 --> 00:01:48.749
 and passes the context in its address: the
 shared space, the workspace,
 
 27
-00:01:49.416 --> 00:01:52.175
+00:01:48.749 --> 00:01:51.084
 the item type, and the selected items.
 
 28
-00:01:53.025 --> 00:01:58.308
+00:01:53.025 --> 00:01:58.005
 Your page then calls the Core SDP REST API,
 with the user's own session,
 
 29
-00:01:58.348 --> 00:02:00.008
+00:01:58.005 --> 00:01:59.596
 to read or update data.
 
 30
-00:02:00.738 --> 00:02:04.222
+00:02:00.738 --> 00:02:04.152
 And it can ask Core SDP to refresh
 the item, or the list,
 
 31
-00:02:04.262 --> 00:02:07.099
+00:02:04.152 --> 00:02:06.249
 so users see the change right away.
 
 32
-00:02:09.349 --> 00:02:13.492
+00:02:09.349 --> 00:02:13.409
 Where an extension appears is
 described in one small file, the manifest.
 
 33
-00:02:13.532 --> 00:02:14.676
+00:02:13.532 --> 00:02:14.575
 Here's a real one.
 
 34
-00:02:15.272 --> 00:02:17.404
+00:02:15.272 --> 00:02:17.547
 Name, title and icon identify it.
 
 35
-00:02:18.014 --> 00:02:21.880
+00:02:18.014 --> 00:02:22.048
 Entity type and views say which items it
 applies to: here, features,
 
 36
-00:02:21.920 --> 00:02:23.854
+00:02:22.048 --> 00:02:23.827
 in the list and details views.
 
 37
-00:02:23.894 --> 00:02:27.277
+00:02:23.947 --> 00:02:26.638
 The mode block makes
 it a side panel in the backlog.
 
 38
-00:02:27.317 --> 00:02:31.252
+00:02:27.317 --> 00:02:30.727
 And the URL says which
 page to open, with which context.
 
 39
-00:02:32.102 --> 00:02:35.118
+00:02:32.102 --> 00:02:34.450
 Change one setting, and you
 get another type.
 
 40
-00:02:35.158 --> 00:02:37.432
+00:02:35.158 --> 00:02:37.063
 Mode widget makes a dashboard tile.
 
 41
-00:02:37.472 --> 00:02:40.896
+00:02:37.472 --> 00:02:40.502
 No mode, and a dialog
 size, makes a toolbar button.
 
 42
-00:02:41.707 --> 00:02:45.246
+00:02:41.707 --> 00:02:44.290
 No mode and no dialog opens a new tab.
 
 43
-00:02:48.996 --> 00:02:53.163
+00:02:48.996 --> 00:02:52.846
 The page and its manifest travel
 together in a zip file, called a bundle.
 
 44
-00:02:54.013 --> 00:02:58.249
+00:02:54.013 --> 00:02:57.551
 Core SDP hosts it for
 you, so there's no server to deploy.
 
 45
-00:03:00.499 --> 00:03:04.619
+00:03:00.499 --> 00:03:04.448
 One more point. Only a space
 administrator can upload extensions.
 
 46
-00:03:05.409 --> 00:03:08.459
+00:03:05.409 --> 00:03:08.709
 Each one is imported once,
 at the level of the shared space,
 
 47
-00:03:08.499 --> 00:03:12.235
+00:03:08.709 --> 00:03:11.954
 and the administrator
 then activates it for all workspaces,
 
 48
-00:03:12.275 --> 00:03:14.347
+00:03:11.954 --> 00:03:13.768
 or only for the ones they choose.
 
 49
-00:03:14.387 --> 00:03:17.901
+00:03:14.387 --> 00:03:17.234
 That's why every first upload
 belongs in a sandbox.
 
 50
-00:03:19.375 --> 00:03:21.502
+00:03:19.375 --> 00:03:21.374
 Part three: the four extension types.
 
 51
-00:03:22.517 --> 00:03:27.631
+00:03:22.517 --> 00:03:27.021
 Now, the four types, with real
 examples from the public examples repository.
 
 52
-00:03:29.881 --> 00:03:33.441
+00:03:29.881 --> 00:03:33.037
 Sidebar plugins add
 a panel beside the selected item.
 
 53
-00:03:33.481 --> 00:03:37.065
+00:03:33.481 --> 00:03:36.972
 Release Overview charts
 a release's defects and test results.
 
 54
-00:03:38.643 --> 00:03:42.525
+00:03:38.643 --> 00:03:42.686
 The Defect SLA and Age Tracker
 shows how old each defect is,
 
 55
-00:03:42.565 --> 00:03:46.735
+00:03:42.686 --> 00:03:46.527
 and flags every SLA breach,
 right beside the defect list.
 
 56
-00:03:47.962 --> 00:03:51.625
+00:03:47.962 --> 00:03:52.499
 And the release timeline puts sprints,
 milestones and scope counts in the same panel:
 
 57
-00:03:53.135 --> 00:03:56.305
+00:03:53.135 --> 00:03:54.867
 a rich model
 when you start your own.
 
 58
-00:03:58.697 --> 00:04:02.758
+00:03:58.697 --> 00:04:03.096
 External Action buttons sit
 in the toolbar of a list or a details page,
 
 59
-00:04:02.798 --> 00:04:07.686
+00:04:03.096 --> 00:04:07.806
 and act on one item or on the whole
 selection: a readiness check, an export,
 
 60
-00:04:08.228 --> 00:04:09.096
+00:04:08.228 --> 00:04:09.156
 a bulk update.
 
 61
-00:04:09.136 --> 00:04:13.569
+00:04:09.276 --> 00:04:13.140
 When a button writes data,
 it shows a preview, asks for confirmation,
 
 62
-00:04:13.609 --> 00:04:15.480
+00:04:13.140 --> 00:04:14.540
 and reports what changed.
 
 63
-00:04:17.730 --> 00:04:20.788
+00:04:17.730 --> 00:04:20.303
 Dashboard widgets
 give the team a shared overview.
 
 64
-00:04:20.828 --> 00:04:23.391
+00:04:20.828 --> 00:04:23.385
 This one analyzes the backlog by priority,
 
 65
-00:04:23.431 --> 00:04:26.303
+00:04:23.385 --> 00:04:26.246
 and each row drills down to
 the matching items.
 
 66
-00:04:27.153 --> 00:04:31.121
+00:04:27.153 --> 00:04:29.887
 The dashboard owner picks the data in
 the widget's settings.
 
 67
-00:04:32.561 --> 00:04:37.027
+00:04:32.561 --> 00:04:36.736
 And new-tab plugins are complete web
 pages in their own browser tab:
 
 68
-00:04:37.067 --> 00:04:41.558
+00:04:37.067 --> 00:04:40.923
 ideal for boards, importers, or views
 across several workspaces.
 
 69
-00:04:43.808 --> 00:04:46.371
+00:04:43.808 --> 00:04:45.683
 Across a company, it looks like this.
 
 70
-00:04:46.411 --> 00:04:50.100
+00:04:46.411 --> 00:04:49.515
 A QA lead asks for
 related defects beside each story.
 
 71
-00:04:50.140 --> 00:04:52.491
+00:04:50.140 --> 00:04:52.404
 A PMO asks for a portfolio export.
 
 72
-00:04:53.121 --> 00:04:55.587
+00:04:53.121 --> 00:04:55.515
 A release manager asks for a
 readiness gate.
 
 73
-00:04:55.627 --> 00:04:59.183
+00:04:55.635 --> 00:04:58.131
 Different needs,
 each met by its own extension.
 
 74
-00:05:01.433 --> 00:05:03.994
+00:05:01.433 --> 00:05:03.687
 Where to start? With a read-only sidebar.
 
 75
-00:05:04.034 --> 00:05:08.878
+00:05:04.034 --> 00:05:08.302
 It's low risk, useful from day
 one, and it teaches your team the whole cycle:
 
 76
-00:05:08.918 --> 00:05:11.262
+00:05:08.918 --> 00:05:10.942
 request, review, upload and test.
 
 77
-00:05:13.512 --> 00:05:16.179
+00:05:13.512 --> 00:05:15.986
 To recap: one framework, External Actions.
 
 78
-00:05:16.657 --> 00:05:20.601
+00:05:16.657 --> 00:05:20.132
 Four types: sidebars,
 buttons, widgets and new-tab tools.
 
 79
-00:05:20.641 --> 00:05:26.413
+00:05:20.641 --> 00:05:25.556
 Each one is a web page and a manifest, in a
 bundle that Core SDP hosts for you.
 
 80
-00:05:28.962 --> 00:05:33.038
+00:05:28.962 --> 00:05:32.997
 In episode two, you'll install
 the Extensibility Hub, and from there,
 
 81
-00:05:33.078 --> 00:05:36.438
+00:05:32.997 --> 00:05:36.330
 install and manage ready-made
 extensions in a few clicks.
 
 82
-00:05:37.228 --> 00:05:40.494
+00:05:37.228 --> 00:05:40.776
 Then, in episodes three and
 four, you'll build your own with Claude,
 
 83
-00:05:40.534 --> 00:05:41.926
+00:05:40.776 --> 00:05:42.028
 just by describing them.
 
 84
-00:05:42.516 --> 00:05:44.973
+00:05:42.516 --> 00:05:44.066
 All the links are in the description.

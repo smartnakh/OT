@@ -1,73 +1,73 @@
 WEBVTT
 
-00:00:00.800 --> 00:00:07.493
+00:00:00.800 --> 00:00:07.177
 Every team works differently. And every team has ideas to make Core SDP fit its process even better.
 
-00:00:07.843 --> 00:00:13.725
+00:00:07.843 --> 00:00:13.285
 Normally, each idea means finding a developer, writing a spec, and waiting for a release cycle.
 
-00:00:15.175 --> 00:00:23.190
+00:00:15.175 --> 00:00:22.785
 The SDP Plugin Generator changes that. It's a free Claude Skill. Someone on your team asks, and Claude builds the extension.
 
-00:00:24.940 --> 00:00:34.363
+00:00:24.940 --> 00:00:33.888
 It builds sidebar panels, toolbar buttons, and full-page tools. And the current kit also builds dashboard widgets. All from a request in plain English.
 
-00:00:36.113 --> 00:00:46.731
+00:00:36.113 --> 00:00:46.373
 Here's how it works. Add the skill to Claude. Then, once, run a read-only script in your browser, to capture your workspace's schema: its real entities, fields and phases.
 
-00:00:46.931 --> 00:00:57.122
+00:00:46.931 --> 00:00:56.527
 Now, in a new conversation, type /core-sdp-plugin, and ask for what you need. Claude answers with a Plan of Record, and builds nothing until you say go.
 
-00:00:57.323 --> 00:01:01.182
+00:00:57.323 --> 00:01:01.010
 You get a zip. Test it, review it, and upload it to Core SDP.
 
-00:01:03.504 --> 00:01:13.055
+00:01:03.504 --> 00:01:12.292
 Let's try it. In a new conversation, we type /core-sdp-plugin, and pick the skill in the list. Do this at the start of every new conversation.
 
-00:01:14.605 --> 00:01:20.978
+00:01:14.605 --> 00:01:20.658
 Then we ask for a sidebar on features that lists the child stories, with phase badges and a progress summary.
 
-00:01:22.328 --> 00:01:29.298
+00:01:22.328 --> 00:01:28.935
 Claude replies with a Plan of Record: the plugin type, the manifest, the exact REST calls, the fields, and the phases.
 
-00:01:29.498 --> 00:01:37.407
+00:01:29.498 --> 00:01:37.004
 Every line is checked against the schema. This plugin is read-only. And it's in demo mode, because we used the kit's sample schema.
 
-00:01:38.957 --> 00:01:45.330
+00:01:38.957 --> 00:01:44.952
 We say go. Claude writes the code, and runs the kit's builder, which checks the package before anything ships.
 
-00:01:45.529 --> 00:01:54.568
+00:01:45.529 --> 00:01:54.059
 On the first build, it caught an unknown icon name, and a missing refresh handler. Claude fixed them, and rebuilt: zero errors, zero warnings.
 
-00:01:56.519 --> 00:02:07.244
+00:01:56.519 --> 00:02:06.897
 And here's the result: the feature's child stories, with phase badges, a progress bar and filters, plus the version and new-tab buttons that every generated plugin includes.
 
-00:02:08.993 --> 00:02:19.419
+00:02:08.993 --> 00:02:18.898
 Need a dashboard view instead? Same approach. Ask for a widget with open defects by severity, configurable by priority, and you get a widget with its own Data tab.
 
-00:02:21.169 --> 00:02:29.675
+00:02:21.169 --> 00:02:29.181
 Guardrails are built in. Ask for something your schema doesn't have, like a user story entity, and Claude refuses, and suggests the right one.
 
-00:02:29.875 --> 00:02:37.442
+00:02:29.875 --> 00:02:37.045
 Generated code follows more than a hundred proven patterns, and a shared design system, so it blends into Core SDP.
 
-00:02:38.993 --> 00:02:45.152
+00:02:38.993 --> 00:02:44.581
 This is what extensibility means. Every customer can define the features it needs, just by asking.
 
-00:02:45.352 --> 00:02:54.306
+00:02:45.352 --> 00:02:53.817
 A QA lead, a PMO, a release manager, an administrator: each one can describe a feature, and get a plugin built for their own workspace.
 
-00:02:56.456 --> 00:03:13.175
+00:02:56.456 --> 00:03:12.570
 What do you need? Claude with Skills, a space admin to upload extensions, and one person to run the schema step and do a final code and security review. No programming is needed to ask for an extension. The skill is pre-release, provided as-is, with community support.
 
-00:03:14.925 --> 00:03:25.564
+00:03:14.925 --> 00:03:25.039
 New to extensions? Start with the examples on GitHub. Download the Extensibility Hub from the same repository, upload it as a new action, and refresh your browser.
 
-00:03:26.115 --> 00:03:36.600
+00:03:26.115 --> 00:03:36.123
 In API Access, the Hub's Manage tab lets you edit, replace, or delete every installed extension. And its Download tab installs the examples directly.
 
-00:03:36.997 --> 00:03:40.575
+00:03:36.997 --> 00:03:40.202
 Then, create your own, with the SDP Plugin Generator.
 
-00:03:42.725 --> 00:03:50.698
+00:03:42.725 --> 00:03:50.187
 Your process. Your features. Just ask. Get the SDP Plugin Generator on the OpenText AppDelivery Marketplace.
