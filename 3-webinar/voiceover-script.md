@@ -40,9 +40,9 @@ Recorded webinar, 32:55. Two synthetic voices: **Host** and **Product specialist
 
 **Product specialist** `2:46` — Extensions close that gap. They let you add your own features on top of Core SDP, without changing the product, and without waiting for a release.
 
-**Host** `2:57` — That's a big change. But is it safe, to let teams add their own features to the platform?
+**Host** `2:57` — That's a big change. The team can get the perfect feature.
 
-**Product specialist** `3:04` — Fair question. Three principles make it work. First, extensions live in context: beside the item, in the toolbar, or on the dashboard your team already opens every morning.
+**Product specialist** `3:04` — Exactly. Three principles make it work. First, extensions live in context: beside the item, in the toolbar, or on the dashboard your team already opens every morning.
 
 **Product specialist** `3:17` — Second, they run with each user's own session and permissions. An extension can't show or change anything that the person using it couldn't already see or change.
 
